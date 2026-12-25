@@ -23,8 +23,10 @@ env/
 .DS_Store
 Thumbs.db
 
-/projects/
+/projects/*
 production/sprites/
+# 取消忽略指定交付项目（20集漫剧完整成品，便于随工程脚本一并提交）
+!/projects/fired-i-became-client/
 
 # Legacy runtime locations outside the data root; startup moves their contents into the data root
 logs/
