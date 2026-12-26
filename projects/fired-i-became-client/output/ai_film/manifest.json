@@ -1,0 +1,74 @@
+{
+ "series": "被解雇后，我逆袭成甲方",
+ "pack": "ai_film（Arena AI 重制版）",
+ "generator": "Arena Agent Mode — 助手自带图像生成 / 中文语音合成 / 配乐与音效程序化合成 / ffmpeg 剪辑",
+ "project_builtin_ai_used": false,
+ "spec": {
+  "resolution": "720x1280",
+  "fps": 30,
+  "video": "H.264 High yuv420p crf26 maxrate440k",
+  "audio": "AAC 160kbps 48kHz stereo",
+  "loudness": "-17 LUFS / -1.0 dBTP",
+  "subtitles": "ASS burned-in + sidecar SRT/ASS",
+  "cards": "title card + end card (teaser & hook)"
+ },
+ "voices": {
+  "旁白": "voice-00",
+  "林舟": "voice-01",
+  "赵凯": "voice-02",
+  "苏曼": "voice-03"
+ },
+ "episodes": [
+  {
+   "episode": 1,
+   "title": "庆功宴上的解雇书",
+   "status": "done",
+   "duration_seconds": 62.37,
+   "file": "第01集_庆功宴上的解雇书.mp4",
+   "size_mb": 4.5,
+   "frames": [
+    "frames/E1S1.jpg",
+    "frames/E1S2.jpg",
+    "frames/E1S3.jpg",
+    "frames/E1S4.jpg",
+    "frames/E1S5.jpg",
+    "frames/E1S6.jpg",
+    "frames/E1S7.jpg",
+    "frames/E1S8.jpg"
+   ],
+   "voice_takes": [
+    "audio/E1S1.mp3",
+    "audio/E1S2.mp3",
+    "audio/E1S3.mp3",
+    "audio/E1S4.mp3",
+    "audio/E1S5.mp3",
+    "audio/E1S6.mp3",
+    "audio/E1S7.mp3",
+    "audio/E1S8.mp3"
+   ],
+   "cover": "episode_01/cover_01.jpg",
+   "tracker": "episode_01/episode_01.score.json"
+  }
+ ],
+ "pending": [
+  "第02集",
+  "第03集",
+  "第04集",
+  "第05集",
+  "第06集",
+  "第07集",
+  "第08集",
+  "第09集",
+  "第10集",
+  "第11集",
+  "第12集",
+  "第13集",
+  "第14集",
+  "第15集",
+  "第16集",
+  "第17集",
+  "第18集",
+  "第19集",
+  "第20集"
+ ]
+}
