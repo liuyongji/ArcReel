@@ -421,15 +421,15 @@ def main():
     for sc in script["scenes"]:
         sid = sc["scene_id"]
         utt = sc["utterances"][0]
-        wav = PROJECT / "output/ai_film/audio_split" / f"{sid}.wav"
-        mp3 = PROJECT / "output/ai_film/audio" / f"{sid}.mp3"
-        audio = wav if wav.exists() else mp3
+        candidates = [PROJECT / "output/ai_film/audio_split" / f"{sid}.wav",
+                      PROJECT / "output/ai_film/audio_split" / f"{sid}.mp3",
+                      PROJECT / "output/ai_film/audio" / f"{sid}.mp3"]
+        audio = next(p for p in candidates if p.exists())
         vdur = probe_duration(audio)
         shots.append({
             "id": sid,
             "frame": next(f"output/ai_film/frames/{sid}{ext}" for ext in (".png", ".jpg", ".jpeg") if (FILM / f"frames/{sid}{ext}").exists()),
-            "audio": f"output/ai_film/audio_split/{sid}.wav" if (PROJECT / f"output/ai_film/audio_split/{sid}.wav").exists()
-            else f"output/ai_film/audio/{sid}.mp3",
+            "audio": str(audio.relative_to(PROJECT)),
             "text": utt["text"],
             "speaker": utt.get("speaker") or "",
             "voice_dur": round(vdur, 2),

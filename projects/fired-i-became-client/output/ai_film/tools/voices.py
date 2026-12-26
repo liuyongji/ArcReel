@@ -97,13 +97,18 @@ def trim(x: np.ndarray, thr_db=-42.0, pad=0.12):
     return x[a:b]
 
 
-def write_wav(path: Path, x: np.ndarray):
+def write_take(path: Path, x: np.ndarray):
+    """Write a mono take as 64 kbps mp3 (small enough to keep under version control)."""
     pcm = (np.clip(x, -1, 1) * 32767).astype("<i2")
-    with wave.open(str(path), "w") as w:
+    tmp = path.with_suffix(".tmp.wav")
+    with wave.open(str(tmp), "w") as w:
         w.setnchannels(1)
         w.setsampwidth(2)
         w.setframerate(SR)
         w.writeframes(pcm.tobytes())
+    subprocess.run([FFMPEG, "-v", "error", "-y", "-i", str(tmp),
+                    "-c:a", "libmp3lame", "-b:a", "64k", str(path)], check=True)
+    tmp.unlink(missing_ok=True)
 
 
 def split_group(spec_entry: dict, out_dir: Path, verbose=True):
@@ -127,8 +132,8 @@ def split_group(spec_entry: dict, out_dir: Path, verbose=True):
     for i, line in enumerate(lines):
         seg = x[int(bounds[i] * SR): int(bounds[i + 1] * SR)]
         seg = trim(seg)
-        dst = out_dir / f"{line['sid']}.wav"
-        write_wav(dst, seg)
+        dst = out_dir / f"{line['sid']}.mp3"
+        write_take(dst, seg)
         out.append({"sid": line["sid"], "text": line["text"], "seconds": round(len(seg) / SR, 2)})
     if verbose:
         print(f"{spec_entry.get('voice', '?')}: {dur:.2f}s -> "
