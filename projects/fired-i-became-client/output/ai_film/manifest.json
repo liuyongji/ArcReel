@@ -77,10 +77,35 @@
    ],
    "cover": "episode_02/cover_02.jpg",
    "tracker": "episode_02/episode_02.score.json"
+  },
+  {
+   "episode": 3,
+   "title": "天价招标，谁在发抖",
+   "status": "done",
+   "duration_seconds": 62.84,
+   "file": "第03集_天价招标，谁在发抖.mp4",
+   "size_mb": 4.55,
+   "frames": [
+    "frames/E3S1.jpg",
+    "frames/E3S2.jpg",
+    "frames/E3S3.jpg",
+    "frames/E3S4.jpg",
+    "frames/E3S5.jpg",
+    "frames/E3S6.jpg",
+    "frames/E3S7.jpg",
+    "frames/E3S8.jpg"
+   ],
+   "voice_takes": [
+    "audio/grp/E3_旁白.mp3",
+    "audio/grp/E3_赵凯.mp3",
+    "audio/grp/E3_苏曼.mp3",
+    "audio/grp/E3_林舟.mp3"
+   ],
+   "cover": "episode_03/cover_03.jpg",
+   "tracker": "episode_03/episode_03.score.json"
   }
  ],
  "pending": [
-  "第03集",
   "第04集",
   "第05集",
   "第06集",

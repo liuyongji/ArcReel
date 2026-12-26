@@ -52,6 +52,15 @@ def design_for(ep_no: int) -> dict:
                 transitions[str(i)] = "fadeblack"
             elif rainy:
                 transitions[str(i)] = "fade"
+    # avoid three identical camera moves in a row (keeps the cut alive)
+    seen = ["", ""]
+    for sc in scenes:
+        sid = sc["scene_id"]
+        if motion[sid] == seen[-1] == seen[-2]:
+            motion[sid] = {"in_strong": "in", "in": "left", "left": "right",
+                           "right": "out", "out": "in"}.get(motion[sid], "in")
+        seen.append(motion[sid])
+
     # at most two dramatic accents: the strongest villain beat + the hero shot
     shouty = [sc["scene_id"] for sc in scenes
               if "！" in sc["utterances"][0]["text"] and sc["utterances"][0].get("speaker")]
