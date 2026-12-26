@@ -16,7 +16,10 @@
   "旁白": "voice-00",
   "林舟": "voice-01",
   "赵凯": "voice-02",
-  "苏曼": "voice-03"
+  "苏曼": "voice-03",
+  "林晚": "voice-04",
+  "陈默": "voice-05",
+  "周鸿远": "voice-06"
  },
  "episodes": [
   {
@@ -48,10 +51,35 @@
    ],
    "cover": "episode_01/cover_01.jpg",
    "tracker": "episode_01/episode_01.score.json"
+  },
+  {
+   "episode": 2,
+   "title": "千亿董事长，今日归位",
+   "status": "done",
+   "duration_seconds": 60.41,
+   "file": "第02集_千亿董事长，今日归位.mp4",
+   "size_mb": 4.34,
+   "frames": [
+    "frames/E2S1.jpg",
+    "frames/E2S2.jpg",
+    "frames/E2S3.jpg",
+    "frames/E2S4.jpg",
+    "frames/E2S5.jpg",
+    "frames/E2S6.jpg",
+    "frames/E2S7.jpg",
+    "frames/E2S8.jpg"
+   ],
+   "voice_takes": [
+    "audio/grp/E2_旁白.mp3",
+    "audio/grp/E2_苏曼.mp3",
+    "audio/grp/E2_赵凯.mp3",
+    "audio/grp/E2_林舟.mp3"
+   ],
+   "cover": "episode_02/cover_02.jpg",
+   "tracker": "episode_02/episode_02.score.json"
   }
  ],
  "pending": [
-  "第02集",
   "第03集",
   "第04集",
   "第05集",
@@ -70,5 +98,8 @@
   "第18集",
   "第19集",
   "第20集"
- ]
+ ],
+ "pipeline": {
+  "voices": "按角色合并录制 + 静音检测切分（tools/voices.py）"
+ }
 }
