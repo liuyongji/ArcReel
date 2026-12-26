@@ -1,0 +1,11 @@
+{
+  "schema_version": 2,
+  "migrated_at": "2026-12-26T03:47:52.061644Z",
+  "from_schema_version": 22,
+  "to_schema_version": 23,
+  "complete": true,
+  "registered": {},
+  "adjusted": [],
+  "skipped": [],
+  "acknowledged_at": null
+}
