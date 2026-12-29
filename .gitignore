@@ -28,6 +28,8 @@ Thumbs.db
 production/sprites/
 # 取消忽略指定交付项目（20集漫剧完整成品，便于随工程脚本一并提交）
 !/projects/projects/proj-18a96810/
+# 资产版本历史快照为派生数据且体积大（600MB+），不再入库同步
+projects/projects/proj-18a96810/versions/
 
 # Legacy runtime locations outside the data root; startup moves their contents into the data root
 logs/
