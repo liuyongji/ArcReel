@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:24.402345+00:00",
-    "updated_at": "2026-12-28T03:39:24.402345+00:00",
+    "updated_at": "2026-12-29T01:36:06.301644+00:00",
     "revision_source_digest": "761dcfff1dcf9a66a77c4405a49cc06d4e5f49c1d5afae552932bd83dbd5dfc9",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -45,6 +45,9 @@
       "source_anchor": {
         "start": 63,
         "end": 115
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S01.png"
       }
     },
     {
@@ -67,6 +70,9 @@
       "source_anchor": {
         "start": 116,
         "end": 132
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S02.png"
       }
     },
     {
@@ -86,7 +92,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏低机位跟拍，@[商场中庭]一楼的地面：光洁地砖清晰映出灯箱与护栏的倒影，@[林小满]深色高跟鞋的鞋跟一下下敲在地砖上，裤脚随步伐翻动；@[行李箱]的滚轮在一侧飞速转动，箱侧那枚@[锦鲤贴纸]在光里闪过一道红白。周围行人的鞋与裤脚在画面两侧后退，头顶灯带在反光的地面上拉成斜线。\nComposition:\n  shot_type: Close-up\n  lighting: 地面反射的暖白灯箱光打亮鞋面与箱轮，灯带在地砖上拖出一道道斜长的高光，明暗交替\n  ambiance: 地砖上的倒影随奔跑晃动，行人脚步带起的气流让裤脚不停摆动",
-      "video_prompt": "Action: 高跟鞋的鞋跟一下接一下急促落地，行李箱滚轮飞快滚动，贴纸在箱侧随着颠簸轻轻翘动；画面两侧行人的脚步不断向后退去，地砖上的倒影被踩得碎开又合拢。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 高跟鞋声与倒计时滴答声完全同频并越来越快，行李箱滚轮碾过地砖的连续震动，商场广播与嘈杂人声"
+      "video_prompt": "Action: 高跟鞋的鞋跟一下接一下急促落地，行李箱滚轮飞快滚动，贴纸在箱侧随着颠簸轻轻翘动；画面两侧行人的脚步不断向后退去，地砖上的倒影被踩得碎开又合拢。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 高跟鞋声与倒计时滴答声完全同频并越来越快，行李箱滚轮碾过地砖的连续震动，商场广播与嘈杂人声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S03.png"
+      }
     },
     {
       "scene_id": "E6S04",
@@ -115,6 +124,9 @@
       "source_anchor": {
         "start": 151,
         "end": 192
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S04.png"
       }
     },
     {
@@ -144,6 +156,9 @@
       "source_anchor": {
         "start": 193,
         "end": 205
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S05.png"
       }
     },
     {
@@ -173,6 +188,9 @@
       "source_anchor": {
         "start": 206,
         "end": 217
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S06.png"
       }
     },
     {
@@ -197,6 +215,9 @@
       "source_anchor": {
         "start": 218,
         "end": 245
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S07.png"
       }
     },
     {
@@ -226,6 +247,9 @@
       "source_anchor": {
         "start": 246,
         "end": 263
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S08.png"
       }
     },
     {
@@ -255,6 +279,9 @@
       "source_anchor": {
         "start": 264,
         "end": 285
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S09.png"
       }
     },
     {
@@ -275,7 +302,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中近景，@[商场中庭]通道中央，@[林小满]站着不动，把@[手机]从耳边拿下来垂在胸前，屏幕亮着密密麻麻的兑奖清单，一列列券名与红色倒计时排到屏幕底端；她的另一只手松开了@[行李箱]的拉杆，箱面那枚@[锦鲤贴纸]朝外。她抬眼望向前方，眼神空茫，浅灰针织开衫的衣角被空调风轻轻吹动。背景是成排的店铺与虚化的行人，头顶灯带一直延伸到深处。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 通道暖白顶光均匀分布，手机屏幕的冷光从下方照在胸前与下巴，人物在半明半暗之间，背景纵深的光带层层退远\n  ambiance: 周围人流在虚焦中流动，她却像被定在原地，光线安静",
-      "video_prompt": "Action: 小满把手机从耳边慢慢放下，屏幕亮着密密麻麻的清单，她抬眼望向前方，脚步一点点慢下来，最后拖着手边的箱子完全停住；空调风把她的发梢吹起，她自己没有一点动作。\nCamera_Motion: Push In\nAmbiance_Audio: 通话被挂断的一声短音，商场背景乐与远处扶梯声，周围脚步声从身旁掠过"
+      "video_prompt": "Action: 小满把手机从耳边慢慢放下，屏幕亮着密密麻麻的清单，她抬眼望向前方，脚步一点点慢下来，最后拖着手边的箱子完全停住；空调风把她的发梢吹起，她自己没有一点动作。\nCamera_Motion: Push In\nAmbiance_Audio: 通话被挂断的一声短音，商场背景乐与远处扶梯声，周围脚步声从身旁掠过",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S10.png"
+      }
     },
     {
       "scene_id": "E6S11",
@@ -294,7 +324,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，@[商场中庭]一层通道：前方一家店铺的卷帘门正缓缓下落，店员在门边收拾最后的货架，灯箱还亮着。画面左侧，@[林小满]刚抬起头看见这一幕，脸色骤变，一把抓紧@[行李箱]的拉杆向前冲，浅灰针织开衫的衣摆被扯得向后翻飞；她另一只手里还攥着@[手机]。地砖倒映着快速移动的人影与下落的卷帘门，两侧行人被她的冲势带得侧身避让。\nComposition:\n  shot_type: Medium Shot\n  lighting: 通道暖白顶灯与店铺灯箱的冷白光在前方交汇，下落的卷帘门挡住一半店光，人物处于明暗交界，运动模糊带出速度感\n  ambiance: 前方店铺内的暖光被帘片一节节切断，空气中尘埃被骤然卷起",
-      "video_prompt": "Action: 小满猛地抬头看见前方的卷帘门正在下落，整个人一顿之后立刻拔腿冲出去，行李箱被拽得几乎侧翻，轮子急转着追上来；前方店员还在拉卷帘门，门缝一点点变窄。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 行李箱滚轮急促滚动，高跟鞋敲地声密集，卷帘门金属声越来越近，商场背景音乐照旧播放"
+      "video_prompt": "Action: 小满猛地抬头看见前方的卷帘门正在下落，整个人一顿之后立刻拔腿冲出去，行李箱被拽得几乎侧翻，轮子急转着追上来；前方店员还在拉卷帘门，门缝一点点变窄。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 行李箱滚轮急促滚动，高跟鞋敲地声密集，卷帘门金属声越来越近，商场背景音乐照旧播放",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S11.png"
+      }
     },
     {
       "scene_id": "E6S12",
@@ -317,6 +350,9 @@
       "source_anchor": {
         "start": 302,
         "end": 324
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S12.png"
       }
     },
     {
@@ -343,6 +379,9 @@
       "source_anchor": {
         "start": 325,
         "end": 356
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S13.png"
       }
     },
     {
@@ -372,6 +411,9 @@
       "source_anchor": {
         "start": 357,
         "end": 369
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S14.png"
       }
     },
     {
@@ -402,6 +444,9 @@
       "source_anchor": {
         "start": 370,
         "end": 381
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S15.png"
       }
     },
     {
@@ -426,6 +471,9 @@
       "source_anchor": {
         "start": 382,
         "end": 417
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S16.png"
       }
     },
     {
@@ -456,6 +504,9 @@
       "source_anchor": {
         "start": 418,
         "end": 442
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S17.png"
       }
     },
     {
@@ -485,6 +536,9 @@
       "source_anchor": {
         "start": 462,
         "end": 502
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S18.png"
       }
     },
     {
@@ -504,7 +558,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏特写，@[商场中庭]昏暗的通道，@[林小满]的脸占满画面，@[手机]屏幕的冷光从下方映着她发红的眼眶；她盯着屏幕，嘴唇抿紧，下颌绷着，睫毛上挂着一点水光，一滴泪停在眼眶边缘没有落下。额前碎发被空调风吹得轻轻晃动，脸颊上还留着白天没擦干净的汗痕。画面下方边缘露出手机的一角与@[行李箱]的拉杆。\nComposition:\n  shot_type: Close-up\n  lighting: 屏幕冷白光自下而上照亮眼窝与鼻梁，眼眶的红在冷光下更明显；头顶残存的暖灯光只勾出发顶一层微弱的亮边，极浅景深\n  ambiance: 背景全暗，只有几团模糊的灯箱残光，画面静得能听见呼吸",
-      "video_prompt": "Action: 小满死死盯着屏幕，喉头动了一下把情绪咽回去，眼眶慢慢变红，睫毛颤了两下，一滴泪在眼角聚起来却始终没有掉下来；她把手机攥紧，指节泛白。\nCamera_Motion: Push In\nAmbiance_Audio: 极轻的吸气声，远处最后一声提示音消散，商场闭店音乐的前奏从远处悠悠响起"
+      "video_prompt": "Action: 小满死死盯着屏幕，喉头动了一下把情绪咽回去，眼眶慢慢变红，睫毛颤了两下，一滴泪在眼角聚起来却始终没有掉下来；她把手机攥紧，指节泛白。\nCamera_Motion: Push In\nAmbiance_Audio: 极轻的吸气声，远处最后一声提示音消散，商场闭店音乐的前奏从远处悠悠响起",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S19.png"
+      }
     },
     {
       "scene_id": "E6S20",
@@ -528,6 +585,9 @@
       "source_anchor": {
         "start": 503,
         "end": 541
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S20.png"
       }
     },
     {
@@ -545,7 +605,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏极近特写，@[行李箱]的箱角：那枚红白相间的@[锦鲤贴纸]卷起一个角，翘起的边沿在应急灯下泛着一点白，胶面沾了细灰，鱼尾的图案被折出一道浅痕；箱体的浅色硬壳表面映着@[商场中庭]里熄灭的灯箱与玻璃护栏的模糊轮廓。背景是暗下去的地砖与微弱的应急灯光。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 应急灯的冷白光从侧上方斜切在贴纸边缘，翘起的角形成一道细小亮边，箱面大部分压在暗部，浅景深\n  ambiance: 空气里浮着细灰，贴纸翘起的角在气流里轻轻颤了一下，整个空间暗而安静",
-      "video_prompt": "Action: 镜头缓慢贴近，贴纸翘起的角被气流带得轻轻一颤，边缘又往上卷了一点；箱面上映着的灯光残影一点点暗下去。\nCamera_Motion: Push In\nAmbiance_Audio: 商场闭店音乐缓缓流淌，温柔得有点残忍，混杂着远处灯带熄灭的轻响"
+      "video_prompt": "Action: 镜头缓慢贴近，贴纸翘起的角被气流带得轻轻一颤，边缘又往上卷了一点；箱面上映着的灯光残影一点点暗下去。\nCamera_Motion: Push In\nAmbiance_Audio: 商场闭店音乐缓缓流淌，温柔得有点残忍，混杂着远处灯带熄灭的轻响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S21.png"
+      }
     },
     {
       "scene_id": "E6S22",
@@ -569,6 +632,9 @@
       "source_anchor": {
         "start": 542,
         "end": 560
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S22.png"
       }
     },
     {
@@ -592,6 +658,9 @@
       "source_anchor": {
         "start": 561,
         "end": 587
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S23.png"
       }
     },
     {
@@ -611,7 +680,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏特写，@[商场中庭]的黑暗里，@[林小满]的脸被膝上的@[手机]屏幕冷光从下方照亮，眼底映着一小块方形亮斑，脸颊泛白，眼窝深了下去；她缓缓抬起头，视线越过屏幕望向漆黑的商场上方，嘴唇微微张开，眉间没有力气。画面右下角是@[行李箱]的拉杆一角与暗处的反光，背景是全黑的玻璃护栏和一点应急灯冷光。\nComposition:\n  shot_type: Close-up\n  lighting: 屏幕冷蓝白光自下而上为主光，鼻梁与眉骨被照出细长亮面，眼眶与下颌陷进阴影，背景纯暗，高对比低照度\n  ambiance: 黑暗从四周包住她，只有屏幕的光在眼底一跳一跳，空气沉而冷",
-      "video_prompt": "Action: 小满盯着屏幕看了两秒，缓缓抬起头望向漆黑的上方，喉咙轻轻动了一下，嘴唇张开一点又合上；屏幕的光在她脸上晃了一下，她眨了一下眼，眼里的亮斑跟着黯淡。\nCamera_Motion: Static\nAmbiance_Audio: 极轻的呼吸声，空调出风口的余响，远处闭店音乐的最后一个尾音落下，四周归于安静"
+      "video_prompt": "Action: 小满盯着屏幕看了两秒，缓缓抬起头望向漆黑的上方，喉咙轻轻动了一下，嘴唇张开一点又合上；屏幕的光在她脸上晃了一下，她眨了一下眼，眼里的亮斑跟着黯淡。\nCamera_Motion: Static\nAmbiance_Audio: 极轻的呼吸声，空调出风口的余响，远处闭店音乐的最后一个尾音落下，四周归于安静",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E6S24.png"
+      }
     }
   ]
 }

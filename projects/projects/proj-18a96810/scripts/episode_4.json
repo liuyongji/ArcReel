@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:22.343969+00:00",
-    "updated_at": "2026-12-28T03:39:22.343969+00:00",
+    "updated_at": "2026-12-29T01:35:43.321378+00:00",
     "revision_source_digest": "1e1e7068bbd673d7256c7be5beb0b3ee29b6f7d7258f53c600cac1442b9908eb",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -31,7 +31,10 @@
       "utterances": [],
       "source_text": "画面：格子 1，酒店房间。小满把奖品清单打印出来，铺满整张床。\n音效：打印机疯狂吐纸。",
       "image_prompt": "Scene: 竖屏近景，@[酒店房间]的木质书桌上，一台巴掌大的便携打印机正不断吐出纸张，打印好的@[奖品清单]一张接一张从出纸口滑出来，纸面密密麻麻列着券种与有效期，已经叠了厚厚一摞，最上面几张滑到桌角垂下来，还有几张落在白色床单上；书桌旁的暖色台灯亮着，落地窗透进浅色天光，白光落在纸面上照出细密的字行。\nComposition:\n  shot_type: Close-up\n  lighting: 落地窗的浅色天光（约 5600K）从侧面照在纸面上，台灯的暖黄光（约 3000K）补出纸边的暖调，打印机指示灯的小绿点一闪一闪，浅景深\n  ambiance: 纸页被打印机的吐纸动作带得轻轻颤动，桌面上叠起的纸摞在光里投下细密的边影",
-      "video_prompt": "Action: 打印机疯狂吐纸，出纸口一张接一张往外吐，纸页带着惯性滑出来叠上纸摞，多的几张滑到桌沿掉落在床单上；纸摞越堆越高，最上面一张被吐出的新纸顶得歪向一边，指示灯一直闪着绿光。\nCamera_Motion: Push In\nAmbiance_Audio: 打印机疯狂吐纸的连续“唰唰”声与电机的高速运转声，纸张滑落到床单上的轻响"
+      "video_prompt": "Action: 打印机疯狂吐纸，出纸口一张接一张往外吐，纸页带着惯性滑出来叠上纸摞，多的几张滑到桌沿掉落在床单上；纸摞越堆越高，最上面一张被吐出的新纸顶得歪向一边，指示灯一直闪着绿光。\nCamera_Motion: Push In\nAmbiance_Audio: 打印机疯狂吐纸的连续“唰唰”声与电机的高速运转声，纸张滑落到床单上的轻响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S01.png"
+      }
     },
     {
       "scene_id": "E4S02",
@@ -59,6 +62,9 @@
       "source_anchor": {
         "start": 96,
         "end": 114
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S02.png"
       }
     },
     {
@@ -81,6 +87,9 @@
       "source_anchor": {
         "start": 145,
         "end": 176
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S03.png"
       }
     },
     {
@@ -111,6 +120,9 @@
       "source_anchor": {
         "start": 177,
         "end": 206
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S04.png"
       }
     },
     {
@@ -140,6 +152,9 @@
       "source_anchor": {
         "start": 207,
         "end": 261
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S05.png"
       }
     },
     {
@@ -160,6 +175,9 @@
       "source_anchor": {
         "start": 207,
         "end": 232
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S06.png"
       }
     },
     {
@@ -182,6 +200,9 @@
       "source_anchor": {
         "start": 262,
         "end": 292
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S07.png"
       }
     },
     {
@@ -210,6 +231,9 @@
       "source_anchor": {
         "start": 293,
         "end": 308
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S08.png"
       }
     },
     {
@@ -238,6 +262,9 @@
       "source_anchor": {
         "start": 329,
         "end": 388
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S09.png"
       }
     },
     {
@@ -260,6 +287,9 @@
       "source_anchor": {
         "start": 329,
         "end": 369
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S10.png"
       }
     },
     {
@@ -280,6 +310,9 @@
       "source_anchor": {
         "start": 389,
         "end": 436
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S11.png"
       }
     },
     {
@@ -308,6 +341,9 @@
       "source_anchor": {
         "start": 437,
         "end": 468
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S12.png"
       }
     },
     {
@@ -330,6 +366,9 @@
       "source_anchor": {
         "start": 488,
         "end": 525
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S13.png"
       }
     },
     {
@@ -359,6 +398,9 @@
       "source_anchor": {
         "start": 526,
         "end": 550
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S14.png"
       }
     },
     {
@@ -385,6 +427,9 @@
       "source_anchor": {
         "start": 551,
         "end": 589
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S15.png"
       }
     },
     {
@@ -415,6 +460,9 @@
       "source_anchor": {
         "start": 590,
         "end": 605
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S16.png"
       }
     },
     {
@@ -437,6 +485,9 @@
       "source_anchor": {
         "start": 606,
         "end": 629
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S17.png"
       }
     },
     {
@@ -459,6 +510,9 @@
       "source_anchor": {
         "start": 606,
         "end": 629
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S18.png"
       }
     },
     {
@@ -481,6 +535,9 @@
       "source_anchor": {
         "start": 606,
         "end": 629
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E4S19.png"
       }
     }
   ]

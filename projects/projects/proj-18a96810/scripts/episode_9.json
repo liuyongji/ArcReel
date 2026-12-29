@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:27.344362+00:00",
-    "updated_at": "2026-12-28T03:39:27.344362+00:00",
+    "updated_at": "2026-12-29T01:36:42.597492+00:00",
     "revision_source_digest": "54cfcc2b057e5dece3fb657e8f7efebdeb377be3649e14ce703c588ba5682372",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -39,6 +39,9 @@
       "source_anchor": {
         "start": 63,
         "end": 93
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S01.png"
       }
     },
     {
@@ -69,6 +72,9 @@
       "source_anchor": {
         "start": 94,
         "end": 105
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S02.png"
       }
     },
     {
@@ -99,6 +105,9 @@
       "source_anchor": {
         "start": 106,
         "end": 124
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S03.png"
       }
     },
     {
@@ -123,6 +132,9 @@
       "source_anchor": {
         "start": 125,
         "end": 135
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S04.png"
       }
     },
     {
@@ -151,6 +163,9 @@
       "source_anchor": {
         "start": 154,
         "end": 195
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S05.png"
       }
     },
     {
@@ -171,6 +186,9 @@
       "source_anchor": {
         "start": 196,
         "end": 219
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S06.png"
       }
     },
     {
@@ -187,7 +205,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，白色瓷砖的隔间里，@[林小满]坐在马桶盖上抬起头，齐肩黑直发乱了一缕贴在颊边，浅灰针织开衫的领口歪着，脸上没有一点修饰，眼下的青色与干燥的嘴唇清清楚楚；她手里@[手机]的屏幕还亮着那张在九宫格里的精修自拍，屏光从下方打在她的下颌，瓷砖墙面上还映出她半边脸的冷影。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 顶灯管的冷白直压下来，手机屏幕的冷白由下往上托起，光从两个方向把她的脸照得扁平而真实，背景瓷砖泛着冷光，浅景深\n  ambiance: 画面偏冷低饱和，瓷砖反光的一小块亮斑贴在墙角",
-      "video_prompt": "Action: 她的视线从手机屏幕上慢慢抬起来，抬起眼睑看向前方虚空，睫毛一动不动；屏幕上那张笑着的自拍还亮着，屏光在她眼底映出一点白，她的嘴角没有动。\nCamera_Motion: Static\nAmbiance_Audio: 换气扇的持续低鸣，隔间外一声模糊的冲水声，极轻的呼吸"
+      "video_prompt": "Action: 她的视线从手机屏幕上慢慢抬起来，抬起眼睑看向前方虚空，睫毛一动不动；屏幕上那张笑着的自拍还亮着，屏光在她眼底映出一点白，她的嘴角没有动。\nCamera_Motion: Static\nAmbiance_Audio: 换气扇的持续低鸣，隔间外一声模糊的冲水声，极轻的呼吸",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S07.png"
+      }
     },
     {
       "scene_id": "E9S08",
@@ -221,6 +242,9 @@
       "source_anchor": {
         "start": 220,
         "end": 252
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S08.png"
       }
     },
     {
@@ -247,6 +271,9 @@
       "source_anchor": {
         "start": 253,
         "end": 270
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S09.png"
       }
     },
     {
@@ -265,6 +292,9 @@
       "source_anchor": {
         "start": 253,
         "end": 270
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S10.png"
       }
     },
     {
@@ -285,6 +315,9 @@
       "source_anchor": {
         "start": 271,
         "end": 290
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S11.png"
       }
     },
     {
@@ -301,7 +334,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，白色瓷砖的厕所隔间里，@[林小满]坐在马桶盖上，把@[手机]扣在膝头，屏幕的光从她脸上退下去；她仰起脸靠在瓷砖墙面上，齐肩黑直发贴在颈侧，浅灰针织开衫的肩线塌着，眼睛闭了一下，眼下那片青在冷白灯管下更明显；隔间门缝底下透进一线走廊的暖光。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 隔间顶灯管冷白的光从上方直直压下来，她的脸被照得发青，门缝透进的一线暖光落在她的鞋尖上，冷暖对比强烈，低饱和\n  ambiance: 瓷砖的冷反光贴着墙面，空气湿冷，画面边缘有轻微暗角",
-      "video_prompt": "Action: 她把手机慢慢扣到膝上，仰起头靠上瓷砖墙，眼睛闭上又睁开，胸口随着一口气起伏了一下；肩背一点点从紧绷里松下来，手机屏幕的光彻底灭掉。\nCamera_Motion: Static\nAmbiance_Audio: 手机落在膝上的轻响，隔间换气扇的低鸣，走廊远处推车滚过的声音"
+      "video_prompt": "Action: 她把手机慢慢扣到膝上，仰起头靠上瓷砖墙，眼睛闭上又睁开，胸口随着一口气起伏了一下；肩背一点点从紧绷里松下来，手机屏幕的光彻底灭掉。\nCamera_Motion: Static\nAmbiance_Audio: 手机落在膝上的轻响，隔间换气扇的低鸣，走廊远处推车滚过的声音",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S12.png"
+      }
     },
     {
       "scene_id": "E9S13",
@@ -330,6 +366,9 @@
       "source_anchor": {
         "start": 311,
         "end": 355
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S13.png"
       }
     },
     {
@@ -360,6 +399,9 @@
       "source_anchor": {
         "start": 356,
         "end": 381
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S14.png"
       }
     },
     {
@@ -390,6 +432,9 @@
       "source_anchor": {
         "start": 382,
         "end": 407
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S15.png"
       }
     },
     {
@@ -412,6 +457,9 @@
       "source_anchor": {
         "start": 408,
         "end": 435
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S16.png"
       }
     },
     {
@@ -436,6 +484,9 @@
       "source_anchor": {
         "start": 408,
         "end": 435
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S17.png"
       }
     },
     {
@@ -466,6 +517,9 @@
       "source_anchor": {
         "start": 436,
         "end": 454
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S18.png"
       }
     },
     {
@@ -496,6 +550,9 @@
       "source_anchor": {
         "start": 455,
         "end": 476
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S19.png"
       }
     },
     {
@@ -527,6 +584,9 @@
       "source_anchor": {
         "start": 498,
         "end": 524
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S20.png"
       }
     },
     {
@@ -558,6 +618,9 @@
       "source_anchor": {
         "start": 525,
         "end": 536
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S21.png"
       }
     },
     {
@@ -581,6 +644,9 @@
       "source_anchor": {
         "start": 537,
         "end": 550
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S22.png"
       }
     },
     {
@@ -603,6 +669,9 @@
       "source_anchor": {
         "start": 550,
         "end": 571
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S23.png"
       }
     },
     {
@@ -633,6 +702,9 @@
       "source_anchor": {
         "start": 572,
         "end": 587
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S24.png"
       }
     },
     {
@@ -654,7 +726,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，@[咖啡店]靠窗的木质小桌，暖光吊灯在桌面上落下一圈圆光；@[许舟]坐在左侧，一只手搭在胸前@[相机]的机身上没有举起来，身体微微后靠；@[林小满]坐在右侧，手肘撑着桌面，@[手机]压在手掌下，齐肩黑直发垂在脸侧，垂着眼睛；桌心那只@[咖啡杯]空了一半，玻璃窗上的水汽把窗外街景糊成一片柔光。\nComposition:\n  shot_type: Medium Shot\n  lighting: 吊灯暖光自上而下罩住桌面与两人的肩头，窗外的冷天光从背后微微勾出轮廓，人物正面有一半留在柔和的暗部，浅景深\n  ambiance: 光里的浮尘慢慢飘，玻璃窗上的水雾让街灯化成模糊的色块",
-      "video_prompt": "Action: 许舟的手从相机机身上松开，靠回椅背，没有开口；小满伏着手臂，视线落在桌面的手机上没有动，肩头随呼吸轻轻起伏；两个人就这样隔着小桌坐着，吊灯的光一动不动。\nCamera_Motion: Pull Out\nAmbiance_Audio: 极安静的环境底噪，远处一声杯碟轻碰，玻璃窗外被隔得发闷的车声"
+      "video_prompt": "Action: 许舟的手从相机机身上松开，靠回椅背，没有开口；小满伏着手臂，视线落在桌面的手机上没有动，肩头随呼吸轻轻起伏；两个人就这样隔着小桌坐着，吊灯的光一动不动。\nCamera_Motion: Pull Out\nAmbiance_Audio: 极安静的环境底噪，远处一声杯碟轻碰，玻璃窗外被隔得发闷的车声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S25.png"
+      }
     },
     {
       "scene_id": "E9S26",
@@ -684,6 +759,9 @@
       "source_anchor": {
         "start": 588,
         "end": 623
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E9S26.png"
       }
     }
   ]

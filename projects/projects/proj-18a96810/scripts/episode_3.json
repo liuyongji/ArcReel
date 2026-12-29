@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:21.310555+00:00",
-    "updated_at": "2026-12-28T03:39:21.310555+00:00",
+    "updated_at": "2026-12-29T01:35:34.188111+00:00",
     "revision_source_digest": "182fee5f2671d0a42b3a6e26383942f9276ab9f4214d955895e899d0df2d130a",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -44,6 +44,9 @@
       "source_anchor": {
         "start": 64,
         "end": 136
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S01.png"
       }
     },
     {
@@ -67,6 +70,9 @@
       "source_anchor": {
         "start": 122,
         "end": 136
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S02.png"
       }
     },
     {
@@ -98,6 +104,9 @@
       "source_anchor": {
         "start": 156,
         "end": 203
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S03.png"
       }
     },
     {
@@ -128,6 +137,9 @@
       "source_anchor": {
         "start": 204,
         "end": 216
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S04.png"
       }
     },
     {
@@ -156,6 +168,9 @@
       "source_anchor": {
         "start": 217,
         "end": 238
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S05.png"
       }
     },
     {
@@ -174,7 +189,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[机场出发大厅]值机柜台前，@[林小满]咬着后槽牙，下颌的线条绷紧，把@[手机]举到柜台上的扫码器前，屏幕上亮着一个付款二维码；扫码器射出的红色光条横在她的手机屏上，把她的指尖映出一层薄红。她另一只手攥着行李箱的金属拉杆，指节泛白，浅灰针织开衫的袖口被拉得绷直。背景是虚化的柜台与蓝色航班屏，冷白顶灯从上方压下来。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 柜台顶灯冷白光（约 5800K）为主，扫码器射出的红色扫描光条横切过手机屏幕与指腹，在冷调里形成一道醒目的红，面部阴影偏硬，浅景深\n  ambiance: 扫码器发出细微的蜂鸣，红光在半空划过的瞬间静止在屏面上",
-      "video_prompt": "Action: 她咬着牙把手机往前递到扫码器下，屏幕上的二维码微微抖动；扫码器的红光扫过又扫过，她攥着拉杆的手指一点点收紧，指节发白，喉头动了一下，眼睛死死盯着屏幕上的付款进度。\nCamera_Motion: Push In\nAmbiance_Audio: 扫码器“滴”的一声长鸣，手机支付成功的提示音，行李箱拉杆被攥出的轻微金属响"
+      "video_prompt": "Action: 她咬着牙把手机往前递到扫码器下，屏幕上的二维码微微抖动；扫码器的红光扫过又扫过，她攥着拉杆的手指一点点收紧，指节发白，喉头动了一下，眼睛死死盯着屏幕上的付款进度。\nCamera_Motion: Push In\nAmbiance_Audio: 扫码器“滴”的一声长鸣，手机支付成功的提示音，行李箱拉杆被攥出的轻微金属响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S06.png"
+      }
     },
     {
       "scene_id": "E3S07",
@@ -196,6 +214,9 @@
       "source_anchor": {
         "start": 239,
         "end": 274
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S07.png"
       }
     },
     {
@@ -224,6 +245,9 @@
       "source_anchor": {
         "start": 275,
         "end": 307
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S08.png"
       }
     },
     {
@@ -255,6 +279,9 @@
       "source_anchor": {
         "start": 328,
         "end": 375
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S09.png"
       }
     },
     {
@@ -284,6 +311,9 @@
       "source_anchor": {
         "start": 376,
         "end": 395
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S10.png"
       }
     },
     {
@@ -312,6 +342,9 @@
       "source_anchor": {
         "start": 396,
         "end": 414
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S11.png"
       }
     },
     {
@@ -328,7 +361,10 @@
       "utterances": [],
       "source_text": "画面：格子 5，小满被逗笑。快门恰好落下。\n音效：快门。",
       "image_prompt": "Scene: 竖屏近景，@[机场候机区]的联排座椅上，@[林小满]被逗得笑出声，肩膀轻轻一缩，脸颊微微鼓起，眼睛弯成月牙，齐肩黑直发随着笑颤轻晃；浅灰针织开衫的领口歪了一点，一只手抬到嘴边掩了一下笑意。背景是巨大的落地窗与窗外灰白云层，云缝里漏下的一小块亮光恰好扫过她的脸侧。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 云缝里漏下的柔光（约 5200K）斜扫过她的面颊与鼻尖形成一小片暖白高光，头发边缘透亮，背景仍是冷灰的窗与外景，浅景深\n  ambiance: 候机区的空气因这一声笑而松动，窗上的云影缓缓移动",
-      "video_prompt": "Action: 她先绷着嘴角憋了一下，随即忍不住笑出声，头往侧面一偏，肩膀轻缩，手抬到嘴边掩住笑；就在这时相机快门“咔嚓”落了下来，她抬眼看向镜头方向，笑意还挂在眼睛上。\nCamera_Motion: Static\nAmbiance_Audio: 相机快门“咔嚓”一声恰好落下，她没忍住的笑声，候机区安静的底噪"
+      "video_prompt": "Action: 她先绷着嘴角憋了一下，随即忍不住笑出声，头往侧面一偏，肩膀轻缩，手抬到嘴边掩住笑；就在这时相机快门“咔嚓”落了下来，她抬眼看向镜头方向，笑意还挂在眼睛上。\nCamera_Motion: Static\nAmbiance_Audio: 相机快门“咔嚓”一声恰好落下，她没忍住的笑声，候机区安静的底噪",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S12.png"
+      }
     },
     {
       "scene_id": "E3S13",
@@ -356,6 +392,9 @@
       "source_anchor": {
         "start": 437,
         "end": 448
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S13.png"
       }
     },
     {
@@ -382,6 +421,9 @@
       "source_anchor": {
         "start": 449,
         "end": 462
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S14.png"
       }
     },
     {
@@ -410,6 +452,9 @@
       "source_anchor": {
         "start": 463,
         "end": 476
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S15.png"
       }
     },
     {
@@ -429,7 +474,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，@[机场候机区]的联排座椅旁，@[林小满]正低头看着手里的@[登机牌]，身后墙上的电子屏忽然跳出一行红色的登机口变更提示，红光映在她的侧颈上；她一只手撑着座椅扶手正要起身，另一只手已经握上了@[行李箱]的拉杆，浅灰针织开衫的下摆被带得晃动。巨大的落地窗外是停机坪与低垂云层，远处走廊尽头的登机口指示牌亮着灯，候机的人影稀疏。\nComposition:\n  shot_type: Medium Shot\n  lighting: 室内冷白顶灯（约 5800K）为主，电子屏跳出的红光从侧后方扫过她的肩颈形成一小块警示色，落地窗外的灰白天光在人物边缘补出柔和的轮廓，浅景深\n  ambiance: 广播在候机区上空响起，座椅之间的空气一下子紧了起来",
-      "video_prompt": "Action: 她的视线从登机牌上抬起，落在身后的电子屏上，屏幕红光一闪她愣了一瞬，随即猛地站起，一手抓起行李箱拉杆，轮子在地上转了半圈，身体已经转向走廊尽头。\nCamera_Motion: Tilt Up\nAmbiance_Audio: 电子屏跳字的“叮”一声，登机口变更的广播在头顶响起，行李箱轮子被猛地拽动的摩擦声"
+      "video_prompt": "Action: 她的视线从登机牌上抬起，落在身后的电子屏上，屏幕红光一闪她愣了一瞬，随即猛地站起，一手抓起行李箱拉杆，轮子在地上转了半圈，身体已经转向走廊尽头。\nCamera_Motion: Tilt Up\nAmbiance_Audio: 电子屏跳字的“叮”一声，登机口变更的广播在头顶响起，行李箱轮子被猛地拽动的摩擦声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S16.png"
+      }
     },
     {
       "scene_id": "E3S17",
@@ -458,6 +506,9 @@
       "source_anchor": {
         "start": 496,
         "end": 547
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S17.png"
       }
     },
     {
@@ -477,7 +528,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景背影，@[机场出发大厅]的长通道里，@[林小满]拖着@[行李箱]向前猛冲，浅灰针织开衫的下摆被气流掀起，齐肩黑直发向后飞起，一只手攥着@[登机牌]，纸边被汗湿的指尖捏得发软翘起；通道两侧的旅客被她带得向两边让开，头顶的蓝色指示牌与灯箱一路向远处延伸，走廊尽头的登机口玻璃门正缓缓合拢，透出一线冷光。\nComposition:\n  shot_type: Medium Long Shot\n  lighting: 通道顶灯与蓝色指示牌的冷白光（约 6000K）沿通道向远处递减，她的背影被头顶灯光勾出明亮的轮廓，远处登机口的暖白灯形成亮斑，通道形成纵深引导，浅景深\n  ambiance: 通道被人流与奔跑带得晃动，指示牌的蓝光在地面拖出长长的反光",
-      "video_prompt": "Action: 她拖着箱子从通道这头冲进来，身体前倾，轮子在地上飞快滚动，沿途旅客纷纷侧身让开；她一路甩过指示牌，朝尽头的登机口奔去，背影越来越小。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 急促的箱轮滚动声与脚步声，被撞到衣料的摩擦声，广播里催促“请尽快登机”的提示音"
+      "video_prompt": "Action: 她拖着箱子从通道这头冲进来，身体前倾，轮子在地上飞快滚动，沿途旅客纷纷侧身让开；她一路甩过指示牌，朝尽头的登机口奔去，背影越来越小。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 急促的箱轮滚动声与脚步声，被撞到衣料的摩擦声，广播里催促“请尽快登机”的提示音",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S18.png"
+      }
     },
     {
       "scene_id": "E3S19",
@@ -498,6 +552,9 @@
       "source_anchor": {
         "start": 548,
         "end": 582
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S19.png"
       }
     },
     {
@@ -519,6 +576,9 @@
       "source_anchor": {
         "start": 548,
         "end": 591
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S20.png"
       }
     },
     {
@@ -543,6 +603,9 @@
       "source_anchor": {
         "start": 592,
         "end": 632
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S21.png"
       }
     },
     {
@@ -569,6 +632,9 @@
       "source_anchor": {
         "start": 592,
         "end": 632
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E3S22.png"
       }
     }
   ]

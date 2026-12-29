@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:25.402715+00:00",
-    "updated_at": "2026-12-28T03:39:25.402715+00:00",
+    "updated_at": "2026-12-29T01:36:18.071964+00:00",
     "revision_source_digest": "2566750b4c8add193cb7de95c016df2ddef18ceedbf2def9bd876b601b59e8cc",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -40,6 +40,9 @@
       "source_anchor": {
         "start": 65,
         "end": 97
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S01.png"
       }
     },
     {
@@ -63,6 +66,9 @@
       "source_anchor": {
         "start": 98,
         "end": 109
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S02.png"
       }
     },
     {
@@ -93,6 +99,9 @@
       "source_anchor": {
         "start": 110,
         "end": 129
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S03.png"
       }
     },
     {
@@ -117,6 +126,9 @@
       "source_anchor": {
         "start": 130,
         "end": 146
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S04.png"
       }
     },
     {
@@ -139,6 +151,9 @@
       "source_anchor": {
         "start": 166,
         "end": 192
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S05.png"
       }
     },
     {
@@ -168,6 +183,9 @@
       "source_anchor": {
         "start": 193,
         "end": 215
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S06.png"
       }
     },
     {
@@ -197,6 +215,9 @@
       "source_anchor": {
         "start": 216,
         "end": 238
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S07.png"
       }
     },
     {
@@ -221,6 +242,9 @@
       "source_anchor": {
         "start": 239,
         "end": 275
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S08.png"
       }
     },
     {
@@ -245,6 +269,9 @@
       "source_anchor": {
         "start": 263,
         "end": 275
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S09.png"
       }
     },
     {
@@ -274,6 +301,9 @@
       "source_anchor": {
         "start": 276,
         "end": 285
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S10.png"
       }
     },
     {
@@ -303,6 +333,9 @@
       "source_anchor": {
         "start": 286,
         "end": 300
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S11.png"
       }
     },
     {
@@ -332,6 +365,9 @@
       "source_anchor": {
         "start": 301,
         "end": 312
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S12.png"
       }
     },
     {
@@ -355,6 +391,9 @@
       "source_anchor": {
         "start": 332,
         "end": 358
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S13.png"
       }
     },
     {
@@ -371,7 +410,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏特写，@[机场出发大厅]扶梯上的@[林小满]，脸占满画面：她的脸色苍白，额角渗出细密的冷汗，嘴唇发干，瞳孔失焦地盯着前方，睫毛轻轻发颤；一缕碎发黏在脸颊上。画面边缘的条形灯与玻璃护栏的光被拉成一层层虚影，冷白的光打在她脸上形成泛白的亮面。\nComposition:\n  shot_type: Close-up\n  lighting: 扶梯顶灯的冷白光直打面部，皮肤显得没有血色，眼窝与颧骨下陷进青灰色阴影，边缘拖影，整体低饱和\n  ambiance: 画面边缘的光晕微微晃动，她的呼吸浅而急，声音像隔了一层水",
-      "video_prompt": "Action: 她的瞳孔慢慢放大又收缩，眼皮沉得抬不起来，头一点一点往下垂，冷汗顺着太阳穴滑下来；画面边缘的灯光拖影轻轻晃动，她咬了一下嘴唇强撑着睁开眼。\nCamera_Motion: Shake\nAmbiance_Audio: 耳边的环境声陡然变闷，扶梯的嗡鸣像隔了一层厚膜，一声长长的广播尾音飘远"
+      "video_prompt": "Action: 她的瞳孔慢慢放大又收缩，眼皮沉得抬不起来，头一点一点往下垂，冷汗顺着太阳穴滑下来；画面边缘的灯光拖影轻轻晃动，她咬了一下嘴唇强撑着睁开眼。\nCamera_Motion: Shake\nAmbiance_Audio: 耳边的环境声陡然变闷，扶梯的嗡鸣像隔了一层厚膜，一声长长的广播尾音飘远",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S14.png"
+      }
     },
     {
       "scene_id": "E7S15",
@@ -389,6 +431,9 @@
       "source_anchor": {
         "start": 359,
         "end": 386
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S15.png"
       }
     },
     {
@@ -403,7 +448,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏特写，机场洗手间的镜子前：@[林小满]的脸映在镜中，占满画面，额前与颊边的发丝湿成一绺一绺，水珠沿着下巴往下滴；她抬手抹了一把脸，眼窝深陷，眼下青黑，目光直直地与镜中的自己对上。镜子边缘有一圈水渍与灯光反射，背景是虚化的灰白瓷砖与头顶冷白灯管。\nComposition:\n  shot_type: Close-up\n  lighting: 镜前的冷白灯从上方打在湿漉漉的脸上，水珠形成细小的高光，眼窝陷在阴影里，脸色发青，浅景深\n  ambiance: 水汽在镜面上薄薄地蒙了一层，水珠滑落的轨迹清晰，空气湿冷",
-      "video_prompt": "Action: 小满掬起一捧水拍在脸上，水珠溅到镜面；她直起身看着镜子里的自己，眼神慢慢聚焦，又像认不出那样微微偏了一下头，水珠顺着下巴滑下来滴落。\nCamera_Motion: Push In\nAmbiance_Audio: 水声停了，只剩水珠滴落在瓷盆上的声响，她粗重的呼吸，洗手间的回声"
+      "video_prompt": "Action: 小满掬起一捧水拍在脸上，水珠溅到镜面；她直起身看着镜子里的自己，眼神慢慢聚焦，又像认不出那样微微偏了一下头，水珠顺着下巴滑下来滴落。\nCamera_Motion: Push In\nAmbiance_Audio: 水声停了，只剩水珠滴落在瓷盆上的声响，她粗重的呼吸，洗手间的回声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S16.png"
+      }
     },
     {
       "scene_id": "E7S17",
@@ -429,6 +477,9 @@
       "source_anchor": {
         "start": 387,
         "end": 414
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S17.png"
       }
     },
     {
@@ -449,6 +500,9 @@
       "source_anchor": {
         "start": 415,
         "end": 433
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S18.png"
       }
     },
     {
@@ -475,6 +529,9 @@
       "source_anchor": {
         "start": 434,
         "end": 456
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S19.png"
       }
     },
     {
@@ -500,6 +557,9 @@
       "source_anchor": {
         "start": 476,
         "end": 515
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S20.png"
       }
     },
     {
@@ -523,6 +583,9 @@
       "source_anchor": {
         "start": 497,
         "end": 515
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S21.png"
       }
     },
     {
@@ -551,6 +614,9 @@
       "source_anchor": {
         "start": 516,
         "end": 528
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S22.png"
       }
     },
     {
@@ -579,6 +645,9 @@
       "source_anchor": {
         "start": 529,
         "end": 547
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S23.png"
       }
     },
     {
@@ -601,6 +670,9 @@
       "source_anchor": {
         "start": 548,
         "end": 591
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S24.png"
       }
     },
     {
@@ -625,6 +697,9 @@
       "source_anchor": {
         "start": 592,
         "end": 612
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E7S25.png"
       }
     }
   ]

@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:26.402368+00:00",
-    "updated_at": "2026-12-28T03:39:26.402368+00:00",
+    "updated_at": "2026-12-29T01:36:30.613844+00:00",
     "revision_source_digest": "ee28f36fddfa8e840aa2bddc0ace7677987872022e87944c8c37697b254f3379",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -35,6 +35,9 @@
       "source_anchor": {
         "start": 67,
         "end": 89
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S01.png"
       }
     },
     {
@@ -53,6 +56,9 @@
       "source_anchor": {
         "start": 118,
         "end": 135
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S02.png"
       }
     },
     {
@@ -79,6 +85,9 @@
       "source_anchor": {
         "start": 90,
         "end": 101
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S03.png"
       }
     },
     {
@@ -107,6 +116,9 @@
       "source_anchor": {
         "start": 102,
         "end": 117
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S04.png"
       }
     },
     {
@@ -125,7 +137,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，华灯初上的街角@[甜品店]门前，原木门框与小黑板菜单立在门口，玻璃门内暖黄吊灯亮着，柜台里的蛋糕在灯下泛光；一辆出租车停靠在画面左侧，车顶灯牌亮着，后排车门敞开；@[林小满]刚探身下车，站在车门边，浅灰针织开衫内搭白衬衫、深色工装裤，一只手拎着@[手机]，另一只手捏着一张长条小票，正侧身望向店门。\nComposition:\n  shot_type: Medium Long Shot\n  lighting: 店内暖黄吊灯的光从玻璃门里涌出来铺在门前地面，出租车顶灯的冷蓝与车内灯落在画面左侧，暮蓝天色下两种光在门槛处交界\n  ambiance: 夜风把门口小黑板的纸角吹起一点，店门内隐约有人影走动",
-      "video_prompt": "Action: 出租车在店门前缓缓停稳，后门被从里面推开，她侧身下车、反手把车门关上，站到车门旁；人没有马上走，先抬头看了一眼亮着灯的店招，把手机与小票换到同一只手上。\nCamera_Motion: Pull Out\nAmbiance_Audio: 车门开合的闷响，轮胎压过路面的沙沙声，店门里的风铃轻晃一声"
+      "video_prompt": "Action: 出租车在店门前缓缓停稳，后门被从里面推开，她侧身下车、反手把车门关上，站到车门旁；人没有马上走，先抬头看了一眼亮着灯的店招，把手机与小票换到同一只手上。\nCamera_Motion: Pull Out\nAmbiance_Audio: 车门开合的闷响，轮胎压过路面的沙沙声，店门里的风铃轻晃一声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S05.png"
+      }
     },
     {
       "scene_id": "E8S06",
@@ -147,6 +162,9 @@
       "source_anchor": {
         "start": 157,
         "end": 185
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S06.png"
       }
     },
     {
@@ -173,6 +191,9 @@
       "source_anchor": {
         "start": 186,
         "end": 215
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S07.png"
       }
     },
     {
@@ -199,6 +220,9 @@
       "source_anchor": {
         "start": 216,
         "end": 232
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S08.png"
       }
     },
     {
@@ -221,6 +245,9 @@
       "source_anchor": {
         "start": 233,
         "end": 248
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S09.png"
       }
     },
     {
@@ -243,6 +270,9 @@
       "source_anchor": {
         "start": 233,
         "end": 272
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S10.png"
       }
     },
     {
@@ -271,6 +301,9 @@
       "source_anchor": {
         "start": 273,
         "end": 295
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S11.png"
       }
     },
     {
@@ -290,7 +323,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，@[甜品店]里靠窗的原木小桌，暖黄吊灯低低压在桌面上方；@[林小满]坐在椅子里，浅灰针织开衫的袖子滑到手肘，一只手刚把@[手机]点亮端在面前，另一只手还搭在桌沿；桌心一只白色瓷盘上放着一块@[蛋糕]，奶油与水果装饰完整，叉子搁在盘边。画面边缘，店员的一截袖子和手正从桌边退开。玻璃窗外是模糊的暮色街景。\nComposition:\n  shot_type: Medium Shot\n  lighting: 头顶暖黄吊灯是主光，从上方罩在桌面、蛋糕与她低垂的睫毛上，手机屏幕的冷白从下方补到她脸的下半部，桌外空间偏暗，色温对比柔和，浅景深\n  ambiance: 吊灯的暖光在桌面与蛋糕的奶油顶上泛出亮光，店里几乎没有别的客人",
-      "video_prompt": "Action: 她拉开椅子坐下，把手机从口袋里抽出来点亮，拇指点开一个蓝色的银行图标；画面边缘店员的手把那只装着蛋糕的白瓷盘轻轻推到桌心，退开；她连头都没抬，蛋糕上的奶油在暖灯下亮着。\nCamera_Motion: Static\nAmbiance_Audio: 木椅腿刮过地板的轻响，瓷盘落在桌面的清脆一声，吧台后隐约的研磨声"
+      "video_prompt": "Action: 她拉开椅子坐下，把手机从口袋里抽出来点亮，拇指点开一个蓝色的银行图标；画面边缘店员的手把那只装着蛋糕的白瓷盘轻轻推到桌心，退开；她连头都没抬，蛋糕上的奶油在暖灯下亮着。\nCamera_Motion: Static\nAmbiance_Audio: 木椅腿刮过地板的轻响，瓷盘落在桌面的清脆一声，吧台后隐约的研磨声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S12.png"
+      }
     },
     {
       "scene_id": "E8S13",
@@ -312,6 +348,9 @@
       "source_anchor": {
         "start": 314,
         "end": 338
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S13.png"
       }
     },
     {
@@ -331,7 +370,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[林小满]坐在@[甜品店]的靠窗小桌前，齐肩黑直发垂在颊侧，眼睛直直盯着手里@[手机]的屏幕，瞳孔里的高光黯下去，嘴唇抿成一条线，眼下那片淡青在暖光里显出来；桌上那块@[蛋糕]一口没动，叉子晾在盘边，奶油依旧完整。\nComposition:\n  shot_type: Close-up\n  lighting: 头顶暖黄吊灯垂在她额发上，手机屏幕的冷白光从下方映在下颌与眼窝，眼下的一片青色被这束冷光衬得更明显，浅景深\n  ambiance: 暖光与冷光在她脸上一上一下僵着，空气里飘着吊灯旁的细微浮尘",
-      "video_prompt": "Action: 她的眼睛定在屏幕上不动，睫毛慢慢垂了一下又抬起，喉头很轻地动了一下；拇指在手机侧边停住，桌边那块蛋糕的奶油纹丝没动。\nCamera_Motion: Static\nAmbiance_Audio: 店里安静得只剩吊灯的细微电流声，远处街上一声汽笛被玻璃隔得发闷"
+      "video_prompt": "Action: 她的眼睛定在屏幕上不动，睫毛慢慢垂了一下又抬起，喉头很轻地动了一下；拇指在手机侧边停住，桌边那块蛋糕的奶油纹丝没动。\nCamera_Motion: Static\nAmbiance_Audio: 店里安静得只剩吊灯的细微电流声，远处街上一声汽笛被玻璃隔得发闷",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S14.png"
+      }
     },
     {
       "scene_id": "E8S15",
@@ -353,6 +395,9 @@
       "source_anchor": {
         "start": 339,
         "end": 360
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S15.png"
       }
     },
     {
@@ -376,6 +421,9 @@
       "source_anchor": {
         "start": 360,
         "end": 377
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S16.png"
       }
     },
     {
@@ -405,6 +453,9 @@
       "source_anchor": {
         "start": 378,
         "end": 397
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S17.png"
       }
     },
     {
@@ -434,6 +485,9 @@
       "source_anchor": {
         "start": 398,
         "end": 410
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S18.png"
       }
     },
     {
@@ -456,6 +510,9 @@
       "source_anchor": {
         "start": 411,
         "end": 449
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S19.png"
       }
     },
     {
@@ -476,6 +533,9 @@
       "source_anchor": {
         "start": 419,
         "end": 449
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S20.png"
       }
     },
     {
@@ -494,7 +554,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，夜晚的@[城市街道]人行道，梧桐树影与连排店铺招牌在路面投下交错的暗影；@[林小满]低着头往前走，齐肩黑直发垂在颊侧，浅灰针织开衫被夜风吹得贴在身上，一只手捏着那张皱掉的小票贴在腿侧，另一只手握着@[手机]；画面深处车灯与霓虹在湿亮的路面上拖出彩色光带。\nComposition:\n  shot_type: Medium Long Shot\n  lighting: 街边店铺的招牌光在她身上切成红蓝两色，路灯的暖黄从背后勾出她的轮廓，脚下路面的反光把光晕补到裤脚，夜色浓重的蓝调环境光\n  ambiance: 空气里有夜晚的潮气，光斑在路面上随车流缓缓流动",
-      "video_prompt": "Action: 她低着头一步一步往前走，脚步在路沿前渐渐放慢、几乎停住；捏着小票的手在身侧无力地晃着，一只脚在路沿边犹豫了一下，才继续迈出去。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 鞋底踩在人行道上的脚步声，远处车流与零星喇叭声，风穿过树叶的沙沙声"
+      "video_prompt": "Action: 她低着头一步一步往前走，脚步在路沿前渐渐放慢、几乎停住；捏着小票的手在身侧无力地晃着，一只脚在路沿边犹豫了一下，才继续迈出去。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 鞋底踩在人行道上的脚步声，远处车流与零星喇叭声，风穿过树叶的沙沙声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S21.png"
+      }
     },
     {
       "scene_id": "E8S22",
@@ -522,6 +585,9 @@
       "source_anchor": {
         "start": 467,
         "end": 502
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S22.png"
       }
     },
     {
@@ -550,6 +616,9 @@
       "source_anchor": {
         "start": 503,
         "end": 515
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S23.png"
       }
     },
     {
@@ -572,6 +641,9 @@
       "source_anchor": {
         "start": 516,
         "end": 542
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S24.png"
       }
     },
     {
@@ -594,6 +666,9 @@
       "source_anchor": {
         "start": 516,
         "end": 542
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S25.png"
       }
     },
     {
@@ -624,6 +699,9 @@
       "source_anchor": {
         "start": 543,
         "end": 567
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E8S26.png"
       }
     }
   ]

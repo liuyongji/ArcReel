@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:23.327424+00:00",
-    "updated_at": "2026-12-28T03:39:23.327424+00:00",
+    "updated_at": "2026-12-29T01:35:54.438378+00:00",
     "revision_source_digest": "2a174f8e2ba3282e8b6a3d4c4859240a69f3497a72571db72b88b6a5f2203459",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -46,6 +46,9 @@
       "source_anchor": {
         "start": 63,
         "end": 114
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S01.png"
       }
     },
     {
@@ -68,6 +71,9 @@
       "source_anchor": {
         "start": 115,
         "end": 123
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S02.png"
       }
     },
     {
@@ -87,7 +93,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中近景，@[林小满]侧身贴在@[甜品店]的玻璃门前往里张望，左手挡在额前遮住强光，右手屈起指节在玻璃上轻轻敲了两下；门内没有开灯，隐约能看到吧台与一排甜点罩子的暗影，门上的木牌写着“准备中”。她浅灰针织开衫的肩头被晒得发亮，额头一层细汗，深色工装裤的裤脚落在台阶上。@[行李箱]立在她身后的阶下，拉杆收着，那枚@[锦鲤贴纸]在正午阳光下泛着微光。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 正午阳光从画面右上方斜打，玻璃门上映出街景和她的倒影，门内暗部形成明显反差，人物侧脸有一道硬亮边\n  ambiance: 玻璃门表面被晒得发烫，热气从地面往上蒸腾，遮阳棚的影子边缘微微抖动",
-      "video_prompt": "Action: 小满把额头凑近玻璃，屈指在门面上敲了两下，停下侧耳听了一会儿，又换个角度往里张望；她不耐烦地回头看了眼街面，身后的行李箱被风带得晃了一下，箱面贴纸的边缘翘起一丝微光。\nCamera_Motion: Static\nAmbiance_Audio: 指节敲玻璃的两声闷响，蝉鸣刺耳，门内没有回应，远处街道的车流低鸣"
+      "video_prompt": "Action: 小满把额头凑近玻璃，屈指在门面上敲了两下，停下侧耳听了一会儿，又换个角度往里张望；她不耐烦地回头看了眼街面，身后的行李箱被风带得晃了一下，箱面贴纸的边缘翘起一丝微光。\nCamera_Motion: Static\nAmbiance_Audio: 指节敲玻璃的两声闷响，蝉鸣刺耳，门内没有回应，远处街道的车流低鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S03.png"
+      }
     },
     {
       "scene_id": "E5S04",
@@ -115,6 +124,9 @@
       "source_anchor": {
         "start": 144,
         "end": 184
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S04.png"
       }
     },
     {
@@ -143,6 +155,9 @@
       "source_anchor": {
         "start": 185,
         "end": 196
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S05.png"
       }
     },
     {
@@ -171,6 +186,9 @@
       "source_anchor": {
         "start": 197,
         "end": 214
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S06.png"
       }
     },
     {
@@ -187,7 +205,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏极近特写，一张小票的背面被捏在@[林小满]的拇指与食指之间，纸面印着密密的小字，其中一行加粗写着“赠饮需任意消费”，指尖正压在这一行字上，把纸面压出一道浅浅的折痕，指甲边缘泛着汗湿的亮光；背景是@[甜品店]玻璃门虚化的暖黄灯影与门外的白光，光斑散成一个个圆形。小票纸边略微卷起，纸纤维在透光里清晰可见。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 室内暖黄灯光与门外日光在纸面形成侧逆光，薄纸被透亮，印刷的黑色小字在透光里显得发灰，极浅景深\n  ambiance: 纸面细微的纤维纹理在光里浮起，指尖下缘投出一小片温热的阴影",
-      "video_prompt": "Action: 指尖沿着那行小字从左往右慢慢划过，停住，微微用力把纸面压出一道折痕；小票被轻轻转了半圈，纸边在光里晃了一下，背景的暖色光斑随之流动。\nCamera_Motion: Push In\nAmbiance_Audio: 纸面被指腹摩挲的细响，门内冰箱低沉的嗡嗡声，门外蝉鸣"
+      "video_prompt": "Action: 指尖沿着那行小字从左往右慢慢划过，停住，微微用力把纸面压出一道折痕；小票被轻轻转了半圈，纸边在光里晃了一下，背景的暖色光斑随之流动。\nCamera_Motion: Push In\nAmbiance_Audio: 纸面被指腹摩挲的细响，门内冰箱低沉的嗡嗡声，门外蝉鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S07.png"
+      }
     },
     {
       "scene_id": "E5S08",
@@ -211,6 +232,9 @@
       "source_anchor": {
         "start": 215,
         "end": 258
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S08.png"
       }
     },
     {
@@ -243,6 +267,9 @@
       "source_anchor": {
         "start": 259,
         "end": 280
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S09.png"
       }
     },
     {
@@ -268,6 +295,9 @@
       "source_anchor": {
         "start": 300,
         "end": 322
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S10.png"
       }
     },
     {
@@ -299,6 +329,9 @@
       "source_anchor": {
         "start": 323,
         "end": 339
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S11.png"
       }
     },
     {
@@ -327,6 +360,9 @@
       "source_anchor": {
         "start": 340,
         "end": 362
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S12.png"
       }
     },
     {
@@ -357,6 +393,9 @@
       "source_anchor": {
         "start": 363,
         "end": 380
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S13.png"
       }
     },
     {
@@ -386,6 +425,9 @@
       "source_anchor": {
         "start": 381,
         "end": 389
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S14.png"
       }
     },
     {
@@ -410,6 +452,9 @@
       "source_anchor": {
         "start": 390,
         "end": 420
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S15.png"
       }
     },
     {
@@ -440,6 +485,9 @@
       "source_anchor": {
         "start": 421,
         "end": 475
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S16.png"
       }
     },
     {
@@ -460,7 +508,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[甜品店]窗边桌旁，@[林小满]双手捏着那张照片举到眼前，相纸上的自己笑得眉眼弯弯，身后是一整面红色倒计时；她垂眼看着照片里的笑，嘴唇抿成一条线，拇指在相纸边缘反复摩挲，指甲刮出细微的亮痕。桌上的@[手机]亮着兑奖清单，冷光映着她的下巴；@[蛋糕]与@[咖啡杯]在一旁几乎没动，窗外午光越过她的肩头落在相纸背面。\nComposition:\n  shot_type: Close-up\n  lighting: 窗光从背后照来把相纸边缘透亮，手机屏幕的冷光从前下方照亮她的下颌与鼻尖，眼底保留一点高光，浅景深\n  ambiance: 相纸在她指间轻轻弯曲，光尘在窗光里浮动，店内安静",
-      "video_prompt": "Action: 小满把照片往眼前又凑近了些，拇指在相纸边缘慢慢摩挲，眼神从照片里的笑移到背景那片红色数字上停住，睫毛垂下来，呼吸轻轻沉了一下。\nCamera_Motion: Push In\nAmbiance_Audio: 相纸被指尖摩挲的细响，手机消息提示音远远响了两下，窗外蝉鸣"
+      "video_prompt": "Action: 小满把照片往眼前又凑近了些，拇指在相纸边缘慢慢摩挲，眼神从照片里的笑移到背景那片红色数字上停住，睫毛垂下来，呼吸轻轻沉了一下。\nCamera_Motion: Push In\nAmbiance_Audio: 相纸被指尖摩挲的细响，手机消息提示音远远响了两下，窗外蝉鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S17.png"
+      }
     },
     {
       "scene_id": "E5S18",
@@ -484,6 +535,9 @@
       "source_anchor": {
         "start": 499,
         "end": 530
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S18.png"
       }
     },
     {
@@ -513,6 +567,9 @@
       "source_anchor": {
         "start": 531,
         "end": 553
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S19.png"
       }
     },
     {
@@ -543,6 +600,9 @@
       "source_anchor": {
         "start": 554,
         "end": 563
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S20.png"
       }
     },
     {
@@ -573,6 +633,9 @@
       "source_anchor": {
         "start": 564,
         "end": 587
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S21.png"
       }
     },
     {
@@ -597,6 +660,9 @@
       "source_anchor": {
         "start": 588,
         "end": 610
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S22.png"
       }
     },
     {
@@ -627,6 +693,9 @@
       "source_anchor": {
         "start": 611,
         "end": 644
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S23.png"
       }
     },
     {
@@ -647,7 +716,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[甜品店]窗边，@[林小满]垂眼看着桌上亮着红色提醒的@[手机]，眉心又一点点拧起来，嘴唇抿成一条直线，眼底刚松下来的光暗了下去；她搭在桌沿的手慢慢收回，握住桌边，指节泛白。桌上@[蛋糕]与@[咖啡杯]还摆在原处，窗外的阳光落在她身后，把她的侧脸压进阴影里。\nComposition:\n  shot_type: Close-up\n  lighting: 手机屏幕的红光从下方映在她的眼下与鼻梁，窗外暖阳只勾出她的发梢和肩线，冷红与暖白在脸上形成对峙，浅景深\n  ambiance: 屏光一明一暗地跳，桌上的光影随震动轻颤，空气像被按了暂停",
-      "video_prompt": "Action: 小满的目光从窗外被拉回屏幕，刚松开的脸重新绷紧，眉头皱起，抿紧嘴唇；她的手慢慢从桌沿收回来抓住桌边，指节发白，屏光在她眼底一跳一跳。\nCamera_Motion: Push In\nAmbiance_Audio: 手机震动又响了半下便停，提示音还在空气里回响，窗外蝉鸣刺耳，店内音乐几乎听不见"
+      "video_prompt": "Action: 小满的目光从窗外被拉回屏幕，刚松开的脸重新绷紧，眉头皱起，抿紧嘴唇；她的手慢慢从桌沿收回来抓住桌边，指节发白，屏光在她眼底一跳一跳。\nCamera_Motion: Push In\nAmbiance_Audio: 手机震动又响了半下便停，提示音还在空气里回响，窗外蝉鸣刺耳，店内音乐几乎听不见",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E5S24.png"
+      }
     }
   ]
 }

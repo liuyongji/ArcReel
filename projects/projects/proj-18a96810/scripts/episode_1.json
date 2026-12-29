@@ -87,7 +87,10 @@
       "source_text": "",
       "scene_id": "E1S03",
       "image_prompt": "Scene: 近景，@[林小满]坐在@[写字楼工位]前，齐肩黑直发别在耳后，嘴里还含着半口饭，腮帮微微鼓着，浅灰针织开衫的领口有点歪，胸前工牌垂下；她正慢慢抬起头，眼睛圆睁，瞳孔缩着，下颌与颧骨被屏幕的红光从下往上映出暖红边。身后隔断贴满层层叠叠的便签，头顶日光灯管横在画面上缘，桌面还摊着半开的@[盒饭]与亮着屏的@[手机]。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 头顶日光灯管冷白顶光（约 5000K）压在发顶与肩线上，手机屏幕的红光自下方托起下颌与眼窝，形成下亮上暗的冷热夹光，浅景深虚化背后便签墙\n  ambiance: 便签纸角被空气拂得轻颤，工位隔断上的影子随红光微微晃动",
-      "video_prompt": "Action: 咀嚼的动作停住，喉头上下动了一下把饭咽下去，头缓缓抬起，眼睛由屏幕方向移向正前方，瞳孔骤然收缩一下，睫毛跟着一颤；红光在她脸颊上随屏幕闪动明灭。\nCamera_Motion: Push In\nAmbiance_Audio: 日光灯管的轻微嗡鸣，远处稀疏的键盘敲击声，吞咽的细微声响"
+      "video_prompt": "Action: 咀嚼的动作停住，喉头上下动了一下把饭咽下去，头缓缓抬起，眼睛由屏幕方向移向正前方，瞳孔骤然收缩一下，睫毛跟着一颤；红光在她脸颊上随屏幕闪动明灭。\nCamera_Motion: Push In\nAmbiance_Audio: 日光灯管的轻微嗡鸣，远处稀疏的键盘敲击声，吞咽的细微声响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S03.png"
+      }
     },
     {
       "duration_seconds": 8,
@@ -116,6 +119,9 @@
       "source_anchor": {
         "start": 891,
         "end": 922
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S04.png"
       }
     },
     {
@@ -138,6 +144,9 @@
       "source_anchor": {
         "start": 923,
         "end": 941
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S05.png"
       }
     },
     {
@@ -152,7 +161,10 @@
       "source_text": "",
       "scene_id": "E1S06",
       "image_prompt": "Scene: 空镜，@[写字楼工位]的桌角放着一只透明水杯，杯里的水面泛起一圈圈细纹，水线在杯壁上微微起伏；上方横着一根日光灯管，灯管表面泛着冷白的光。背景是贴满便签与便利贴的磨砂隔断，纸角竖起，成排格子间空无一人，文件堆与椅背在冷光里排成整齐的暗影。\nComposition:\n  shot_type: Close-up\n  lighting: 头顶日光灯管的冷白直射光（约 5000K）打在杯身与隔断上，水杯在桌面投下一小片透亮的折射光斑，浅景深\n  ambiance: 水面涟漪缓慢扩散，灯管轻颤使冷白光在磨砂隔断上出现细密的抖动，空气像被震动搅乱",
-      "video_prompt": "Action: 杯里的水面荡出一圈圈细纹并缓慢向外扩散，水线在杯壁上来回晃；头顶灯管轻微颤动，冷白光在磨砂隔断与便签上抖出一层层波纹，成排便签的纸角齐齐轻颤。\nCamera_Motion: Tilt Up\nAmbiance_Audio: 低频震动的持续嗡鸣，杯壁与桌面相碰的极轻响声，远处模糊的人声低语"
+      "video_prompt": "Action: 杯里的水面荡出一圈圈细纹并缓慢向外扩散，水线在杯壁上来回晃；头顶灯管轻微颤动，冷白光在磨砂隔断与便签上抖出一层层波纹，成排便签的纸角齐齐轻颤。\nCamera_Motion: Tilt Up\nAmbiance_Audio: 低频震动的持续嗡鸣，杯壁与桌面相碰的极轻响声，远处模糊的人声低语",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S06.png"
+      }
     },
     {
       "duration_seconds": 7,
@@ -181,6 +193,9 @@
       "source_anchor": {
         "start": 960,
         "end": 996
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S07.png"
       }
     },
     {
@@ -203,6 +218,9 @@
       "source_anchor": {
         "start": 997,
         "end": 1021
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S08.png"
       }
     },
     {
@@ -236,6 +254,9 @@
       "source_anchor": {
         "start": 1021,
         "end": 1069
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S09.png"
       }
     },
     {
@@ -252,7 +273,10 @@
       "source_text": "",
       "scene_id": "E1S10",
       "image_prompt": "Scene: 特写，办公桌下方的暗处，一只攥紧的手贴着桌板内侧，指节泛白，指甲一点点掐进掌心，掌纹被压出几道浅红的印子；腕上是浅灰针织开衫的袖口，布料被捏出深深的褶皱。桌板底边在光里切成一道斜的暗线，手指一半浸在暗部、一半被桌缝漏下的光扫到。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 桌板下几乎没有直射光，只有桌面缝隙漏下的冷白细光斜切过指节，指腹边缘泛出微弱的皮肤透光，浅景深，高对比的暗部\n  ambiance: 桌下的阴影浓重，细小的浮尘在漏下的光缝里浮游",
-      "video_prompt": "Action: 手指一点点收紧，指节由白转红，指甲更深地掐进掌心，掌纹被压出浅红的印子；整只手背轻轻发颤，袖口的褶皱随着用力堆叠起来。\nCamera_Motion: Push In\nAmbiance_Audio: 衣袖布料摩擦的窸窣声，压在桌板外变得闷钝的人声，极力克制的浅浅呼吸"
+      "video_prompt": "Action: 手指一点点收紧，指节由白转红，指甲更深地掐进掌心，掌纹被压出浅红的印子；整只手背轻轻发颤，袖口的褶皱随着用力堆叠起来。\nCamera_Motion: Push In\nAmbiance_Audio: 衣袖布料摩擦的窸窣声，压在桌板外变得闷钝的人声，极力克制的浅浅呼吸",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S10.png"
+      }
     },
     {
       "duration_seconds": 6,
@@ -272,6 +296,9 @@
       "source_anchor": {
         "start": 1070,
         "end": 1115
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S11.png"
       }
     },
     {
@@ -294,6 +321,9 @@
       "source_anchor": {
         "start": 1116,
         "end": 1134
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S12.png"
       }
     },
     {
@@ -350,6 +380,9 @@
       "source_anchor": {
         "start": 1177,
         "end": 1183
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S14.png"
       }
     },
     {
@@ -373,6 +406,9 @@
       "source_anchor": {
         "start": 1184,
         "end": 1196
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S15.png"
       }
     },
     {
@@ -711,6 +747,9 @@
       "source_anchor": {
         "start": 1425,
         "end": 1468
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S25.png"
       }
     },
     {
@@ -739,6 +778,9 @@
       "source_anchor": {
         "start": 1469,
         "end": 1497
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E1S26.png"
       }
     }
   ],
@@ -752,10 +794,10 @@
   },
   "metadata": {
     "created_at": "2026-12-02T06:28:20.888702+00:00",
-    "updated_at": "2026-12-28T08:49:25.858868+00:00",
+    "updated_at": "2026-12-29T01:35:15.419750+00:00",
     "generator": "deepseek-flash",
     "status": "draft",
     "revision_source_digest": "f29f859ec120926a7764825450228021288723692e2c271c46491886c7ddd6f8",
-    "revision": 10
+    "revision": 11
   }
 }

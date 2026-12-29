@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:20.124077+00:00",
-    "updated_at": "2026-12-28T03:39:20.124077+00:00",
+    "updated_at": "2026-12-29T01:35:24.204432+00:00",
     "revision_source_digest": "ced3199071943801da85a523dc7da4d832c497e149a263bbd026f2c8d4cbb0b3",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -34,7 +34,10 @@
       "utterances": [],
       "source_text": "画面：格子 1，会议室。HR 把辞职申请推回来。\n音效：笔帽“啪”地合上。",
       "image_prompt": "Scene: 竖屏特写，@[写字楼会议室]的浅木色长桌中央，一张打印好的@[辞职信]被@[HR]戴着细银手链的手从桌对侧推回来，纸面顺着桌面滑到桌沿停住，页首“辞职信”三字清晰，纸边微微翘起；从画面下方伸入@[林小满]的手指，指尖正按在纸角上，被推回的瞬间僵住没有收回。桌面搁着一支合上笔帽的黑色签字笔，纸旁露出半张会议桌的浅木纹，后方磨砂玻璃墙透进冷白灯光。\nComposition:\n  shot_type: Close-up\n  lighting: 会议室磨砂玻璃透进的冷白顶光（约 5500K）均匀铺在桌面上，纸面泛着一层柔亮反光，签字笔金属笔夹勾出一道细高光，浅景深把远端虚化\n  ambiance: 桌上空气沉静，纸页滑过木面的细微摩擦还未落定，冷白光在玻璃墙上化成一片均匀的光雾",
-      "video_prompt": "Action: 那只手把辞职信沿着桌面缓缓推回来，纸张滑过木纹在桌沿停住；对面伸来的指尖正按在纸角上，被推得微微一缩却没有收回，悬在纸边轻轻发抖；随后一支签字笔被按下去，笔帽“啪”地合上。\nCamera_Motion: Push In\nAmbiance_Audio: 纸张划过木面的沙沙声，一声清脆的笔帽“啪”，会议室空调极轻的低鸣"
+      "video_prompt": "Action: 那只手把辞职信沿着桌面缓缓推回来，纸张滑过木纹在桌沿停住；对面伸来的指尖正按在纸角上，被推得微微一缩却没有收回，悬在纸边轻轻发抖；随后一支签字笔被按下去，笔帽“啪”地合上。\nCamera_Motion: Push In\nAmbiance_Audio: 纸张划过木面的沙沙声，一声清脆的笔帽“啪”，会议室空调极轻的低鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S01.png"
+      }
     },
     {
       "scene_id": "E2S02",
@@ -63,6 +66,9 @@
       "source_anchor": {
         "start": 88,
         "end": 98
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S02.png"
       }
     },
     {
@@ -93,6 +99,9 @@
       "source_anchor": {
         "start": 99,
         "end": 114
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S03.png"
       }
     },
     {
@@ -122,6 +131,9 @@
       "source_anchor": {
         "start": 146,
         "end": 196
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S04.png"
       }
     },
     {
@@ -151,6 +163,9 @@
       "source_anchor": {
         "start": 197,
         "end": 221
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S05.png"
       }
     },
     {
@@ -170,7 +185,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，@[城市街道]的便利店台阶前，@[阿乔]把@[手机]换到掌心扣住、手臂横在胸前，另一只手撑开凑过来的@[林小满]的额头，浅棕短卷发甩到脸侧，翻了个白眼却先憋不住笑；@[林小满]弯腰向前，浅灰针织开衫的下摆被拉得斜了，脚尖踮起。便利店招牌的红绿光与街边暖黄路灯混在两人身上，路面反着湿润的光，玻璃门内货架的灯一排排亮着。\nComposition:\n  shot_type: Medium Shot\n  lighting: 便利店招牌的红绿霓虹与暖黄路灯共同打在两人身上，形成斑驳的彩色边缘光，面部主体由门内冷白光补亮，背景街道车灯拖成虚化的光斑\n  ambiance: 傍晚的街道热闹而松弛，两人的影子在台阶上叠成一团",
-      "video_prompt": "Action: 阿乔把手机往怀里一扣，另一只手掌抵住小满的额头把她推远，自己先翻了个白眼，随即憋不住笑出声、肩膀一抖；小满扑了个空，脚尖在地面蹭了一下，抬手去拨开抵在额头的手。\nCamera_Motion: Static\nAmbiance_Audio: 便利店门铃的叮咚声，街边电动车驶过的马达声，两人压不住的笑骂与衣料摩擦声"
+      "video_prompt": "Action: 阿乔把手机往怀里一扣，另一只手掌抵住小满的额头把她推远，自己先翻了个白眼，随即憋不住笑出声、肩膀一抖；小满扑了个空，脚尖在地面蹭了一下，抬手去拨开抵在额头的手。\nCamera_Motion: Static\nAmbiance_Audio: 便利店门铃的叮咚声，街边电动车驶过的马达声，两人压不住的笑骂与衣料摩擦声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S06.png"
+      }
     },
     {
       "scene_id": "E2S07",
@@ -199,6 +217,9 @@
       "source_anchor": {
         "start": 222,
         "end": 268
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S07.png"
       }
     },
     {
@@ -227,6 +248,9 @@
       "source_anchor": {
         "start": 269,
         "end": 284
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S08.png"
       }
     },
     {
@@ -256,6 +280,9 @@
       "source_anchor": {
         "start": 285,
         "end": 302
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S09.png"
       }
     },
     {
@@ -284,6 +311,9 @@
       "source_anchor": {
         "start": 321,
         "end": 389
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S10.png"
       }
     },
     {
@@ -302,7 +332,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏极近特写，@[出租屋]地板上摊开的一张@[奖品清单]局部，纸面上印着一行密密的条款小字，其中“最终解释权归主办方所有”一行被荧光笔的黄色颜料一遍遍洇过，颜色叠得发亮；@[林小满]的右手握着一支透明笔杆的荧光笔，笔尖正压在这行字的末尾，压着纸边的左手食指指节泛白，纸背被划出一道浅痕。暖黄台灯光圈圈住这一小块纸面，四周暗下去。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 台灯暖黄光（约 3000K）从右上方斜切在纸面上，荧光黄在光里透着亮，纸纤维的纹理清晰，手指边缘被勾出一圈暖边，浅景深只允许这一行字清楚\n  ambiance: 纸面在灯下泛着微微的光，荧光颜料一点刺鼻的气味在空气里沉着",
-      "video_prompt": "Action: 荧光笔的笔尖沿着字行慢慢向右划过去，在末尾停下后又被重重压了一下，荧光颜料在字上粘得更亮；按着纸边的食指指节一点点收紧泛白，笔尖悬起半寸又落下，在最后几个字上圈出一道回环。\nCamera_Motion: Zoom In\nAmbiance_Audio: 笔尖在纸上反复摩擦的沙沙声，纸边被压弯的细响，夜晚房间的安静底噪"
+      "video_prompt": "Action: 荧光笔的笔尖沿着字行慢慢向右划过去，在末尾停下后又被重重压了一下，荧光颜料在字上粘得更亮；按着纸边的食指指节一点点收紧泛白，笔尖悬起半寸又落下，在最后几个字上圈出一道回环。\nCamera_Motion: Zoom In\nAmbiance_Audio: 笔尖在纸上反复摩擦的沙沙声，纸边被压弯的细响，夜晚房间的安静底噪",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S11.png"
+      }
     },
     {
       "scene_id": "E2S12",
@@ -331,6 +364,9 @@
       "source_anchor": {
         "start": 390,
         "end": 406
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S12.png"
       }
     },
     {
@@ -360,6 +396,9 @@
       "source_anchor": {
         "start": 407,
         "end": 460
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S13.png"
       }
     },
     {
@@ -380,7 +419,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: '@[内心小剧场]：大面积留白的浅白水墨空间里，@[林小满]的侧影立在一列物件的队首，齐肩黑直发别在耳后，仰头望向上方；她身侧依次悬浮着深红封皮的@[护照]、浅色硬壳的@[行李箱]与那枚红白相间的@[锦鲤贴纸]，三者排成受封仪仗般的直线，边缘泛着微光。上方有细长的光带垂落，脚下墨色水纹铺成一条向远处延伸的路，纸片在光带里缓缓打着旋。'\nComposition:\n  shot_type: Long Shot\n  lighting: 无方向性的柔和散射白光充满画面，护照烫金与锦鲤贴纸边缘透出一圈细亮轮廓光，墨色水纹呈深浅灰阶，整体高调明亮\n  ambiance: 光带垂落时带起细小的光尘，墨色水纹在脚下缓慢流动如活水",
-      "video_prompt": "Action: 光带自上方缓缓垂落，把护照、行李箱与锦鲤贴纸依次照亮，它们在空中一字排开轻轻浮动；小满的侧影挺直背脊，抬手按在胸口，发梢被从下方升起的气流轻轻掀起，脚下的墨色水纹向远处一圈圈荡开。\nCamera_Motion: Tilt Up\nAmbiance_Audio: 空旷空间里的轻微回响，水波荡开的细碎声，光带流动的极轻嗡鸣"
+      "video_prompt": "Action: 光带自上方缓缓垂落，把护照、行李箱与锦鲤贴纸依次照亮，它们在空中一字排开轻轻浮动；小满的侧影挺直背脊，抬手按在胸口，发梢被从下方升起的气流轻轻掀起，脚下的墨色水纹向远处一圈圈荡开。\nCamera_Motion: Tilt Up\nAmbiance_Audio: 空旷空间里的轻微回响，水波荡开的细碎声，光带流动的极轻嗡鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S14.png"
+      }
     },
     {
       "scene_id": "E2S15",
@@ -402,6 +444,9 @@
       "source_anchor": {
         "start": 479,
         "end": 517
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S15.png"
       }
     },
     {
@@ -430,6 +475,9 @@
       "source_anchor": {
         "start": 518,
         "end": 533
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S16.png"
       }
     },
     {
@@ -454,6 +502,9 @@
       "source_anchor": {
         "start": 534,
         "end": 577
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S17.png"
       }
     },
     {
@@ -478,6 +529,9 @@
       "source_anchor": {
         "start": 561,
         "end": 577
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S18.png"
       }
     },
     {
@@ -502,6 +556,9 @@
       "source_anchor": {
         "start": 578,
         "end": 608
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S19.png"
       }
     },
     {
@@ -524,6 +581,9 @@
       "source_anchor": {
         "start": 578,
         "end": 608
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E2S20.png"
       }
     }
   ]

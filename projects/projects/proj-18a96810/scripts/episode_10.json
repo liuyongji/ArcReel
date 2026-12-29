@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:28.368845+00:00",
-    "updated_at": "2026-12-28T03:39:28.368845+00:00",
+    "updated_at": "2026-12-29T01:36:54.089443+00:00",
     "revision_source_digest": "0b0843026165ff9a0f5afc9fb1734f8f83fdd5dfab27227e95e3f09b34e60638",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -37,6 +37,9 @@
       "source_anchor": {
         "start": 61,
         "end": 86
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S01.png"
       }
     },
     {
@@ -57,6 +60,9 @@
       "source_anchor": {
         "start": 87,
         "end": 112
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S02.png"
       }
     },
     {
@@ -85,6 +91,9 @@
       "source_anchor": {
         "start": 113,
         "end": 125
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S03.png"
       }
     },
     {
@@ -107,6 +116,9 @@
       "source_anchor": {
         "start": 126,
         "end": 137
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S04.png"
       }
     },
     {
@@ -135,6 +147,9 @@
       "source_anchor": {
         "start": 157,
         "end": 190
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S05.png"
       }
     },
     {
@@ -163,6 +178,9 @@
       "source_anchor": {
         "start": 191,
         "end": 206
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S06.png"
       }
     },
     {
@@ -191,6 +209,9 @@
       "source_anchor": {
         "start": 207,
         "end": 221
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S07.png"
       }
     },
     {
@@ -219,6 +240,9 @@
       "source_anchor": {
         "start": 222,
         "end": 232
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S08.png"
       }
     },
     {
@@ -241,6 +265,9 @@
       "source_anchor": {
         "start": 233,
         "end": 255
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S09.png"
       }
     },
     {
@@ -263,6 +290,9 @@
       "source_anchor": {
         "start": 233,
         "end": 255
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S10.png"
       }
     },
     {
@@ -291,6 +321,9 @@
       "source_anchor": {
         "start": 267,
         "end": 288
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S11.png"
       }
     },
     {
@@ -313,6 +346,9 @@
       "source_anchor": {
         "start": 308,
         "end": 332
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S12.png"
       }
     },
     {
@@ -341,6 +377,9 @@
       "source_anchor": {
         "start": 333,
         "end": 355
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S13.png"
       }
     },
     {
@@ -369,6 +408,9 @@
       "source_anchor": {
         "start": 356,
         "end": 380
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S14.png"
       }
     },
     {
@@ -397,6 +439,9 @@
       "source_anchor": {
         "start": 381,
         "end": 397
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S15.png"
       }
     },
     {
@@ -419,6 +464,9 @@
       "source_anchor": {
         "start": 398,
         "end": 413
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S16.png"
       }
     },
     {
@@ -445,6 +493,9 @@
       "source_anchor": {
         "start": 398,
         "end": 432
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S17.png"
       }
     },
     {
@@ -465,6 +516,9 @@
       "source_anchor": {
         "start": 433,
         "end": 453
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S18.png"
       }
     },
     {
@@ -491,6 +545,9 @@
       "source_anchor": {
         "start": 454,
         "end": 475
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S19.png"
       }
     },
     {
@@ -517,6 +574,9 @@
       "source_anchor": {
         "start": 494,
         "end": 533
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S20.png"
       }
     },
     {
@@ -543,6 +603,9 @@
       "source_anchor": {
         "start": 494,
         "end": 533
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S21.png"
       }
     },
     {
@@ -569,6 +632,9 @@
       "source_anchor": {
         "start": 494,
         "end": 533
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S22.png"
       }
     },
     {
@@ -591,6 +657,9 @@
       "source_anchor": {
         "start": 534,
         "end": 550
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S23.png"
       }
     },
     {
@@ -613,6 +682,9 @@
       "source_anchor": {
         "start": 550,
         "end": 569
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S24.png"
       }
     },
     {
@@ -633,6 +705,9 @@
       "source_anchor": {
         "start": 550,
         "end": 569
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S25.png"
       }
     },
     {
@@ -661,6 +736,9 @@
       "source_anchor": {
         "start": 570,
         "end": 599
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E10S26.png"
       }
     }
   ]
