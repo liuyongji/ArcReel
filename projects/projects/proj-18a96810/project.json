@@ -695,7 +695,8 @@
     "老家车站": {
       "description": "小城火车站出站口，水泥广场与旧站牌，接站人群举着牌子来回张望，傍晚天光泛着暖黄。",
       "scene_sheet": "scenes/老家车站.png",
-      "aliases": []
+      "aliases": [],
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     "老家房间": {
       "description": "老家旧卧室，靠墙一张旧书桌和旧床，母亲新换的浅色床单，窗棂外是树影与暖色天光，家具带着岁月的磨痕。",
@@ -762,7 +763,8 @@
     "辞职信": {
       "description": "一张打印好的白色信函，纸面整洁，页首仅有一行清晰的中文标题“辞职信”，正文虚化留白；画面只出现信纸，无人物、无手部。",
       "prop_sheet": "props/辞职信.png",
-      "aliases": []
+      "aliases": [],
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     "护照": {
       "description": "深红色封皮的小本子，封面有烫金压纹与磨砂质感，纸页边缘略带磨损。",
@@ -863,7 +865,7 @@
   "narration_delivery": "post_production",
   "metadata": {
     "created_at": "2026-12-02T06:14:31.582469+00:00",
-    "updated_at": "2026-12-30T03:07:43.706150+00:00"
+    "updated_at": "2026-12-30T03:19:03.074056+00:00"
   },
   "episode_target_duration": 180,
   "style_template_id": "live_premium_drama",
