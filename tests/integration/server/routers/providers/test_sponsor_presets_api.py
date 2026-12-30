@@ -36,6 +36,7 @@ METASO_EXPECTED = {
     "seedance-2.0": ("minimax-h3", METASO_H3_PATHS),
     "seedance-2.5": ("minimax-h3", METASO_H3_PATHS),
     "happywan": ("minimax-h3", METASO_H3_PATHS),
+    "MiniMax-H3-Image": ("metaso-image", None),
 }
 
 

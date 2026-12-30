@@ -1,0 +1,57 @@
+{
+  "kind": "declarative",
+  "media_type": "image",
+  "schema_version": "1.0.0",
+  "meta": {
+    "name": "Metaso Image",
+    "author": "ArcReel",
+    "version": "1.0.0",
+    "hints": {"suggested_models": [{"id": "MiniMax-H3-Image"}]}
+  },
+  "auth": {"headers": {"Authorization": "Bearer {{ api_key }}"}},
+  "inputs": {
+    "refs": {"source": "reference_images", "encoding": "data_uri"}
+  },
+  "defaults": {"aspect_ratio": "16:9", "resolution": "2K"},
+  "submit": {
+    "method": "POST",
+    "url": "{{ base_url }}/api/minimax/v2/image_generation",
+    "body": {
+      "model": "{{ model }}",
+      "prompt": "{{ prompt }}",
+      "size": "{{ width }}x{{ height }}",
+      "images": [
+        {
+          "$each": {
+            "in": "inputs.refs",
+            "as": "ref",
+            "item": {"image_url": "{{ ref }}"}
+          }
+        }
+      ],
+      "seed": "{{ seed }}"
+    },
+    "extract": {"task_id": ["$.task_id"]}
+  },
+  "poll": {
+    "method": "GET",
+    "url": "{{ base_url }}/api/minimax/v2/query/image_generation/{{ task_id }}",
+    "expire_on_404": false,
+    "extract": {
+      "status": ["$.task.status"],
+      "image_url": ["$.task.content.url"],
+      "error": ["$.task.error_message"]
+    }
+  },
+  "status_map": {
+    "queued": "queued",
+    "running": "running",
+    "succeeded": "succeeded",
+    "failed": "failed"
+  },
+  "capabilities": {
+    "text_to_image": true,
+    "image_to_image": true,
+    "max_reference_images": 3
+  }
+}

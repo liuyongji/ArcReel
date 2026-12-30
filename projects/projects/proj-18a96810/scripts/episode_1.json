@@ -68,7 +68,8 @@
       "source_anchor": {
         "start": 852,
         "end": 890
-      }
+      },
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     {
       "duration_seconds": 5,
@@ -196,7 +197,8 @@
       },
       "generated_assets": {
         "storyboard_image": "storyboards/scene_E1S07.png"
-      }
+      },
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     {
       "duration_seconds": 6,
@@ -275,8 +277,16 @@
       "image_prompt": "Scene: 特写，办公桌下方的暗处，一只攥紧的手贴着桌板内侧，指节泛白，指甲一点点掐进掌心，掌纹被压出几道浅红的印子；腕上是浅灰针织开衫的袖口，布料被捏出深深的褶皱。桌板底边在光里切成一道斜的暗线，手指一半浸在暗部、一半被桌缝漏下的光扫到。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 桌板下几乎没有直射光，只有桌面缝隙漏下的冷白细光斜切过指节，指腹边缘泛出微弱的皮肤透光，浅景深，高对比的暗部\n  ambiance: 桌下的阴影浓重，细小的浮尘在漏下的光缝里浮游",
       "video_prompt": "Action: 手指一点点收紧，指节由白转红，指甲更深地掐进掌心，掌纹被压出浅红的印子；整只手背轻轻发颤，袖口的褶皱随着用力堆叠起来。\nCamera_Motion: Push In\nAmbiance_Audio: 衣袖布料摩擦的窸窣声，压在桌板外变得闷钝的人声，极力克制的浅浅呼吸",
       "generated_assets": {
-        "storyboard_image": "storyboards/scene_E1S10.png"
-      }
+        "storyboard_image": "storyboards/scene_E1S10.png",
+        "storyboard_last_image": null,
+        "video_clip": null,
+        "video_thumbnail": null,
+        "video_uri": null,
+        "narration_audio": null,
+        "status": "storyboard_ready",
+        "video_generated_at": null
+      },
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     {
       "duration_seconds": 6,
@@ -794,10 +804,10 @@
   },
   "metadata": {
     "created_at": "2026-12-02T06:28:20.888702+00:00",
-    "updated_at": "2026-12-29T01:35:15.419750+00:00",
+    "updated_at": "2026-12-30T03:07:43.312250+00:00",
     "generator": "deepseek-flash",
     "status": "draft",
     "revision_source_digest": "f29f859ec120926a7764825450228021288723692e2c271c46491886c7ddd6f8",
-    "revision": 11
+    "revision": 18
   }
 }

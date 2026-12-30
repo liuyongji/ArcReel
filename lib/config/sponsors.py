@@ -106,10 +106,11 @@ SPONSOR_PRESETS: Mapping[str, SponsorPreset] = MappingProxyType(
                 }
             ),
         ),
-        # 秘塔科技：视频生成走与 MiniMax 官方同构的 H3 v2 协议，但全部挂在其自有域名的
+        # 秘塔科技：视频与图像生成走与 MiniMax 官方同构的 H3 v2 协议，但全部挂在其自有域名的
         # /api/minimax 子路径下；base_url 必须保持裸域名（路径覆盖按原样 base_url 拼接），
         # 模型发现因此在 discovery_base_url 单列。seedance-* 与 happywan 名字推断会落到方舟 /
-        # 百炼端点，统一改写到 minimax-h3（与官方 H3 端点共用同一份声明式请求）。
+        # 百炼端点，统一改写到 minimax-h3（与官方 H3 端点共用同一份声明式请求）；图像模型
+        # MiniMax-H3-Image 推断出的 minimax-h3-image 是官方同步端点，改写到 metaso-image。
         "metaso": SponsorPreset(
             id="metaso",
             display_name="秘塔科技",
@@ -126,6 +127,8 @@ SPONSOR_PRESETS: Mapping[str, SponsorPreset] = MappingProxyType(
                 DiscoveryEndpointRule("ark-seedance-2", "minimax-h3", re.compile(r"seedance-")),
                 DiscoveryEndpointRule("ark-seedance-2-5", "minimax-h3", re.compile(r"seedance-")),
                 DiscoveryEndpointRule("dashscope-happywan-video", "minimax-h3"),
+                # 图像生成与视频同挂 /api/minimax 子路径，请求地址烤在端点定义里，无需路径覆盖。
+                DiscoveryEndpointRule("minimax-h3-image", "metaso-image"),
             ),
             endpoint_path_overrides=MappingProxyType(
                 {

@@ -30,6 +30,8 @@ production/sprites/
 !/projects/projects/proj-18a96810/
 # 资产版本历史快照为派生数据且体积大（600MB+），不再入库同步
 projects/projects/proj-18a96810/versions/
+# 应用回收站（已删除素材的暂存备份）
+**/.arcreel/trash/
 # 脚本与时间线的修订历史同为应用写入的派生数据，仅本地保留
 projects/projects/proj-18a96810/revisions/
 

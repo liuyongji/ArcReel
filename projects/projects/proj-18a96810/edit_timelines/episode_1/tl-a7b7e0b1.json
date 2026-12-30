@@ -5,16 +5,16 @@
   "name": "剪法 1",
   "created_at": "2026-12-28T03:08:01.692375Z",
   "next_clip_number": 27,
-  "next_audio_number": 1,
+  "next_audio_number": 10,
   "latest": {
-    "number": 1,
-    "parent": null,
+    "number": 2,
+    "parent": 1,
     "author": {
       "kind": "creator",
       "user_id": "default"
     },
-    "summary": "按当前脚本机械新建：每个视频单元整段使用、全部硬切",
-    "created_at": "2026-12-28T03:08:01.692375Z",
+    "summary": "导入第一集旁白配音：9 条台词按字幕时间摆上音轨",
+    "created_at": "2026-12-30T02:11:18.297879Z",
     "content": {
       "clips": [
         {
@@ -460,9 +460,128 @@
           "transition_to_next": null
         }
       ],
-      "audio_clips": []
+      "audio_clips": [
+        {
+          "id": "a1",
+          "material_id": "mat_b98e5c049d1bb843",
+          "content_version_id": "426e685cbf6044b19fe95d9523f46c39",
+          "role": "voiceover",
+          "start_us": 15400000,
+          "in_us": 0,
+          "out_us": 5401958,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a2",
+          "material_id": "mat_2a58246765a3ba64",
+          "content_version_id": "6cc99888442f45289661a14c12b6e9a3",
+          "role": "voiceover",
+          "start_us": 34400000,
+          "in_us": 0,
+          "out_us": 1751270,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a3",
+          "material_id": "mat_fc0fdcd2ee31904f",
+          "content_version_id": "a124693908d04665b18a1e91c3a81e27",
+          "role": "voiceover",
+          "start_us": 47400000,
+          "in_us": 0,
+          "out_us": 2012494,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a4",
+          "material_id": "mat_05975c751f536976",
+          "content_version_id": "37b90cf8352b4845900b80ef764e110c",
+          "role": "voiceover",
+          "start_us": 49900000,
+          "in_us": 0,
+          "out_us": 2449958,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a5",
+          "material_id": "mat_596e7cbe13b1f9b7",
+          "content_version_id": "6eecc0ff656c437f8e48ce719785b154",
+          "role": "voiceover",
+          "start_us": 97400000,
+          "in_us": 0,
+          "out_us": 4561958,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a6",
+          "material_id": "mat_9631d7882b60fc7a",
+          "content_version_id": "6158745df6a64b0ab7f79b6b0b40555c",
+          "role": "voiceover",
+          "start_us": 111400000,
+          "in_us": 0,
+          "out_us": 5303923,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a7",
+          "material_id": "mat_5831c943219677a5",
+          "content_version_id": "4fbfc8e4bfb543758145c7ce15c41e21",
+          "role": "voiceover",
+          "start_us": 126400000,
+          "in_us": 0,
+          "out_us": 3169958,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a8",
+          "material_id": "mat_4696752649f40e08",
+          "content_version_id": "bd67db7eca734b0fa4066d37fedcc198",
+          "role": "voiceover",
+          "start_us": 151400000,
+          "in_us": 0,
+          "out_us": 3409958,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a9",
+          "material_id": "mat_2048f65ae266eb28",
+          "content_version_id": "7ce2bcf4fbf245af89d9bfd82503cc4e",
+          "role": "voiceover",
+          "start_us": 166400000,
+          "in_us": 0,
+          "out_us": 2952902,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        }
+      ]
     },
-    "changed_clip_ids": null,
+    "changed_clip_ids": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9"
+    ],
     "restored_from": null
   }
 }
