@@ -862,7 +862,8 @@
     "笔记本": {
       "description": "一本翻旧的软皮笔记本，页面上手写着清单与日期，夹着一张泡软的贴纸。",
       "prop_sheet": "props/笔记本.png",
-      "aliases": []
+      "aliases": [],
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     "药盒": {
       "description": "几盒白色药盒与铝箔药板，摆在桌角，盒身贴着处方标签。",
@@ -873,7 +874,7 @@
   "narration_delivery": "post_production",
   "metadata": {
     "created_at": "2026-12-02T06:14:31.582469+00:00",
-    "updated_at": "2026-12-30T05:01:20.598734+00:00"
+    "updated_at": "2026-12-30T06:54:35.828694+00:00"
   },
   "episode_target_duration": 180,
   "style_template_id": "live_premium_drama",

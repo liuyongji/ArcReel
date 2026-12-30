@@ -5,16 +5,16 @@
   "name": "剪法 1",
   "created_at": "2026-12-28T03:08:01.692375Z",
   "next_clip_number": 27,
-  "next_audio_number": 10,
+  "next_audio_number": 11,
   "latest": {
-    "number": 2,
-    "parent": 1,
+    "number": 4,
+    "parent": 3,
     "author": {
       "kind": "creator",
       "user_id": "default"
     },
-    "summary": "导入第一集旁白配音：9 条台词按字幕时间摆上音轨",
-    "created_at": "2026-12-30T02:11:18.297879Z",
+    "summary": "删除 旁白 E1S04·1",
+    "created_at": "2026-12-30T06:23:19.289801Z",
     "content": {
       "clips": [
         {
@@ -572,15 +572,7 @@
       ]
     },
     "changed_clip_ids": [
-      "a1",
-      "a2",
-      "a3",
-      "a4",
-      "a5",
-      "a6",
-      "a7",
-      "a8",
-      "a9"
+      "a10"
     ],
     "restored_from": null
   }

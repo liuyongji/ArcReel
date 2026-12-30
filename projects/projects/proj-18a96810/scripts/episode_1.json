@@ -80,18 +80,26 @@
         "写字楼工位"
       ],
       "props": [
-        "手机",
-        "盒饭"
+        "手机"
       ],
       "scene_description": "近景：小满嘴里还含着半口饭，慢慢抬起头，红光从下往上映着她的脸，瞳孔骤然收缩；身后的隔断上贴满便签，头顶日光灯轻微嗡响。",
       "utterances": [],
       "source_text": "",
       "scene_id": "E1S03",
-      "image_prompt": "Scene: 近景，@[林小满]坐在@[写字楼工位]前，齐肩黑直发别在耳后，嘴里还含着半口饭，腮帮微微鼓着，浅灰针织开衫的领口有点歪，胸前工牌垂下；她正慢慢抬起头，眼睛圆睁，瞳孔缩着，下颌与颧骨被屏幕的红光从下往上映出暖红边。身后隔断贴满层层叠叠的便签，头顶日光灯管横在画面上缘，桌面还摊着半开的@[盒饭]与亮着屏的@[手机]。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 头顶日光灯管冷白顶光（约 5000K）压在发顶与肩线上，手机屏幕的红光自下方托起下颌与眼窝，形成下亮上暗的冷热夹光，浅景深虚化背后便签墙\n  ambiance: 便签纸角被空气拂得轻颤，工位隔断上的影子随红光微微晃动",
+      "image_prompt": "Scene: 近景，@[林小满]坐在@[写字楼工位]前，齐肩黑直发别在耳后，嘴里还含着半口饭，腮帮微微鼓着，浅灰针织开衫的领口有点歪，胸前工牌垂下；她正慢慢抬起头，眼睛圆睁，瞳孔缩着，下颌与颧骨被屏幕的红光从下往上映出暖红边。身后隔断贴满层层叠叠的便签，头顶日光灯管横在画面上缘，桌面是亮着屏的@[手机]。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 头顶日光灯管冷白顶光（约 5000K）压在发顶与肩线上，手机屏幕的红光自下方托起下颌与眼窝，形成下亮上暗的冷热夹光，浅景深虚化背后便签墙\n  ambiance: 便签纸角被空气拂得轻颤，工位隔断上的影子随红光微微晃动",
       "video_prompt": "Action: 咀嚼的动作停住，喉头上下动了一下把饭咽下去，头缓缓抬起，眼睛由屏幕方向移向正前方，瞳孔骤然收缩一下，睫毛跟着一颤；红光在她脸颊上随屏幕闪动明灭。\nCamera_Motion: Push In\nAmbiance_Audio: 日光灯管的轻微嗡鸣，远处稀疏的键盘敲击声，吞咽的细微声响",
       "generated_assets": {
-        "storyboard_image": "storyboards/scene_E1S03.png"
-      }
+        "storyboard_image": "storyboards/scene_E1S03.png",
+        "storyboard_last_image": null,
+        "video_clip": "videos/scene_E1S03.mp4",
+        "video_thumbnail": "thumbnails/scene_E1S03.jpg",
+        "video_uri": "https://files.metaso.cn/api/minimax/v2/video_generation/2138166774030962688/content?expires=1799218485&signature=f97568e8ba42c96712bfbb1554af03f89919ebff4b0b96f791e467c6ecd3273c",
+        "narration_audio": null,
+        "status": "completed",
+        "video_generated_at": null
+      },
+      "video_model": "custom-1/MiniMax-H3",
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     {
       "duration_seconds": 8,
@@ -804,10 +812,10 @@
   },
   "metadata": {
     "created_at": "2026-12-02T06:28:20.888702+00:00",
-    "updated_at": "2026-12-30T03:07:43.312250+00:00",
+    "updated_at": "2026-12-30T06:54:35.433053+00:00",
     "generator": "deepseek-flash",
     "status": "draft",
     "revision_source_digest": "f29f859ec120926a7764825450228021288723692e2c271c46491886c7ddd6f8",
-    "revision": 18
+    "revision": 26
   }
 }
