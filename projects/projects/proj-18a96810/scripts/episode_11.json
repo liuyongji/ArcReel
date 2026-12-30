@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:29.369160+00:00",
-    "updated_at": "2026-12-28T03:39:29.369160+00:00",
+    "updated_at": "2026-12-29T09:26:42.575717+00:00",
     "revision_source_digest": "ddbd3c2dc2abddf67eb9642d8757882295db050086637c6440e1c4021139fa91",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -45,6 +45,9 @@
       "source_anchor": {
         "start": 65,
         "end": 114
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S01.png"
       }
     },
     {
@@ -63,7 +66,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: '@[手机]屏幕的极近特写：聊天界面从上到下排着 7 条未接语音记录，最上方一行红字写着“已连续未接 7 次”，最新一条来自母亲的语音条发着亮光，声波一格格向前跳动；屏幕玻璃上落着几枚浅淡的指印，边角磨损与贴纸残边清晰可见。@[林小满]的拇指悬在屏幕上方一两厘米处，没有落下，指腹被屏幕光映得发白。四周是@[出租屋]沉入黑暗的模糊轮廓。'\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 屏幕自发光是唯一光源，冷白光向上照在悬空的拇指上勾出一层细亮轮廓，屏面高光在语音条边缘泛出小小的蓝白亮点，四周环境压进黑暗\n  ambiance: 屏幕光晕在黑暗里晕开一圈冷色，声波每跳一格，屏面的亮度就跟着亮一下",
-      "video_prompt": "Action: 语音条自动播放，声波一格格向前跳动，进度条一点点走完；悬在上方的拇指几次下压又停住，最后轻轻落到屏幕上，界面跳成接听中的绿色。\nCamera_Motion: Static\nAmbiance_Audio: 语音条外放的电流底噪与含混人声，指尖触屏的一声轻响，窗外风声"
+      "video_prompt": "Action: 语音条自动播放，声波一格格向前跳动，进度条一点点走完；悬在上方的拇指几次下压又停住，最后轻轻落到屏幕上，界面跳成接听中的绿色。\nCamera_Motion: Static\nAmbiance_Audio: 语音条外放的电流底噪与含混人声，指尖触屏的一声轻响，窗外风声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S02.png"
+      }
     },
     {
       "scene_id": "E11S03",
@@ -87,6 +93,9 @@
       "source_anchor": {
         "start": 115,
         "end": 128
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S03.png"
       }
     },
     {
@@ -116,6 +125,9 @@
       "source_anchor": {
         "start": 129,
         "end": 141
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S04.png"
       }
     },
     {
@@ -144,6 +156,9 @@
       "source_anchor": {
         "start": 161,
         "end": 193
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S05.png"
       }
     },
     {
@@ -173,6 +188,9 @@
       "source_anchor": {
         "start": 194,
         "end": 207
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S06.png"
       }
     },
     {
@@ -193,6 +211,9 @@
       "source_anchor": {
         "start": 208,
         "end": 227
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S07.png"
       }
     },
     {
@@ -221,6 +242,9 @@
       "source_anchor": {
         "start": 228,
         "end": 238
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S08.png"
       }
     },
     {
@@ -250,6 +274,9 @@
       "source_anchor": {
         "start": 239,
         "end": 252
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S09.png"
       }
     },
     {
@@ -278,6 +305,9 @@
       "source_anchor": {
         "start": 253,
         "end": 277
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S10.png"
       }
     },
     {
@@ -306,6 +336,9 @@
       "source_anchor": {
         "start": 278,
         "end": 288
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S11.png"
       }
     },
     {
@@ -324,7 +357,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[老家房间]的窗边，@[林母]垂眼把手里最后一把青菜放进搪瓷盆，手指在围裙上蹭了蹭；她抬起头，望着支在桌角的@[手机]屏幕，嘴唇抿成一条线，眉头松松地皱着，像把话咽了回去。烟灰色针织开衫的肩线微塌，窗外的暮色天光落在她的侧脸与手背上，手机屏幕的冷光在桌角亮着一小块。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 窗外暮色天光（约 3000K）从左侧斜照，手机屏幕的白光从桌面下方映到她的下颌，室内暗部柔和，浅景深\n  ambiance: 屋内彻底静下来，树影贴在窗棂上不再晃动，空气里有种欲言又止的沉默",
-      "video_prompt": "Action: 林母把最后一把青菜放进盆里，湿手在围裙上蹭了两下，肩膀慢慢塌下去；她抬眼盯着手机屏幕看了两秒，嘴唇动了动，终究没有出声，只轻轻点了点头。\nCamera_Motion: Static\nAmbiance_Audio: 菜叶落盆的轻响，手指擦过围裙的窸窣声，远处一声锅盖碰响"
+      "video_prompt": "Action: 林母把最后一把青菜放进盆里，湿手在围裙上蹭了两下，肩膀慢慢塌下去；她抬眼盯着手机屏幕看了两秒，嘴唇动了动，终究没有出声，只轻轻点了点头。\nCamera_Motion: Static\nAmbiance_Audio: 菜叶落盆的轻响，手指擦过围裙的窸窣声，远处一声锅盖碰响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S12.png"
+      }
     },
     {
       "scene_id": "E11S13",
@@ -352,6 +388,9 @@
       "source_anchor": {
         "start": 308,
         "end": 354
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S13.png"
       }
     },
     {
@@ -380,6 +419,9 @@
       "source_anchor": {
         "start": 355,
         "end": 372
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S14.png"
       }
     },
     {
@@ -408,6 +450,9 @@
       "source_anchor": {
         "start": 373,
         "end": 398
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S15.png"
       }
     },
     {
@@ -431,6 +476,9 @@
       "source_anchor": {
         "start": 399,
         "end": 422
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S16.png"
       }
     },
     {
@@ -459,6 +507,9 @@
       "source_anchor": {
         "start": 423,
         "end": 447
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S17.png"
       }
     },
     {
@@ -487,6 +538,9 @@
       "source_anchor": {
         "start": 448,
         "end": 468
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S18.png"
       }
     },
     {
@@ -506,7 +560,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[出租屋]的床边，@[林小满]用手背压住眼角抹了一下，鼻尖和眼眶还是红的；齐肩黑直发散在颊边，浅灰针织开衫的袖口皱着，另一只手把@[手机]从耳边慢慢拿到眼前。手机屏幕亮着，玻璃上沾着一小片泪痕的反光，映出她泛红的眼睛；桌角那桶@[泡面]静静搁着。台灯暖光在左侧，屏幕冷光在正中照亮她的脸。\nComposition:\n  shot_type: Close-up\n  lighting: 台灯暖黄光从左侧照来，手机屏幕的冷白光从正面下方铺上脸与手背，泪痕反光形成一道细亮，背景暗调，浅景深\n  ambiance: 房间里只剩手机屏幕的光在晃，她呼出的气让屏面蒙上一层薄雾",
-      "video_prompt": "Action: 她用手背在眼角抹了一下，用力吸了吸鼻子，胸口起伏了几下才平下来；把手机从耳边拿到眼前，拇指在屏面上抹开一片泪渍，屏幕重新亮起，她盯着屏幕一动不动，鼻翼轻轻翕动。\nCamera_Motion: Push In\nAmbiance_Audio: 她吸鼻子的轻响，手背擦过衣袖的摩擦声，一声挂断的短提示音"
+      "video_prompt": "Action: 她用手背在眼角抹了一下，用力吸了吸鼻子，胸口起伏了几下才平下来；把手机从耳边拿到眼前，拇指在屏面上抹开一片泪渍，屏幕重新亮起，她盯着屏幕一动不动，鼻翼轻轻翕动。\nCamera_Motion: Push In\nAmbiance_Audio: 她吸鼻子的轻响，手背擦过衣袖的摩擦声，一声挂断的短提示音",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S19.png"
+      }
     },
     {
       "scene_id": "E11S20",
@@ -528,6 +585,9 @@
       "source_anchor": {
         "start": 489,
         "end": 515
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S20.png"
       }
     },
     {
@@ -550,6 +610,9 @@
       "source_anchor": {
         "start": 516,
         "end": 533
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S21.png"
       }
     },
     {
@@ -568,7 +631,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[出租屋]的床边，@[林小满]低头盯着手里的@[手机]，屏幕的冷光照在她的脸上；她的眉心一点点拧紧，下唇被牙齿咬出一道白痕，眼神在屏幕上闪动不定。齐肩黑直发垂在颊边，浅灰针织开衫的领口皱着；身后的台灯光圈暗下去，只余手机屏一片冷白照亮她的眼窝与鼻尖。\nComposition:\n  shot_type: Close-up\n  lighting: 手机屏幕的冷白光（约 6500K）从下方照亮她的脸，眉心与鼻梁的阴影加重，背景台灯暖光压到极暗，浅景深\n  ambiance: 昏暗里只剩屏幕光，她的睫毛在眼下投出细碎的影子",
-      "video_prompt": "Action: 她盯着屏幕，眉心越拧越紧，牙齿咬住下唇又松开；眼神在屏幕上来回移动，喉咙里咽了一下，睫毛快速眨了两下。\nCamera_Motion: Push In\nAmbiance_Audio: 她略重的呼吸声，房间外的风声，屏幕里极轻的电流声"
+      "video_prompt": "Action: 她盯着屏幕，眉心越拧越紧，牙齿咬住下唇又松开；眼神在屏幕上来回移动，喉咙里咽了一下，睫毛快速眨了两下。\nCamera_Motion: Push In\nAmbiance_Audio: 她略重的呼吸声，房间外的风声，屏幕里极轻的电流声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S22.png"
+      }
     },
     {
       "scene_id": "E11S23",
@@ -594,6 +660,9 @@
       "source_anchor": {
         "start": 534,
         "end": 562
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S23.png"
       }
     },
     {
@@ -612,7 +681,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[出租屋]的床沿，@[林小满]僵坐着，@[手机]还握在手里，屏幕的红光自下而上打在她的脸上；她的瞳孔定住，嘴唇微微张着，齐肩黑直发垂在颊边，浅灰针织开衫的领口歪着，握着手机的手正在慢慢垂下去。红色光把她的脸映成暗红，右侧台灯的暖光被压得极暗，背景墙面只剩模糊的暗影。\nComposition:\n  shot_type: Close-up\n  lighting: 手机屏幕的红色弹窗光自下而上成为主光，把她的下颌、鼻尖与眼窝染红，右侧台灯暖光微弱，明暗反差强烈，浅景深\n  ambiance: 红光在她脸上一涨一落，房间其余部分没入暗红",
-      "video_prompt": "Action: 红光在她脸上一涨一落；她的瞳孔定住不动，睫毛颤了一下，握着手机的手腕慢慢向内垂下去，手机屏幕滑向膝盖，嘴唇微微张开却没有出声。\nCamera_Motion: Static\nAmbiance_Audio: 手机震动停下的尾音，一声失败的短提示音，房间重新陷入安静"
+      "video_prompt": "Action: 红光在她脸上一涨一落；她的瞳孔定住不动，睫毛颤了一下，握着手机的手腕慢慢向内垂下去，手机屏幕滑向膝盖，嘴唇微微张开却没有出声。\nCamera_Motion: Static\nAmbiance_Audio: 手机震动停下的尾音，一声失败的短提示音，房间重新陷入安静",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S24.png"
+      }
     },
     {
       "scene_id": "E11S25",
@@ -632,7 +704,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中近景，@[出租屋]的昏暗里，@[林小满]垂着手坐在床沿，浅灰针织开衫的肩线塌着，@[手机]搁在膝头，屏幕上的红框还亮着，红光照在她垂下的指尖。墙角的浅色硬壳@[行李箱]静静立着，箱面贴着的那枚红白@[锦鲤贴纸]在暗处泛着微光。台灯的光已经很低，只在床头留出一小团暖黄，房间其余部分沉在暗部。\nComposition:\n  shot_type: Medium Shot\n  lighting: 膝头手机的红色微光从下方照亮她的手指与衣角，床头台灯的暖黄余光斜斜落在行李箱上，画面中央与右上方暗部浓厚，浅景深\n  ambiance: 昏暗房间静得能听见呼吸，行李箱上的锦鲤贴纸在光里微微反亮，红框的光一遍遍明灭",
-      "video_prompt": "Action: 她坐在床沿一动不动，垂在膝头的手指慢慢松开；手机屏幕上的红框亮一下暗一下，墙角的行李箱与锦鲤贴纸在微光里浮出轮廓；镜头慢慢后拉，房间的暗部将光一点点吞没。\nCamera_Motion: Pull Out\nAmbiance_Audio: 屏幕电流的极轻嗡声，窗外风声渐远，房间归于安静"
+      "video_prompt": "Action: 她坐在床沿一动不动，垂在膝头的手指慢慢松开；手机屏幕上的红框亮一下暗一下，墙角的行李箱与锦鲤贴纸在微光里浮出轮廓；镜头慢慢后拉，房间的暗部将光一点点吞没。\nCamera_Motion: Pull Out\nAmbiance_Audio: 屏幕电流的极轻嗡声，窗外风声渐远，房间归于安静",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E11S25.png"
+      }
     }
   ]
 }

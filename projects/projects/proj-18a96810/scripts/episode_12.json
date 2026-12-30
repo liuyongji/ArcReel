@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:30.361365+00:00",
-    "updated_at": "2026-12-28T03:39:30.361365+00:00",
+    "updated_at": "2026-12-29T09:26:57.402365+00:00",
     "revision_source_digest": "abc71e509b8f78079f83afcf9dfa87e2fd385b1ce20ef7c3c788252d9d498117",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -38,6 +38,9 @@
       "source_anchor": {
         "start": 63,
         "end": 86
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S01.png"
       }
     },
     {
@@ -62,6 +65,9 @@
       "source_anchor": {
         "start": 87,
         "end": 99
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S02.png"
       }
     },
     {
@@ -90,6 +96,9 @@
       "source_anchor": {
         "start": 100,
         "end": 110
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S03.png"
       }
     },
     {
@@ -118,6 +127,9 @@
       "source_anchor": {
         "start": 111,
         "end": 140
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S04.png"
       }
     },
     {
@@ -140,6 +152,9 @@
       "source_anchor": {
         "start": 159,
         "end": 188
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S05.png"
       }
     },
     {
@@ -159,7 +174,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[青年旅舍前台]的柜台前，@[林小满]低着头盯着手里的@[手机]，屏幕的冷光从下方照在她的脸上，把眼下的青影照得很清楚；她的脸色一点点发白，喉咙动了一下，嘴唇抿紧。齐肩黑直发别在耳后，浅灰针织开衫的肩头垂着，另一只手还搭在@[行李箱]的拉杆上。柜台的暖黄光从侧面落在她的发顶与手背。\nComposition:\n  shot_type: Close-up\n  lighting: 手机屏幕冷白光从下方照亮她的脸，柜台暖黄光从右侧勾出发丝与肩线，脸上冷暖两色交错，背景虚化，浅景深\n  ambiance: 前台大堂的暖光里，她的脸被屏幕冷光映得有点僵",
-      "video_prompt": "Action: 她盯着屏幕，喉咙滚了一下，睫毛眨了两下；握着手机的手慢慢往下沉，屏幕的冷光一点点离开她的脸，眼眶却还是红的。\nCamera_Motion: Push In\nAmbiance_Audio: 她压抑的一声浅浅吸气，大堂里远处行李箱滚轮的声响"
+      "video_prompt": "Action: 她盯着屏幕，喉咙滚了一下，睫毛眨了两下；握着手机的手慢慢往下沉，屏幕的冷光一点点离开她的脸，眼眶却还是红的。\nCamera_Motion: Push In\nAmbiance_Audio: 她压抑的一声浅浅吸气，大堂里远处行李箱滚轮的声响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S06.png"
+      }
     },
     {
       "scene_id": "E12S07",
@@ -183,6 +201,9 @@
       "source_anchor": {
         "start": 189,
         "end": 229
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S07.png"
       }
     },
     {
@@ -201,7 +222,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[青年旅舍前台]的柜台前，@[林小满]的肩膀僵着，头慢慢转向画面右侧，视线落在墙上电视的方向；齐肩黑直发别在耳后，浅灰针织开衫的领口歪着，白衬衫领口微敞，@[手机]握在手里垂在身前，屏幕冷光映在她的下巴与眼底。柜台的暖黄光从左侧照来，右边被电视的冷蓝光勾出一层薄薄的轮廓，神情一点点凝固。\nComposition:\n  shot_type: Close-up\n  lighting: 左侧柜台暖黄光（约 3000K）与右侧电视冷蓝光（约 7000K）在她脸上交汇，一半暖一半冷，眼神呆在冷光里，浅景深\n  ambiance: 大堂的暖光被电视的冷光切开一道边，她的侧脸僵在光里",
-      "video_prompt": "Action: 她的肩膀突然一僵，手里垂着的手机轻轻一晃；头慢慢转向右侧的电视方向，眼睛一点点睁大，嘴唇微微分开，屏住呼吸。\nCamera_Motion: Static\nAmbiance_Audio: 电视新闻播报声变得清晰，前台里其他人的说话声渐渐低下去"
+      "video_prompt": "Action: 她的肩膀突然一僵，手里垂着的手机轻轻一晃；头慢慢转向右侧的电视方向，眼睛一点点睁大，嘴唇微微分开，屏住呼吸。\nCamera_Motion: Static\nAmbiance_Audio: 电视新闻播报声变得清晰，前台里其他人的说话声渐渐低下去",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S08.png"
+      }
     },
     {
       "scene_id": "E12S09",
@@ -229,6 +253,9 @@
       "source_anchor": {
         "start": 230,
         "end": 253
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S09.png"
       }
     },
     {
@@ -247,7 +274,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，@[青年旅舍前台]的大堂里，@[林小满]独自站在柜台与行李堆之间，身旁立着@[行李箱]，背挺得笔直，双手垂在身侧；齐肩黑直发别在耳后，浅灰针织开衫的肩线绷紧。画面前景与两侧有几个模糊的旅舍住客停住脚步、回过头来张望，交头接耳，身影在浅景深里虚成暖色的轮廓。头顶暖黄吊灯照亮大堂中央，她脚下的地板被灯光照出一圈暖色。\nComposition:\n  shot_type: Medium Shot\n  lighting: 大堂暖黄吊灯（约 3000K）从正上方照下，她的脸上落着顶光阴影，四周张望的人影在虚焦里形成一圈暗色轮廓，浅景深\n  ambiance: 空间里飘着一种被围观的沉闷感，留言墙上的纸条微微翘起",
-      "video_prompt": "Action: 四周的人陆续停下脚步或回过头来，低声交头接耳，有人侧过身来多看了两眼；小满站在中央一动不动，肩膀绷着，垂在身侧的手指慢慢蜷起来。\nCamera_Motion: Pull Out\nAmbiance_Audio: 压低的议论声此起彼落，电视机里新闻节目的背景音乐，行李箱轮子轻轻晃动的响"
+      "video_prompt": "Action: 四周的人陆续停下脚步或回过头来，低声交头接耳，有人侧过身来多看了两眼；小满站在中央一动不动，肩膀绷着，垂在身侧的手指慢慢蜷起来。\nCamera_Motion: Pull Out\nAmbiance_Audio: 压低的议论声此起彼落，电视机里新闻节目的背景音乐，行李箱轮子轻轻晃动的响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S10.png"
+      }
     },
     {
       "scene_id": "E12S11",
@@ -270,6 +300,9 @@
       "source_anchor": {
         "start": 254,
         "end": 270
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S11.png"
       }
     },
     {
@@ -293,6 +326,9 @@
       "source_anchor": {
         "start": 292,
         "end": 307
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S12.png"
       }
     },
     {
@@ -321,6 +357,9 @@
       "source_anchor": {
         "start": 308,
         "end": 322
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S13.png"
       }
     },
     {
@@ -350,6 +389,9 @@
       "source_anchor": {
         "start": 323,
         "end": 338
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S14.png"
       }
     },
     {
@@ -378,6 +420,9 @@
       "source_anchor": {
         "start": 339,
         "end": 355
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S15.png"
       }
     },
     {
@@ -407,6 +452,9 @@
       "source_anchor": {
         "start": 356,
         "end": 376
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S16.png"
       }
     },
     {
@@ -435,6 +483,9 @@
       "source_anchor": {
         "start": 377,
         "end": 391
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S17.png"
       }
     },
     {
@@ -464,6 +515,9 @@
       "source_anchor": {
         "start": 392,
         "end": 412
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S18.png"
       }
     },
     {
@@ -482,7 +536,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[出租屋]的窗边，@[阿乔]安静下来，侧着头望向窗外，眼眶红着，嘴唇抿成一条线；@[手机]还贴在耳边。她抬起空着的手背飞快地蹭了一下眼角，浅棕短卷发垂在颊边，宽松卫衣的肩线塌着。窗外的天光已经暗成青灰色，落在她的侧脸与手背上，屋里没有开灯，旧木桌与床铺沉在昏暗中。\nComposition:\n  shot_type: Close-up\n  lighting: 窗外最后一点青灰天光（约 5000K）从左侧照在她的侧脸，室内几乎无补光，暗部浓重，眼眶的红与湿润被天光勾出，浅景深\n  ambiance: 屋子里安静下来，窗外的天光一点点沉下去，空气里浮着犹豫",
-      "video_prompt": "Action: 阿乔沉默下来，目光从窗外慢慢收回来又移出去；她抬起手背飞快地蹭了一下眼角，喉头动了一下，握着手机的手指慢慢收紧。\nCamera_Motion: Static\nAmbiance_Audio: 电话里极轻的电流声，窗外一声长长的汽车鸣笛，屋子里安静得能听见钟表声"
+      "video_prompt": "Action: 阿乔沉默下来，目光从窗外慢慢收回来又移出去；她抬起手背飞快地蹭了一下眼角，喉头动了一下，握着手机的手指慢慢收紧。\nCamera_Motion: Static\nAmbiance_Audio: 电话里极轻的电流声，窗外一声长长的汽车鸣笛，屋子里安静得能听见钟表声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S19.png"
+      }
     },
     {
       "scene_id": "E12S20",
@@ -510,6 +567,9 @@
       "source_anchor": {
         "start": 413,
         "end": 441
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S20.png"
       }
     },
     {
@@ -533,6 +593,9 @@
       "source_anchor": {
         "start": 461,
         "end": 486
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S21.png"
       }
     },
     {
@@ -556,6 +619,9 @@
       "source_anchor": {
         "start": 487,
         "end": 511
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S22.png"
       }
     },
     {
@@ -585,6 +651,9 @@
       "source_anchor": {
         "start": 512,
         "end": 531
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S23.png"
       }
     },
     {
@@ -606,6 +675,9 @@
       "source_anchor": {
         "start": 532,
         "end": 563
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S24.png"
       }
     },
     {
@@ -630,6 +702,9 @@
       "source_anchor": {
         "start": 563,
         "end": 585
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S25.png"
       }
     },
     {
@@ -652,6 +727,9 @@
       "source_anchor": {
         "start": 586,
         "end": 624
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E12S26.png"
       }
     }
   ]

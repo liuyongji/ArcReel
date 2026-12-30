@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:35.669323+00:00",
-    "updated_at": "2026-12-28T03:39:35.669323+00:00",
+    "updated_at": "2026-12-29T09:28:18.603560+00:00",
     "revision_source_digest": "3a0801fb8d1ee40a3fd45cdc5ef6dc885e3528e35a3ddce4c2499a1eb221d32b",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -37,6 +37,9 @@
       "source_anchor": {
         "start": 66,
         "end": 90
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S01.png"
       }
     },
     {
@@ -63,6 +66,9 @@
       "source_anchor": {
         "start": 91,
         "end": 107
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S02.png"
       }
     },
     {
@@ -91,6 +97,9 @@
       "source_anchor": {
         "start": 108,
         "end": 126
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S03.png"
       }
     },
     {
@@ -111,6 +120,9 @@
       "source_anchor": {
         "start": 146,
         "end": 159
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S04.png"
       }
     },
     {
@@ -139,6 +151,9 @@
       "source_anchor": {
         "start": 160,
         "end": 187
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S05.png"
       }
     },
     {
@@ -167,6 +182,9 @@
       "source_anchor": {
         "start": 188,
         "end": 210
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S06.png"
       }
     },
     {
@@ -195,6 +213,9 @@
       "source_anchor": {
         "start": 211,
         "end": 230
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S07.png"
       }
     },
     {
@@ -219,6 +240,9 @@
       "source_anchor": {
         "start": 231,
         "end": 266
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S08.png"
       }
     },
     {
@@ -247,6 +271,9 @@
       "source_anchor": {
         "start": 231,
         "end": 266
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S09.png"
       }
     },
     {
@@ -275,6 +302,9 @@
       "source_anchor": {
         "start": 267,
         "end": 286
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S10.png"
       }
     },
     {
@@ -293,7 +323,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[出租屋]书桌前，从@[林小满]的右肩后方越过去拍向桌面：她低着头，齐肩黑直发的发顶与半边侧脸在画面左侧虚化，浅灰针织开衫的肩线微弓；桌面上平放着@[手机]，屏幕停在取消预约的确认页，下方“确认取消预约”的按钮发着亮；手机旁边摊着一份卷了边的打印奖品清单，纸面上有几行被荧光笔划过。午后斜阳落在桌角，屏幕冷光映在她的指尖。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 室内斜阳暖光（约 3600K）勾出她肩头的轮廓，手机屏幕冷白光从桌面上照亮她的下颌与悬着的手指，浅景深让手机屏幕成为画面焦点\n  ambiance: 镜头前景的肩线虚成柔和的暗块，屏幕光晕在木桌面上荡开一圈",
-      "video_prompt": "Action: 她的拇指悬在“确认取消预约”按钮上方几毫米处，指尖微微发颤，向前探了一点又停住；她深吸一口气，肩膀轻轻起伏，屏幕光在她指腹上映出一小片亮。\nCamera_Motion: Push In\nAmbiance_Audio: 房间极静，能听见她浅浅的呼吸声，窗外一声远远的鸟叫"
+      "video_prompt": "Action: 她的拇指悬在“确认取消预约”按钮上方几毫米处，指尖微微发颤，向前探了一点又停住；她深吸一口气，肩膀轻轻起伏，屏幕光在她指腹上映出一小片亮。\nCamera_Motion: Push In\nAmbiance_Audio: 房间极静，能听见她浅浅的呼吸声，窗外一声远远的鸟叫",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S11.png"
+      }
     },
     {
       "scene_id": "E17S12",
@@ -315,6 +348,9 @@
       "source_anchor": {
         "start": 306,
         "end": 341
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S12.png"
       }
     },
     {
@@ -343,6 +379,9 @@
       "source_anchor": {
         "start": 342,
         "end": 362
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S13.png"
       }
     },
     {
@@ -366,6 +405,9 @@
       "source_anchor": {
         "start": 363,
         "end": 414
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S14.png"
       }
     },
     {
@@ -388,6 +430,9 @@
       "source_anchor": {
         "start": 363,
         "end": 414
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S15.png"
       }
     },
     {
@@ -416,6 +461,9 @@
       "source_anchor": {
         "start": 415,
         "end": 424
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S16.png"
       }
     },
     {
@@ -445,6 +493,9 @@
       "source_anchor": {
         "start": 425,
         "end": 448
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S17.png"
       }
     },
     {
@@ -467,6 +518,9 @@
       "source_anchor": {
         "start": 467,
         "end": 500
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S18.png"
       }
     },
     {
@@ -490,6 +544,9 @@
       "source_anchor": {
         "start": 467,
         "end": 500
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S19.png"
       }
     },
     {
@@ -512,6 +569,9 @@
       "source_anchor": {
         "start": 501,
         "end": 520
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S20.png"
       }
     },
     {
@@ -534,6 +594,9 @@
       "source_anchor": {
         "start": 501,
         "end": 532
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S21.png"
       }
     },
     {
@@ -554,6 +617,9 @@
       "source_anchor": {
         "start": 533,
         "end": 562
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S22.png"
       }
     },
     {
@@ -581,6 +647,9 @@
       "source_anchor": {
         "start": 533,
         "end": 562
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E17S23.png"
       }
     }
   ]

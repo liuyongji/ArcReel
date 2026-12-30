@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:32.360806+00:00",
-    "updated_at": "2026-12-28T03:39:32.360806+00:00",
+    "updated_at": "2026-12-29T09:27:27.369504+00:00",
     "revision_source_digest": "c26b4555448c443278f8b5aa38e3bda5356ce3b55e7cfed007178fd9b1137f77",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -35,6 +35,9 @@
       "source_anchor": {
         "start": 65,
         "end": 96
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S01.png"
       }
     },
     {
@@ -51,7 +54,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 特写，@[医院走廊]的长椅上，@[林小满]的双手搁在深色工装裤的膝头，捏着一叠打印的检查单，最上面一页排着密密麻麻的指标与上下箭头，纸边被反复捏得卷起；浅灰针织开衫的袖口垂到腕骨，袖口下面是白衬衫的窄边，指节因为用力泛白，拇指在纸面上来回摩挲出一道折痕。背景是虚化的白墙与浅灰地砖。\nComposition:\n  shot_type: Close-up\n  lighting: 头顶冷白灯光（约 6000K）从上方落下，纸面亮得发白，指缝与袖口压在浅影里，浅景深虚化背景\n  ambiance: 走廊冷调的光让皮肤显得偏白，纸页在指间发出细微的窸窣声",
-      "video_prompt": "Action: 拇指在最上面一页的指标行上慢慢摩挲着往下移，其他四指把纸叠越攥越紧，纸角被捏出一道折痕；手腕轻轻抖了一下，随即停住不动。\nCamera_Motion: Static\nAmbiance_Audio: 纸张被捏出的细微窸窣声，走廊远处模糊的叫号声与脚步回响"
+      "video_prompt": "Action: 拇指在最上面一页的指标行上慢慢摩挲着往下移，其他四指把纸叠越攥越紧，纸角被捏出一道折痕；手腕轻轻抖了一下，随即停住不动。\nCamera_Motion: Static\nAmbiance_Audio: 纸张被捏出的细微窸窣声，走廊远处模糊的叫号声与脚步回响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S02.png"
+      }
     },
     {
       "scene_id": "E14S03",
@@ -77,6 +83,9 @@
       "source_anchor": {
         "start": 97,
         "end": 127
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S03.png"
       }
     },
     {
@@ -103,6 +112,9 @@
       "source_anchor": {
         "start": 128,
         "end": 141
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S04.png"
       }
     },
     {
@@ -119,7 +131,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 中景，@[医院走廊]中段：穿白大褂的医生背影推开半开的诊室门，门框里透出更亮一档的冷白光；@[林小满]刚从长椅上起身，浅灰针织开衫的下摆垂着，双手抱着那叠检查单贴在身前，深色工装裤的裤脚落在灰地砖上，迈步跟上去；她的影子被头顶灯管投在墙面上拉得很长。\nComposition:\n  shot_type: Medium Shot\n  lighting: 头顶冷白灯管（约 6000K）从后方照来，两人的背影被勾出亮边，正面落在浅影里，诊室门内的光更亮一档\n  ambiance: 走廊尽头的门开合带起一阵微风，地砖上的光斑随门动了一下",
-      "video_prompt": "Action: 医生把检查单夹进病历夹，抬手推开门侧身走进诊室；小满抱着纸叠站起来，膝盖微微一顿，随后迈步跟上，走到门槛处抬手撑了一下门框，背影消失在门里。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 门轴轻响，脚步声在走廊里回响，灯管电流的细微嗡鸣"
+      "video_prompt": "Action: 医生把检查单夹进病历夹，抬手推开门侧身走进诊室；小满抱着纸叠站起来，膝盖微微一顿，随后迈步跟上，走到门槛处抬手撑了一下门框，背影消失在门里。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 门轴轻响，脚步声在走廊里回响，灯管电流的细微嗡鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S05.png"
+      }
     },
     {
       "scene_id": "E14S06",
@@ -139,6 +154,9 @@
       "source_anchor": {
         "start": 162,
         "end": 186
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S06.png"
       }
     },
     {
@@ -165,6 +183,9 @@
       "source_anchor": {
         "start": 187,
         "end": 233
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S07.png"
       }
     },
     {
@@ -191,6 +212,9 @@
       "source_anchor": {
         "start": 234,
         "end": 249
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S08.png"
       }
     },
     {
@@ -217,6 +241,9 @@
       "source_anchor": {
         "start": 250,
         "end": 279
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S09.png"
       }
     },
     {
@@ -237,6 +264,9 @@
       "source_anchor": {
         "start": 280,
         "end": 307
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S10.png"
       }
     },
     {
@@ -253,7 +283,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 特写，@[医院诊室]的白诊桌上方，@[林小满]的左腕内侧横在画面中央，皮肤上三四道指甲掐出的红痕深浅不一，边缘泛着红，中央留着月牙形的指甲印；右手的食指指尖悬在红痕上方一厘米处，没有落下，指腹微微发抖；腕边是浅灰针织开衫的袖口与白衬衫的袖缘。背景是虚化的白诊桌与诊断单纸角。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 窗外偏冷天光（约 6500K）斜切过手腕，被掐出红痕的地方颜色更深，皮肤透出一点淡粉，浅景深\n  ambiance: 皮纹与细小汗毛在冷光里清晰可见，画面安静",
-      "video_prompt": "Action: 食指指尖缓缓靠近红痕，在距离皮肤一厘米处停住，微微抖动；拇指在腕侧轻轻按了一下，皮肤被压出一小片白，松开后又泛回红色。\nCamera_Motion: Push In\nAmbiance_Audio: 极轻的布料摩擦声，压得很低的呼吸，诊室空调的持续低鸣"
+      "video_prompt": "Action: 食指指尖缓缓靠近红痕，在距离皮肤一厘米处停住，微微抖动；拇指在腕侧轻轻按了一下，皮肤被压出一小片白，松开后又泛回红色。\nCamera_Motion: Push In\nAmbiance_Audio: 极轻的布料摩擦声，压得很低的呼吸，诊室空调的持续低鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S11.png"
+      }
     },
     {
       "scene_id": "E14S12",
@@ -273,6 +306,9 @@
       "source_anchor": {
         "start": 324,
         "end": 345
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S12.png"
       }
     },
     {
@@ -301,6 +337,9 @@
       "source_anchor": {
         "start": 346,
         "end": 360
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S13.png"
       }
     },
     {
@@ -329,6 +368,9 @@
       "source_anchor": {
         "start": 361,
         "end": 391
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S14.png"
       }
     },
     {
@@ -355,6 +397,9 @@
       "source_anchor": {
         "start": 392,
         "end": 407
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S15.png"
       }
     },
     {
@@ -383,6 +428,9 @@
       "source_anchor": {
         "start": 408,
         "end": 437
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S16.png"
       }
     },
     {
@@ -405,6 +453,9 @@
       "source_anchor": {
         "start": 438,
         "end": 458
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S17.png"
       }
     },
     {
@@ -433,6 +484,9 @@
       "source_anchor": {
         "start": 478,
         "end": 510
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S18.png"
       }
     },
     {
@@ -462,6 +516,9 @@
       "source_anchor": {
         "start": 511,
         "end": 529
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S19.png"
       }
     },
     {
@@ -485,6 +542,9 @@
       "source_anchor": {
         "start": 530,
         "end": 554
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S20.png"
       }
     },
     {
@@ -515,6 +575,9 @@
       "source_anchor": {
         "start": 555,
         "end": 585
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S21.png"
       }
     },
     {
@@ -534,7 +597,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 近景，@[机场候机区]的联排座椅上，@[林小满]微微仰起头听着广播，齐肩黑直发别在耳后，浅灰针织开衫的领口整齐，双手在膝上握着深红封皮的@[护照]与那张@[登机牌]；她的眼神平静，嘴唇自然合着，没有紧张；落地窗的冷白天光落在她脸侧。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 窗外云层的冷白天光（约 6500K）从左侧落在她的脸上，头顶筒灯补出暖白，脸颊与眼神都有柔和的光，浅景深\n  ambiance: 候机区的人声被压得很低，玻璃外的云层缓缓流动",
-      "video_prompt": "Action: 她仰头听完广播，眼神转向前方远处的登机口指示牌，低头看了一眼护照夹层的位置，用拇指在上面按了一下；随后双手撑住座椅扶手，慢慢站起来，动作不急不缓。\nCamera_Motion: Tilt Up\nAmbiance_Audio: 广播的尾音渐落，座椅被起身带动的一声轻响，远处的行李箱滚轮声"
+      "video_prompt": "Action: 她仰头听完广播，眼神转向前方远处的登机口指示牌，低头看了一眼护照夹层的位置，用拇指在上面按了一下；随后双手撑住座椅扶手，慢慢站起来，动作不急不缓。\nCamera_Motion: Tilt Up\nAmbiance_Audio: 广播的尾音渐落，座椅被起身带动的一声轻响，远处的行李箱滚轮声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S22.png"
+      }
     },
     {
       "scene_id": "E14S23",
@@ -553,7 +619,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 中景，@[机场候机区]的通道上，@[林小满]一手握着浅色@[行李箱]的金属拉杆往前拉着，另一只手捏着@[登机牌]垂在身侧，浅灰针织开衫的下摆随步伐轻摆，深色工装裤的裤脚落在光滑的地砖上；她的视线望着前方，脚步平稳；通道尽头的登机口指示牌亮着，落地窗外的云层低垂，前方有旅客拖着箱子快步超过她。\nComposition:\n  shot_type: Medium Long Shot\n  lighting: 落地窗的冷白天光（约 6500K）从左侧整片铺在通道上，地砖映出拉杆箱与她的倒影，头顶筒灯在发顶留一道暖白高光\n  ambiance: 通道里的人影来往，她的步子却显得慢而稳，行李箱的滚轮声均匀",
-      "video_prompt": "Action: 她拉着行李箱一步步往前走，滚轮在地砖上均匀地滚，前方有位旅客拖着箱子快步从她身侧超过；她没有加快脚步，只是把登机牌换到左手，右手把拉杆握稳，背影平稳地朝登机口走去。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 行李箱滚轮均匀的滚动声，远处登机口的广播声，周围脚步匆匆的杂音"
+      "video_prompt": "Action: 她拉着行李箱一步步往前走，滚轮在地砖上均匀地滚，前方有位旅客拖着箱子快步从她身侧超过；她没有加快脚步，只是把登机牌换到左手，右手把拉杆握稳，背影平稳地朝登机口走去。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 行李箱滚轮均匀的滚动声，远处登机口的广播声，周围脚步匆匆的杂音",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E14S23.png"
+      }
     }
   ]
 }

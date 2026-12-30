@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:34.660930+00:00",
-    "updated_at": "2026-12-28T03:39:34.660930+00:00",
+    "updated_at": "2026-12-29T09:28:02.086589+00:00",
     "revision_source_digest": "263fc673679893304eac6d74deb5911d2449b9c5e0eec187ede4edaaea3afd3c",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -37,6 +37,9 @@
       "source_anchor": {
         "start": 64,
         "end": 101
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S01.png"
       }
     },
     {
@@ -65,6 +68,9 @@
       "source_anchor": {
         "start": 102,
         "end": 117
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S02.png"
       }
     },
     {
@@ -93,6 +99,9 @@
       "source_anchor": {
         "start": 118,
         "end": 132
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S03.png"
       }
     },
     {
@@ -111,6 +120,9 @@
       "source_anchor": {
         "start": 133,
         "end": 143
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S04.png"
       }
     },
     {
@@ -134,6 +146,9 @@
       "source_anchor": {
         "start": 162,
         "end": 189
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S05.png"
       }
     },
     {
@@ -163,6 +178,9 @@
       "source_anchor": {
         "start": 190,
         "end": 200
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S06.png"
       }
     },
     {
@@ -191,6 +209,9 @@
       "source_anchor": {
         "start": 201,
         "end": 218
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S07.png"
       }
     },
     {
@@ -211,6 +232,9 @@
       "source_anchor": {
         "start": 219,
         "end": 254
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S08.png"
       }
     },
     {
@@ -237,6 +261,9 @@
       "source_anchor": {
         "start": 255,
         "end": 276
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S09.png"
       }
     },
     {
@@ -265,6 +292,9 @@
       "source_anchor": {
         "start": 277,
         "end": 293
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S10.png"
       }
     },
     {
@@ -287,6 +317,9 @@
       "source_anchor": {
         "start": 312,
         "end": 342
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S11.png"
       }
     },
     {
@@ -305,7 +338,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 近景，@[林小满]坐在@[出租屋]的小书桌前，齐肩黑直发别在耳后，浅灰针织开衫的袖子堆在腕上，低头看着手里那部@[手机]；屏幕的光映在她的下颌与指尖，她的表情平静、嘴唇轻抿；桌面被斜射的阳光照亮，旁边放着一只空碗。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 左侧窗外的暖白阳光（约 4500K）落在她的侧脸与手背，手机屏幕的冷光从下方托亮下颌，冷暖在脸颊处交界，浅景深\n  ambiance: 光斑里有浮尘，房间安静，屏幕光随通知轻轻闪",
-      "video_prompt": "Action: 她低头看着屏幕里的通知，脸上没有表情，停了两个呼吸，伸手把手机翻过来屏幕朝下扣在桌面上，手掌在手机背面按了一下便收回去，抬头望向窗外。\nCamera_Motion: Static\nAmbiance_Audio: 手机扣上桌面的轻响，提示音被闷在桌面上变轻，窗外鸟叫"
+      "video_prompt": "Action: 她低头看着屏幕里的通知，脸上没有表情，停了两个呼吸，伸手把手机翻过来屏幕朝下扣在桌面上，手掌在手机背面按了一下便收回去，抬头望向窗外。\nCamera_Motion: Static\nAmbiance_Audio: 手机扣上桌面的轻响，提示音被闷在桌面上变轻，窗外鸟叫",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S12.png"
+      }
     },
     {
       "scene_id": "E16S13",
@@ -321,7 +357,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 特写，@[出租屋]旧木桌的桌面上，一部@[手机]屏幕朝下扣着，机身在木纹上轻轻挪动，屏幕漏出的冷白光从机身与桌面的缝隙里透出来，在桌面切出一道细亮；旁边搁着一只空的玻璃杯，窗外的暖白阳光落在桌面的一角。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 屏幕从缝隙漏出的冷白光在木纹上划出一道细亮，窗外的暖白阳光（约 4500K）从左侧照出木纹的沟槽，冷暖对比\n  ambiance: 手机在桌面上轻轻震动，缝隙里的光一闪一灭，空气安静",
-      "video_prompt": "Action: 手机在桌面上又震了几下，机身贴着木纹挪动了一小段，缝隙里漏出的光跟着一闪一灭，最后彻底熄灭，桌面恢复安静，只剩窗外的一小片阳光。\nCamera_Motion: Static\nAmbiance_Audio: 手机在木桌上闷闷的震动声，几声被闷住的提示音后归于安静"
+      "video_prompt": "Action: 手机在桌面上又震了几下，机身贴着木纹挪动了一小段，缝隙里漏出的光跟着一闪一灭，最后彻底熄灭，桌面恢复安静，只剩窗外的一小片阳光。\nCamera_Motion: Static\nAmbiance_Audio: 手机在木桌上闷闷的震动声，几声被闷住的提示音后归于安静",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S13.png"
+      }
     },
     {
       "scene_id": "E16S14",
@@ -341,6 +380,9 @@
       "source_anchor": {
         "start": 343,
         "end": 370
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S14.png"
       }
     },
     {
@@ -363,6 +405,9 @@
       "source_anchor": {
         "start": 351,
         "end": 389
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S15.png"
       }
     },
     {
@@ -389,6 +434,9 @@
       "source_anchor": {
         "start": 390,
         "end": 401
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S16.png"
       }
     },
     {
@@ -415,6 +463,9 @@
       "source_anchor": {
         "start": 402,
         "end": 423
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S17.png"
       }
     },
     {
@@ -437,6 +488,9 @@
       "source_anchor": {
         "start": 441,
         "end": 463
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S18.png"
       }
     },
     {
@@ -457,6 +511,9 @@
       "source_anchor": {
         "start": 463,
         "end": 478
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S19.png"
       }
     },
     {
@@ -473,7 +530,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 空镜，夜里的@[出租屋]：床头小书桌的桌面上，一部@[手机]屏幕朝下扣着，一动不动；桌面一角的台灯关着，旁边放着一只空杯子；窗帘缝里透进一线街灯的冷光，落在旧木地板上拉出一道细长的亮，随着窗帘的摆动慢慢移动。\nComposition:\n  shot_type: Close-up\n  lighting: 窗帘缝的街灯冷光（约 5500K）落在地板上形成一道窄亮，桌面上只有手机边缘一点微弱的反光，整体低照度偏冷\n  ambiance: 夜里安静，窗帘轻轻摆动，光斑在地板上一明一暗",
-      "video_prompt": "Action: 窗帘被风掀起一线又落下，地板上的那道街灯光跟着宽了一点又收回去；桌上的手机始终牢牢扣着，一动不动，屏幕没有任何亮起。\nCamera_Motion: Static\nAmbiance_Audio: 窗帘摩擦的极轻响声，窗外远处的夜声，冰箱的低鸣"
+      "video_prompt": "Action: 窗帘被风掀起一线又落下，地板上的那道街灯光跟着宽了一点又收回去；桌上的手机始终牢牢扣着，一动不动，屏幕没有任何亮起。\nCamera_Motion: Static\nAmbiance_Audio: 窗帘摩擦的极轻响声，窗外远处的夜声，冰箱的低鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S20.png"
+      }
     },
     {
       "scene_id": "E16S21",
@@ -495,6 +555,9 @@
       "source_anchor": {
         "start": 479,
         "end": 510
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S21.png"
       }
     },
     {
@@ -523,6 +586,9 @@
       "source_anchor": {
         "start": 511,
         "end": 535
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S22.png"
       }
     },
     {
@@ -551,6 +617,9 @@
       "source_anchor": {
         "start": 536,
         "end": 575
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E16S23.png"
       }
     }
   ]

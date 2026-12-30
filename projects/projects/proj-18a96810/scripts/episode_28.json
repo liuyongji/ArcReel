@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:47.252573+00:00",
-    "updated_at": "2026-12-28T03:39:47.252573+00:00",
+    "updated_at": "2026-12-29T09:31:09.973737+00:00",
     "revision_source_digest": "2f6a52f6b22b97152d32afdc22901ec081316ac2ff6de21f9b0fc6a2c79aaa50",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -37,6 +37,9 @@
       "source_anchor": {
         "start": 64,
         "end": 91
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S01.png"
       }
     },
     {
@@ -61,6 +64,9 @@
       "source_anchor": {
         "start": 92,
         "end": 122
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S02.png"
       }
     },
     {
@@ -89,6 +95,9 @@
       "source_anchor": {
         "start": 123,
         "end": 138
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S03.png"
       }
     },
     {
@@ -109,6 +118,9 @@
       "source_anchor": {
         "start": 156,
         "end": 187
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S04.png"
       }
     },
     {
@@ -135,6 +147,9 @@
       "source_anchor": {
         "start": 188,
         "end": 236
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S05.png"
       }
     },
     {
@@ -149,7 +164,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[分享会后台]幕布边，那个二十出头、长发随意扎在脑后、素着脸、穿灰色连帽卫衣、背着双肩包的年轻女孩垂着头，一只手把纸巾按在眼角，指尖捏着纸巾的一角；卫衣的帽绳垂在胸前跟着轻晃，背包带从她肩上滑下一截。背景化妆镜的灯带只亮半圈，幕布缝的暖橘余光落在她的手背与半张脸上。\nComposition:\n  shot_type: Close-up\n  lighting: 化妆镜灯带（约 3600K）的余光照亮她的手指与纸巾，幕布缝的暖橘余光贴着她的侧脸，另一侧沉在暗里，眼角的水光被灯映亮\n  ambiance: 后台安静，纸巾被捏出的细响清晰，空气里有一层很轻的酸",
-      "video_prompt": "Action: 她伸手把纸巾接过去，指尖捏紧一角，低着头慢慢把它按到眼角，肩膀轻轻抖了一下，又吸了一下鼻子；她没有哭出声，把纸巾在手心里攥成一小团，抬起头时眼睛还红着。\nCamera_Motion: Static\nAmbiance_Audio: 纸巾被攥皱的窸窣声，一声压住的抽气，后台远处收场的回响"
+      "video_prompt": "Action: 她伸手把纸巾接过去，指尖捏紧一角，低着头慢慢把它按到眼角，肩膀轻轻抖了一下，又吸了一下鼻子；她没有哭出声，把纸巾在手心里攥成一小团，抬起头时眼睛还红着。\nCamera_Motion: Static\nAmbiance_Audio: 纸巾被攥皱的窸窣声，一声压住的抽气，后台远处收场的回响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S06.png"
+      }
     },
     {
       "scene_id": "E28S07",
@@ -173,6 +191,9 @@
       "source_anchor": {
         "start": 237,
         "end": 253
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S07.png"
       }
     },
     {
@@ -199,6 +220,9 @@
       "source_anchor": {
         "start": 254,
         "end": 280
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S08.png"
       }
     },
     {
@@ -217,7 +241,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中近景，@[分享会后台]的折叠桌前，@[林小满]把@[笔记本]翻开到一页空白，左手掌心压在纸页上抹平，右手从开衫口袋里摸出一支黑色签字笔，用牙轻轻咬下笔帽捏在左手里，笔尖悬在纸面上方。折叠桌上散着纸杯与流程单，化妆镜的灯带只剩半圈微光，幕布缝的暖橘余光斜照在纸页上，把空白页照得发亮。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 化妆镜灯带（约 3600K）的余光从侧上方落在纸页与手上，幕布缝的暖橘余光从侧方补亮，纸面反着柔白的光，背景暗而虚\n  ambiance: 后台安静，笔帽被拔下时一声轻响，纸页被掌心压平的沙沙声清晰",
-      "video_prompt": "Action: 她把笔记本摊在折叠桌上，翻到一页空白，掌心顺着纸面抹了两下把纸压平；从口袋里摸出一支笔，咬下笔帽捏在左手里，右手捏着笔在纸上方停了停，低头把笔尖落下去。\nCamera_Motion: Push In\nAmbiance_Audio: 笔帽拔开的轻响，纸页被压平的沙沙声，远处后台收尾的脚步声"
+      "video_prompt": "Action: 她把笔记本摊在折叠桌上，翻到一页空白，掌心顺着纸面抹了两下把纸压平；从口袋里摸出一支笔，咬下笔帽捏在左手里，右手捏着笔在纸上方停了停，低头把笔尖落下去。\nCamera_Motion: Push In\nAmbiance_Audio: 笔帽拔开的轻响，纸页被压平的沙沙声，远处后台收尾的脚步声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S09.png"
+      }
     },
     {
       "scene_id": "E28S10",
@@ -239,6 +266,9 @@
       "source_anchor": {
         "start": 302,
         "end": 335
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S10.png"
       }
     },
     {
@@ -255,7 +285,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏极近特写，@[分享会后台]折叠桌上的@[笔记本]摊开，纸页上从上往下排着四行工整的手写字：第一行“吃饭”，第二行“睡觉”，第三行“查调剂”，第四行“给家里打电话”，行距留得宽；一只手捏着的黑色签字笔的笔尖正停在最后一行末尾，墨迹还带着一点湿亮。纸页边缘露出细微的折痕与夹着的便签角，暖光从侧上方斜铺在纸上。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 化妆镜灯带（约 3600K）的余光侧铺在纸面，把纸纹与墨迹的湿光都照得清楚，笔杆在纸上投下一条细长影子，四周压暗\n  ambiance: 笔尖最后一点墨在纸上吃进去，空气安静得几乎能听见呼吸",
-      "video_prompt": "Action: 笔尖在最后一行末尾轻轻一顿再抬起，墨迹在纸面吃进去；镜头缓缓往下压，四行字一行一行清晰起来，纸角被穿堂的微风掀了一下又落平。\nCamera_Motion: Push In\nAmbiance_Audio: 笔尖离开纸面的极轻一声，后台安静底噪，远处收场的门被带上的闷响"
+      "video_prompt": "Action: 笔尖在最后一行末尾轻轻一顿再抬起，墨迹在纸面吃进去；镜头缓缓往下压，四行字一行一行清晰起来，纸角被穿堂的微风掀了一下又落平。\nCamera_Motion: Push In\nAmbiance_Audio: 笔尖离开纸面的极轻一声，后台安静底噪，远处收场的门被带上的闷响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S11.png"
+      }
     },
     {
       "scene_id": "E28S12",
@@ -283,6 +316,9 @@
       "source_anchor": {
         "start": 336,
         "end": 348
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S12.png"
       }
     },
     {
@@ -311,6 +347,9 @@
       "source_anchor": {
         "start": 349,
         "end": 383
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S13.png"
       }
     },
     {
@@ -329,6 +368,9 @@
       "source_anchor": {
         "start": 384,
         "end": 408
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S14.png"
       }
     },
     {
@@ -349,7 +391,10 @@
       ],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[分享会后台]幕布边，那个二十出头、长发随意扎在脑后、素着脸、穿灰色连帽卫衣、背着双肩包的年轻女孩第一次把脸整个抬起来，一只手还按在卫衣前兜的兜口，眼睛直直地看向画外左侧，眼眶还红着，眼神却很亮，嘴唇微微张开。背景化妆镜的灯带只剩半圈微光，幕布缝的暖橘余光落在她的额头与眼睛里。\nComposition:\n  shot_type: Close-up\n  lighting: 化妆镜灯带（约 3600K）的余光从侧后方勾出她的发丝与耳廓，幕布缝的暖橘余光从侧前方照亮她的脸，眼里的光很亮，背景压暗\n  ambiance: 后台安静，她抬头的那一下让空气变了，暖光落在她年轻的脸上",
-      "video_prompt": "Action: 她的手还按在兜口，慢慢把低着的头抬起来，第一次正眼看向对面的人；眼睛眨了一下，喉头轻轻动了动，嘴唇张开，用很轻的声音问出这句话，问完没有躲开视线。\nCamera_Motion: Push In\nAmbiance_Audio: 后台的低噪，她略带鼻音的声音，远处收场动作的声音已经停了"
+      "video_prompt": "Action: 她的手还按在兜口，慢慢把低着的头抬起来，第一次正眼看向对面的人；眼睛眨了一下，喉头轻轻动了动，嘴唇张开，用很轻的声音问出这句话，问完没有躲开视线。\nCamera_Motion: Push In\nAmbiance_Audio: 后台的低噪，她略带鼻音的声音，远处收场动作的声音已经停了",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S15.png"
+      }
     },
     {
       "scene_id": "E28S16",
@@ -377,6 +422,9 @@
       "source_anchor": {
         "start": 427,
         "end": 447
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S16.png"
       }
     },
     {
@@ -401,6 +449,9 @@
       "source_anchor": {
         "start": 466,
         "end": 489
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S17.png"
       }
     },
     {
@@ -421,6 +472,9 @@
       "source_anchor": {
         "start": 490,
         "end": 496
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S18.png"
       }
     },
     {
@@ -447,6 +501,9 @@
       "source_anchor": {
         "start": 497,
         "end": 526
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S19.png"
       }
     },
     {
@@ -465,6 +522,9 @@
       "source_anchor": {
         "start": 527,
         "end": 557
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S20.png"
       }
     },
     {
@@ -483,7 +543,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[分享会后台]幕布边的@[林小满]，齐肩黑直发别在耳后，浅灰针织开衫的领口整齐；她从开衫口袋里摸出一只@[手机]，拇指停在屏幕上，屏幕的冷光照了一下她的指腹便被她按熄，随即把手机塞回口袋，没有举起来；她的视线越过手机，落向画面左下方，嘴角带着很浅的笑。背景化妆镜的灯带只剩半圈微光，幕布缝透出将熄的暖橘余光。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 手机屏幕亮起的一瞬冷白光（约 6000K）打在指腹与下颌，随即随熄屏退去，剩下的暖橘余光与化妆镜灯带的微光包着她的脸\n  ambiance: 后台安静，屏幕的光一闪即逝，像什么都没发生过",
-      "video_prompt": "Action: 她的手伸进开衫口袋摸出手机，拇指在屏幕上停了一下，屏幕亮起又暗下去；她看了一眼，把手机按熄塞回口袋，没有举起也没有对准谁，转回头看向女孩，嘴角微微上扬，轻轻点了一下头。\nCamera_Motion: Static\nAmbiance_Audio: 手机锁屏的一声轻响，卫衣与开衫布料摩擦的窸窣声，后台的低噪"
+      "video_prompt": "Action: 她的手伸进开衫口袋摸出手机，拇指在屏幕上停了一下，屏幕亮起又暗下去；她看了一眼，把手机按熄塞回口袋，没有举起也没有对准谁，转回头看向女孩，嘴角微微上扬，轻轻点了一下头。\nCamera_Motion: Static\nAmbiance_Audio: 手机锁屏的一声轻响，卫衣与开衫布料摩擦的窸窣声，后台的低噪",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S21.png"
+      }
     },
     {
       "scene_id": "E28S22",
@@ -506,6 +569,9 @@
       "source_anchor": {
         "start": 558,
         "end": 594
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S22.png"
       }
     },
     {
@@ -528,7 +594,10 @@
       ],
       "source_text": "",
       "image_prompt": "Scene: 竖屏极近特写，一张对折的白色卡纸在掌心被展平，纸面上是一尾用蜡笔涂出来的红白锦鲤，鱼身圆胖、红色涂得深浅不匀，尾巴一笔一笔舒展开；鱼旁边歪歪扭扭写着一行字“谢谢你”，字迹稚拙，纸角留着对折过的轻轻折痕。@[林小满]的手指捏在卡纸边缘，指腹的纹理与指甲边缘清晰，掌心的温度让纸面微微翘起；背景是@[社区教育中心]前台的浅木桌面，在浅景深里虚成一片暖色。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 从玻璃门方向来的上午暖白日光（约 4800K）斜铺在纸面上，纸纹与蜡笔的颗粒清晰可见，指尖在纸上投下柔和的影子，浅景深\n  ambiance: 卡纸被掌心焐得微微发温，空气安静，光尘在纸面上方缓缓浮动",
-      "video_prompt": "Action: 卡纸在掌心一点点展平，折痕被手指轻轻压开，那尾蜡笔画的锦鲤完全露出来；她的拇指顺着纸边缓缓抚过那行歪歪扭扭的字，停在最后一点笔画上，纸角被掌心的暖意微微翘起又落下，画面定格在卡片上。\nCamera_Motion: Push In\nAmbiance_Audio: 卡纸展开的细微纸声，前台走廊安静的底噪，玻璃门外清晨的车流声，最后落在一片静里"
+      "video_prompt": "Action: 卡纸在掌心一点点展平，折痕被手指轻轻压开，那尾蜡笔画的锦鲤完全露出来；她的拇指顺着纸边缓缓抚过那行歪歪扭扭的字，停在最后一点笔画上，纸角被掌心的暖意微微翘起又落下，画面定格在卡片上。\nCamera_Motion: Push In\nAmbiance_Audio: 卡纸展开的细微纸声，前台走廊安静的底噪，玻璃门外清晨的车流声，最后落在一片静里",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E28S23.png"
+      }
     }
   ]
 }

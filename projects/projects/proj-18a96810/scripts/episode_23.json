@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:41.986030+00:00",
-    "updated_at": "2026-12-28T03:39:41.986030+00:00",
+    "updated_at": "2026-12-29T09:29:53.697332+00:00",
     "revision_source_digest": "5b1836685e8b624445072ca2551b8312d0bb274b93429e243063bf0db0c1170a",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -38,6 +38,9 @@
       "source_anchor": {
         "start": 64,
         "end": 89
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S01.png"
       }
     },
     {
@@ -64,6 +67,9 @@
       "source_anchor": {
         "start": 90,
         "end": 123
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S02.png"
       }
     },
     {
@@ -92,6 +98,9 @@
       "source_anchor": {
         "start": 124,
         "end": 135
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S03.png"
       }
     },
     {
@@ -121,6 +130,9 @@
       "source_anchor": {
         "start": 136,
         "end": 156
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S04.png"
       }
     },
     {
@@ -144,6 +156,9 @@
       "source_anchor": {
         "start": 177,
         "end": 208
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S05.png"
       }
     },
     {
@@ -165,7 +180,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 特写，@[出租屋]书桌上的笔记本电脑屏幕占满画面，屏幕上显示第二张照片：@[甜品店]的原木桌边，午后阳光斜落在木地板上，@[林小满]坐在桌前低头看着手里的@[手机]，拇指悬在计算器界面上方，眉头轻轻蹙着，嘴唇抿成一条线；桌上一只@[咖啡杯]盛着咖啡，旁边白色瓷盘里搁着一块@[蛋糕]，奶油与水果装饰完整，叉子摆在盘边。照片四角被暖黄的光溢出，电脑边框与桌面夜灯的一角在画面外沿。\nComposition:\n  shot_type: Close-up\n  lighting: 屏幕自发光为主，照片里是甜品店午后的暖黄顶光与窗光（约 3500K），与室内夜晚的暗部形成鲜明反差，屏幕在键盘与木桌边缘投下冷光\n  ambiance: 屏幕里的暖光几乎要溢出画面，室内浮尘在屏幕光里缓慢飘动",
-      "video_prompt": "Action: 屏幕上的照片换了第二张，小满的手指在触控板上向左滑了一下，照片稳稳停住；她指尖的指甲边缘在屏幕光里亮了一线，又慢慢收回。\nCamera_Motion: Static\nAmbiance_Audio: 触控板上极轻的滑动声，夜晚房间的安静底噪"
+      "video_prompt": "Action: 屏幕上的照片换了第二张，小满的手指在触控板上向左滑了一下，照片稳稳停住；她指尖的指甲边缘在屏幕光里亮了一线，又慢慢收回。\nCamera_Motion: Static\nAmbiance_Audio: 触控板上极轻的滑动声，夜晚房间的安静底噪",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S06.png"
+      }
     },
     {
       "scene_id": "E23S07",
@@ -185,7 +203,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 特写，@[出租屋]黑暗房间里的笔记本电脑屏幕亮着，屏幕上显示第三张照片：@[城市街道]的雨夜，梧桐树的枝叶被雨水压弯，霓虹与车灯在湿漉漉的人行道上化成一条条晃动的彩光；@[林小满]蜷缩在一家店铺卷帘门旁的屋檐下，双臂抱着膝盖，齐肩黑直发被雨打湿贴在脸侧，浅灰针织开衫的肩头深了一块；一只浅色@[行李箱]歪在她脚边，一部@[手机]被她攥在手里、屏幕暗着。屏幕的冷光在房间的黑暗里格外刺眼，电脑边框只余一道细亮的边。\nComposition:\n  shot_type: Close-up\n  lighting: 屏幕自发光是唯一光源，照片里冷蓝的雨夜街灯与霓虹反光占据画面，屏幕光从下方照亮键盘与桌面一角，四周压成深暗\n  ambiance: 房间被屏幕的冷光压得很暗，照片里的雨丝与湿光像是还带着凉意",
-      "video_prompt": "Action: 屏幕上的第三张照片亮起，雨夜的冷蓝色瞬间铺满屏面；握着触控板的指尖停在半空，屏幕上那点雨光的反光轻轻晃了一下，房间里的暗处更沉了。\nCamera_Motion: Static\nAmbiance_Audio: 房间里忽然显得很静，只有笔记本风扇的低鸣，隐约像有雨声在记忆里响起"
+      "video_prompt": "Action: 屏幕上的第三张照片亮起，雨夜的冷蓝色瞬间铺满屏面；握着触控板的指尖停在半空，屏幕上那点雨光的反光轻轻晃了一下，房间里的暗处更沉了。\nCamera_Motion: Static\nAmbiance_Audio: 房间里忽然显得很静，只有笔记本风扇的低鸣，隐约像有雨声在记忆里响起",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S07.png"
+      }
     },
     {
       "scene_id": "E23S08",
@@ -205,6 +226,9 @@
       "source_anchor": {
         "start": 209,
         "end": 217
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S08.png"
       }
     },
     {
@@ -233,6 +257,9 @@
       "source_anchor": {
         "start": 218,
         "end": 244
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S09.png"
       }
     },
     {
@@ -254,6 +281,9 @@
       "source_anchor": {
         "start": 245,
         "end": 287
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S10.png"
       }
     },
     {
@@ -280,6 +310,9 @@
       "source_anchor": {
         "start": 288,
         "end": 305
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S11.png"
       }
     },
     {
@@ -309,6 +342,9 @@
       "source_anchor": {
         "start": 325,
         "end": 374
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S12.png"
       }
     },
     {
@@ -335,6 +371,9 @@
       "source_anchor": {
         "start": 375,
         "end": 396
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S13.png"
       }
     },
     {
@@ -364,6 +403,9 @@
       "source_anchor": {
         "start": 397,
         "end": 431
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S14.png"
       }
     },
     {
@@ -384,6 +426,9 @@
       "source_anchor": {
         "start": 432,
         "end": 454
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S15.png"
       }
     },
     {
@@ -410,6 +455,9 @@
       "source_anchor": {
         "start": 455,
         "end": 471
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S16.png"
       }
     },
     {
@@ -438,6 +486,9 @@
       "source_anchor": {
         "start": 493,
         "end": 540
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S17.png"
       }
     },
     {
@@ -456,7 +507,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 近景，@[出租屋]的书桌前，@[林小满]低头看着手里的@[手机]，手机屏幕的光从下方映在她的眼睛与鼻尖；齐肩黑直发别在耳后，浅灰针织开衫的领口松着，她的眼睛睁得微微大，嘴唇轻轻抿着，表情有些发怔。台灯的暖光从侧后方落在她的发梢与肩上，背景是浅色墙面与半拉的窗帘，夜色沉静。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 手机屏幕的冷白光从下方托亮她的脸，台灯暖黄光从右后方勾出柔和轮廓，眼瞳里有一小点反光，浅景深\n  ambiance: 她盯着屏幕，喉头轻轻动了一下，房间里安静得能听到呼吸",
-      "video_prompt": "Action: 她低头看着手机上的海报，眼睛慢慢睁大了一点，愣了一下，随后嘴角轻轻牵起来；喉头上下动了一下，睫毛颤了颤，拇指在手机边缘轻轻摩挲。\nCamera_Motion: Static\nAmbiance_Audio: 她轻轻的呼吸声，房间底噪，远处隐约的风声"
+      "video_prompt": "Action: 她低头看着手机上的海报，眼睛慢慢睁大了一点，愣了一下，随后嘴角轻轻牵起来；喉头上下动了一下，睫毛颤了颤，拇指在手机边缘轻轻摩挲。\nCamera_Motion: Static\nAmbiance_Audio: 她轻轻的呼吸声，房间底噪，远处隐约的风声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S18.png"
+      }
     },
     {
       "scene_id": "E23S19",
@@ -478,6 +532,9 @@
       "source_anchor": {
         "start": 541,
         "end": 566
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S19.png"
       }
     },
     {
@@ -500,6 +557,9 @@
       "source_anchor": {
         "start": 541,
         "end": 566
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S20.png"
       }
     },
     {
@@ -516,7 +576,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 中景，@[出租屋]的窗边，@[林小满]侧背对镜头站着，一只手轻轻拨开浅色窗帘，齐肩黑直发垂在肩头，浅灰针织开衫的下摆垂着，深色家居裤的裤脚落在旧木地板上；窗外城市的夜灯与零星车灯铺成一片细碎的光，光从窗缝里漫进来，在她的侧脸与发梢勾出一圈浅亮的边。身后是那张小书桌，台灯还亮着，桌上摆着一台合到一半的笔记本电脑。\nComposition:\n  shot_type: Medium Long Shot\n  lighting: 窗外城市的夜色冷光（约 5500K）从窗缝漫进来成为主光，室内台灯的暖黄余光（约 3000K）在背后留一小片暖，人物轮廓被窗光勾亮，室内其余部分落在暗里\n  ambiance: 窗帘被拨开时轻轻晃了一下，窗外的夜风像水一样漫进来",
-      "video_prompt": "Action: 她把手机扣在桌面上，起身走到窗边，伸手拨开一半窗帘；窗帘的布料从她手里滑开，窗外的夜灯一点点亮进来，她站在窗前微微扬起下巴望着远处。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 椅子挪动的轻响，窗帘滑开的摩擦声，窗外远处隐约的车流声"
+      "video_prompt": "Action: 她把手机扣在桌面上，起身走到窗边，伸手拨开一半窗帘；窗帘的布料从她手里滑开，窗外的夜灯一点点亮进来，她站在窗前微微扬起下巴望着远处。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 椅子挪动的轻响，窗帘滑开的摩擦声，窗外远处隐约的车流声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S21.png"
+      }
     },
     {
       "scene_id": "E23S22",
@@ -532,7 +595,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 近景，@[出租屋]的窗前，@[林小满]侧身站着，齐肩黑直发被夜风轻轻吹起几缕，浅灰针织开衫的领口松着；她的侧脸一半映着窗外的城市冷光，一半沾着室内台灯的暖光，眼睛望着远处，嘴角有很浅的一点笑意。浅色窗帘在她身后轻轻鼓起又落下，窗外的夜色与楼宇灯光虚成细碎的光点。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 窗外城市的冷光（约 5500K）打在脸的左侧，室内台灯暖光（约 3000K）从右后方勾出轮廓，冷暖对分落在鼻梁与唇线上，浅景深\n  ambiance: 窗帘在夜风里缓缓起伏，她的肩膀彻底松了下来",
-      "video_prompt": "Action: 她站在窗前，望着窗外的夜灯，长长地呼出一口气，肩膀落下来一点；夜风把窗帘吹得轻轻鼓起，几缕头发扫过脸侧，她的嘴角浮起一点很浅的笑意。\nCamera_Motion: Static\nAmbiance_Audio: 夜风轻轻吹动窗帘的声响，远处车流断续的低鸣，她放松的呼吸声"
+      "video_prompt": "Action: 她站在窗前，望着窗外的夜灯，长长地呼出一口气，肩膀落下来一点；夜风把窗帘吹得轻轻鼓起，几缕头发扫过脸侧，她的嘴角浮起一点很浅的笑意。\nCamera_Motion: Static\nAmbiance_Audio: 夜风轻轻吹动窗帘的声响，远处车流断续的低鸣，她放松的呼吸声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S22.png"
+      }
     },
     {
       "scene_id": "E23S23",
@@ -553,6 +619,9 @@
       "source_anchor": {
         "start": 567,
         "end": 607
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S23.png"
       }
     },
     {
@@ -579,6 +648,9 @@
       "source_anchor": {
         "start": 567,
         "end": 607
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S24.png"
       }
     },
     {
@@ -601,6 +673,9 @@
       "source_anchor": {
         "start": 567,
         "end": 607
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E23S25.png"
       }
     }
   ]

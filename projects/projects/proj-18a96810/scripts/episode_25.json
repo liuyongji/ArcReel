@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:44.111688+00:00",
-    "updated_at": "2026-12-28T03:39:44.111688+00:00",
+    "updated_at": "2026-12-29T09:30:25.197563+00:00",
     "revision_source_digest": "47e8677b4020c617fa784937517b843b64e30fd2e7e5d6080e5874e2f621ebee",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -35,6 +35,9 @@
       "source_anchor": {
         "start": 63,
         "end": 89
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S01.png"
       }
     },
     {
@@ -63,6 +66,9 @@
       "source_anchor": {
         "start": 90,
         "end": 125
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S02.png"
       }
     },
     {
@@ -81,7 +87,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 近景，深夜的@[出租屋]书桌前，@[林小满]把@[手机]屏幕按灭、随手放在桌面，整个人靠进椅背里，齐肩黑直发垂在肩头，浅灰针织开衫的肩线松下来；她仰起一点头，眼睛闭着，嘴角还残留着笑意，胸口随长长的一口气慢慢落下。台灯的暖黄光落在她的侧脸与桌面，背景的床铺与窗帘沉在暗里。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 台灯暖黄光（约 3000K）从左侧柔和地铺在她的脸上，手机屏幕已经暗掉不再发光，房间其余部分笼在夜色里，浅景深\n  ambiance: 她靠着椅背，一整年的绷紧像在这一刻松开",
-      "video_prompt": "Action: 她按灭手机放在桌上，靠回椅背，仰头长长地呼出一口气；闭着眼笑了一下，肩膀彻底落下去，手指在扶手上轻轻敲了两下，夜里的房间安静下来。\nCamera_Motion: Pull Out\nAmbiance_Audio: 手机放上木桌的轻响，她长长呼出的一口气，房间的安静底噪与远处夜风"
+      "video_prompt": "Action: 她按灭手机放在桌上，靠回椅背，仰头长长地呼出一口气；闭着眼笑了一下，肩膀彻底落下去，手指在扶手上轻轻敲了两下，夜里的房间安静下来。\nCamera_Motion: Pull Out\nAmbiance_Audio: 手机放上木桌的轻响，她长长呼出的一口气，房间的安静底噪与远处夜风",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S03.png"
+      }
     },
     {
       "scene_id": "E25S04",
@@ -101,6 +110,9 @@
       "source_anchor": {
         "start": 145,
         "end": 164
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S04.png"
       }
     },
     {
@@ -118,7 +130,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 中景，傍晚的@[出租屋]：小桌被挪到房间中央，桌上摆着一只电火锅，锅里的汤底正冒着细泡，四周一圈碟子盛着粉白的肉卷、翠绿的青菜、切块的豆腐和菌菇；@[阿乔]站在桌边，手还按在电火锅的开关上，@[林小满]在旁边把两副碗筷摆正，浅灰针织开衫的袖口挽到小臂，脸上带着笑。窗外暮色渐深，桌上的小灯与窗光把整个桌面照得暖融融。\nComposition:\n  shot_type: Medium Shot\n  lighting: 窗外的暮色暖光（约 3300K）与桌上的小灯混合，照亮锅里的汤与菜碟，白气在光里显得半透明，背景墙面与窗帘落在暗处\n  ambiance: 锅里的汤开始咕嘟，白气一缕缕升起，把小桌围成暖融融的一团",
-      "video_prompt": "Action: 阿乔把电火锅插上电、按下开关，指示灯亮起；小满把两副碗筷摆到桌子两侧，顺手把菜碟往中间挪了挪；锅里的汤慢慢开始冒泡，白气升起来。\nCamera_Motion: Static\nAmbiance_Audio: 电火锅开关的轻响，汤水初沸的细声，碗筷轻碰的清脆声"
+      "video_prompt": "Action: 阿乔把电火锅插上电、按下开关，指示灯亮起；小满把两副碗筷摆到桌子两侧，顺手把菜碟往中间挪了挪；锅里的汤慢慢开始冒泡，白气升起来。\nCamera_Motion: Static\nAmbiance_Audio: 电火锅开关的轻响，汤水初沸的细声，碗筷轻碰的清脆声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S05.png"
+      }
     },
     {
       "scene_id": "E25S06",
@@ -144,6 +159,9 @@
       "source_anchor": {
         "start": 165,
         "end": 174
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S06.png"
       }
     },
     {
@@ -170,6 +188,9 @@
       "source_anchor": {
         "start": 175,
         "end": 202
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S07.png"
       }
     },
     {
@@ -196,6 +217,9 @@
       "source_anchor": {
         "start": 203,
         "end": 212
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S08.png"
       }
     },
     {
@@ -216,6 +240,9 @@
       "source_anchor": {
         "start": 213,
         "end": 227
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S09.png"
       }
     },
     {
@@ -242,6 +269,9 @@
       "source_anchor": {
         "start": 228,
         "end": 259
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S10.png"
       }
     },
     {
@@ -258,7 +288,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 近景，@[出租屋]的小桌旁，@[阿乔]听完笑起来，眼睛弯成两道，浅棕短卷发散在颊边，宽松的奶白色卫衣领口松垮；她夹起一筷子肉卷正往锅里放，白气腾起来模糊了她的半张脸，另一只手撑在桌沿。桌上暖光映着她的笑，背景的浅色墙面虚化。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 桌面暖光（约 3000K）从下方照在她的笑脸上，火锅白气被光照亮、在她脸前散开，背景落在柔和的暗部，浅景深\n  ambiance: 她的笑很放松，白气把她的轮廓衬得柔软",
-      "video_prompt": "Action: 阿乔听完笑起来，眼睛弯起来，用力点了一下头，夹起一筷子肉卷放进锅里；白气腾起，她笑着摇了摇头，把筷子在锅沿上轻敲了一下。\nCamera_Motion: Static\nAmbiance_Audio: 阿乔短短的笑声，肉卷落入汤中的轻响，火锅咕嘟声"
+      "video_prompt": "Action: 阿乔听完笑起来，眼睛弯起来，用力点了一下头，夹起一筷子肉卷放进锅里；白气腾起，她笑着摇了摇头，把筷子在锅沿上轻敲了一下。\nCamera_Motion: Static\nAmbiance_Audio: 阿乔短短的笑声，肉卷落入汤中的轻响，火锅咕嘟声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S11.png"
+      }
     },
     {
       "scene_id": "E25S12",
@@ -280,6 +313,9 @@
       "source_anchor": {
         "start": 279,
         "end": 301
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S12.png"
       }
     },
     {
@@ -313,6 +349,9 @@
       "source_anchor": {
         "start": 302,
         "end": 324
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S13.png"
       }
     },
     {
@@ -346,6 +385,9 @@
       "source_anchor": {
         "start": 325,
         "end": 345
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S14.png"
       }
     },
     {
@@ -374,6 +416,9 @@
       "source_anchor": {
         "start": 346,
         "end": 356
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S15.png"
       }
     },
     {
@@ -402,6 +447,9 @@
       "source_anchor": {
         "start": 357,
         "end": 369
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S16.png"
       }
     },
     {
@@ -430,6 +478,9 @@
       "source_anchor": {
         "start": 370,
         "end": 380
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S17.png"
       }
     },
     {
@@ -450,6 +501,9 @@
       "source_anchor": {
         "start": 381,
         "end": 413
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S18.png"
       }
     },
     {
@@ -469,7 +523,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 中景，@[出租屋]的小桌旁，@[林小满]与@[阿乔]隔着电火锅对坐：阿乔探身用筷子往小满碗里夹菜，小满双手端着碗笑着躲了一下，浅灰针织开衫的袖口挽着；摊开的@[笔记本]放在桌角，纸页上写着几行清单。电火锅的白气在两人之间升腾，桌上的小灯把整个桌面照得暖亮，窗外的夜色被窗帘隔在外面。\nComposition:\n  shot_type: Medium Shot\n  lighting: 桌面小灯与电火锅的暖光（约 3000K）是主光，从桌面向上照亮两张脸与升腾的白气，背景的墙面与窗帘落在深蓝的暗部，浅景深\n  ambiance: 白气、笑声与汤的咕嘟声混在一起，小屋里终于有了烟火气",
-      "video_prompt": "Action: 阿乔探身往小满碗里夹了一筷子菜，小满端着碗笑着往后躲了半寸，又把碗接回来；两人隔着火锅对坐，热气在中间升起来，阿乔笑着给自己也夹了一口，小满低头吃了一口。\nCamera_Motion: Static\nAmbiance_Audio: 碗筷轻碰声，电火锅咕嘟声，两人的轻笑声，窗外隐约的夜风"
+      "video_prompt": "Action: 阿乔探身往小满碗里夹了一筷子菜，小满端着碗笑着往后躲了半寸，又把碗接回来；两人隔着火锅对坐，热气在中间升起来，阿乔笑着给自己也夹了一口，小满低头吃了一口。\nCamera_Motion: Static\nAmbiance_Audio: 碗筷轻碰声，电火锅咕嘟声，两人的轻笑声，窗外隐约的夜风",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S19.png"
+      }
     },
     {
       "scene_id": "E25S20",
@@ -488,7 +545,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 中景，夜里@[出租屋]：@[阿乔]站在简易厨房的小水池边，奶白色卫衣的袖子挽到手肘，双手在泡沫里搓着碗，水龙头的水流哗哗落进池里；书桌那端，@[林小满]已经坐下，面前那部@[手机]屏幕亮着，桌角的台灯照着她齐肩的黑直发与浅灰针织开衫。小桌已经收拾干净，电火锅不在桌上；房间被小灯照得温和，窗外是夜色。\nComposition:\n  shot_type: Medium Long Shot\n  lighting: 厨房上方的小灯（约 2800K）照在阿乔与水槽的泡沫上，书桌台灯（约 3000K）照亮小满与手机，两团暖光之间隔着一小段暗，浅景深\n  ambiance: 水声与碗碟轻碰声里，夜里的屋子显得踏实",
-      "video_prompt": "Action: 阿乔在水池边洗着碗，泡沫在手背上堆着，水流哗哗落下；书桌前的小满坐下，把手机放在桌上点亮，手指在屏幕上慢慢滑，台灯的光落在她的侧脸。\nCamera_Motion: Pan Right\nAmbiance_Audio: 水龙头的水声，碗碟在水流里的碰撞声，阿乔偶尔压低的哼唱"
+      "video_prompt": "Action: 阿乔在水池边洗着碗，泡沫在手背上堆着，水流哗哗落下；书桌前的小满坐下，把手机放在桌上点亮，手指在屏幕上慢慢滑，台灯的光落在她的侧脸。\nCamera_Motion: Pan Right\nAmbiance_Audio: 水龙头的水声，碗碟在水流里的碰撞声，阿乔偶尔压低的哼唱",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S20.png"
+      }
     },
     {
       "scene_id": "E25S21",
@@ -508,6 +568,9 @@
       "source_anchor": {
         "start": 432,
         "end": 468
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S21.png"
       }
     },
     {
@@ -536,6 +599,9 @@
       "source_anchor": {
         "start": 432,
         "end": 468
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S22.png"
       }
     },
     {
@@ -564,6 +630,9 @@
       "source_anchor": {
         "start": 469,
         "end": 502
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S23.png"
       }
     },
     {
@@ -590,6 +659,9 @@
       "source_anchor": {
         "start": 503,
         "end": 543
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S24.png"
       }
     },
     {
@@ -612,6 +684,9 @@
       "source_anchor": {
         "start": 503,
         "end": 543
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E25S25.png"
       }
     }
   ]

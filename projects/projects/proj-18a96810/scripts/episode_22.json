@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:40.952421+00:00",
-    "updated_at": "2026-12-28T03:39:40.952421+00:00",
+    "updated_at": "2026-12-29T09:29:36.554911+00:00",
     "revision_source_digest": "e0a913a822ec5669007686c25273b35450b2597d9c3c5bd2a2065b51d40d5092",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -39,6 +39,9 @@
       "source_anchor": {
         "start": 63,
         "end": 96
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S01.png"
       }
     },
     {
@@ -57,7 +60,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏特写，@[林小满]站在@[社区教室]门边，双手把@[教案]抱在身前，手指用力抠着封面的边角，浅色封面被攥出深深的褶皱，指节泛白；画面下方是深色工装裤的裤腿，膝盖处的布料在轻轻发颤。门内的光从侧面打在她的手背与纸面上，走廊一侧的阴影压在画面左缘。\nComposition:\n  shot_type: Close-up\n  lighting: 门内午前的日光（约 5000K）从右侧斜照在手背与纸面，褶皱的阴影细密清楚，左侧走廊的暗部压下来，指节边缘泛出一层浅亮\n  ambiance: 纸面在手指间发出细微的揉皱声，门框的光柱里有细小浮尘，空气绷着",
-      "video_prompt": "Action: 手指在教案封面上一点点收紧，纸角被攥出的褶皱越来越深，指节由白转红；画面下方的膝盖轻轻抖了一下，她把重心从一只脚换到另一只脚，想稳住。\nCamera_Motion: Static\nAmbiance_Audio: 纸张被攥皱的细响，教室里压低的打闹声，她自己很浅的一次吸气"
+      "video_prompt": "Action: 手指在教案封面上一点点收紧，纸角被攥出的褶皱越来越深，指节由白转红；画面下方的膝盖轻轻抖了一下，她把重心从一只脚换到另一只脚，想稳住。\nCamera_Motion: Static\nAmbiance_Audio: 纸张被攥皱的细响，教室里压低的打闹声，她自己很浅的一次吸气",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S02.png"
+      }
     },
     {
       "scene_id": "E22S03",
@@ -86,6 +92,9 @@
       "source_anchor": {
         "start": 97,
         "end": 117
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S03.png"
       }
     },
     {
@@ -116,6 +125,9 @@
       "source_anchor": {
         "start": 118,
         "end": 138
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S04.png"
       }
     },
     {
@@ -136,7 +148,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，@[社区教室]的白板前，@[林小满]侧身站着，一手举着@[教案]、一手握着记号笔在写好的阅读题上画圈，齐肩黑直发别在耳后，胸前@[工牌]垂着；前排几个孩子的后脑勺在她面前排开，窗边的@[鱼缸]被阳光照出晃动的波光，落在她的肩和袖口上。白板上写着几行题目，墙上贴着学生的画与课程表。\nComposition:\n  shot_type: Medium Shot\n  lighting: 窗外日光（约 5200K）从右侧斜照在白板与她的侧身上，白板反光把脸补亮，孩子背影在阴影里排成深色块，浅景深\n  ambiance: 记号笔划过白板的摩擦声清晰，鱼缸的波光在她肩头轻轻晃，教室里偶尔响起翻书的轻响",
-      "video_prompt": "Action: 她在白板的题目上画了一个圈，用手里的记号笔点了点圈里的词，侧过身面向孩子，把教案换到左手，右手顺着题目比划着；她的语速从一开始发紧到渐渐匀下来，肩膀也松了，前排的孩子跟着她的笔尖一起转头。\nCamera_Motion: Pan Right\nAmbiance_Audio: 记号笔划过白板的吱嘎声，她逐渐稳下来的讲课声，教室里孩子翻书与窃窃的应答"
+      "video_prompt": "Action: 她在白板的题目上画了一个圈，用手里的记号笔点了点圈里的词，侧过身面向孩子，把教案换到左手，右手顺着题目比划着；她的语速从一开始发紧到渐渐匀下来，肩膀也松了，前排的孩子跟着她的笔尖一起转头。\nCamera_Motion: Pan Right\nAmbiance_Audio: 记号笔划过白板的吱嘎声，她逐渐稳下来的讲课声，教室里孩子翻书与窃窃的应答",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S05.png"
+      }
     },
     {
       "scene_id": "E22S06",
@@ -158,6 +173,9 @@
       "source_anchor": {
         "start": 182,
         "end": 204
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S06.png"
       }
     },
     {
@@ -187,6 +205,9 @@
       "source_anchor": {
         "start": 205,
         "end": 227
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S07.png"
       }
     },
     {
@@ -206,7 +227,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[社区教室]靠窗的课桌边，那个圆脸短发的男孩揉着眼睛坐直，手肘把@[教材]往自己这边挪了挪；@[林小满]的手从画面左上方伸进来，食指指在书页上的一道题上，腕上是浅灰针织开衫的袖口，她半俯着身，脸在画面边缘带着鼓励的笑，桌角压着@[教案]。窗外的日光把书页照得发亮。\nComposition:\n  shot_type: Close-up\n  lighting: 窗光（约 5200K）把书页照得发白，手指在纸上投下一小截影子，男孩半张脸亮半张脸在窗框的阴影里，浅景深\n  ambiance: 书页被手指点得轻响，男孩吸了吸鼻子，教室里的声音重新流动起来",
-      "video_prompt": "Action: 男孩揉着眼睛坐直，打了个很小的哈欠，低头顺着她的手指看向那道题；他伸手把滑远的铅笔抓回来，握稳，认真地点了点头，她笑着在他肩上轻轻拍了一下。\nCamera_Motion: Static\nAmbiance_Audio: 椅脚轻响，铅笔被抓起碰到桌面的声音，教室里重新响起的低低读书声"
+      "video_prompt": "Action: 男孩揉着眼睛坐直，打了个很小的哈欠，低头顺着她的手指看向那道题；他伸手把滑远的铅笔抓回来，握稳，认真地点了点头，她笑着在他肩上轻轻拍了一下。\nCamera_Motion: Static\nAmbiance_Audio: 椅脚轻响，铅笔被抓起碰到桌面的声音，教室里重新响起的低低读书声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S08.png"
+      }
     },
     {
       "scene_id": "E22S09",
@@ -231,6 +255,9 @@
       "source_anchor": {
         "start": 228,
         "end": 261
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S09.png"
       }
     },
     {
@@ -261,6 +288,9 @@
       "source_anchor": {
         "start": 262,
         "end": 276
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S10.png"
       }
     },
     {
@@ -291,6 +321,9 @@
       "source_anchor": {
         "start": 277,
         "end": 286
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S11.png"
       }
     },
     {
@@ -320,6 +353,9 @@
       "source_anchor": {
         "start": 287,
         "end": 295
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S12.png"
       }
     },
     {
@@ -342,6 +378,9 @@
       "source_anchor": {
         "start": 314,
         "end": 342
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S13.png"
       }
     },
     {
@@ -371,6 +410,9 @@
       "source_anchor": {
         "start": 343,
         "end": 363
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S14.png"
       }
     },
     {
@@ -393,6 +435,9 @@
       "source_anchor": {
         "start": 364,
         "end": 381
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S15.png"
       }
     },
     {
@@ -413,7 +458,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景（回忆），@[机场出发大厅]里，@[林小满]拖着贴着一枚@[锦鲤贴纸]的@[行李箱]向前狂奔，一手攥着@[登机牌]，齐肩黑直发散乱地甩在脸侧，浅灰针织开衫的下摆被步伐带起；身后的值机柜台、蓝色航班信息屏与往来的旅客被虚成流动的色带，行李箱的滚轮在光洁的地面拉出急促的斜线。\nComposition:\n  shot_type: Medium Shot\n  lighting: 穹顶的冷白灯（约 6000K）大面积铺下来，蓝色航班屏的光从侧面打在她的肩头与发丝上，地面反着冷亮的倒影，画面略带手持的晃动\n  ambiance: 广播声在穹顶下回荡，来往旅客在虚焦里擦成流动的暗块，脚下的影子跟着灯光一闪一闪",
-      "video_prompt": "Action: 她拖着行李箱在人群里左躲右闪地狂奔，箱子被带得一歪、轮子在地上打滑，她一手攥紧登机牌、一手用力提了一下拉杆，头发被风甩在脸侧，边跑边仰头扫了一眼头顶的航班信息屏。\nCamera_Motion: Shake\nAmbiance_Audio: 机场广播的回声，行李箱滚轮急促的哒哒声，喘息声与人群的嘈杂"
+      "video_prompt": "Action: 她拖着行李箱在人群里左躲右闪地狂奔，箱子被带得一歪、轮子在地上打滑，她一手攥紧登机牌、一手用力提了一下拉杆，头发被风甩在脸侧，边跑边仰头扫了一眼头顶的航班信息屏。\nCamera_Motion: Shake\nAmbiance_Audio: 机场广播的回声，行李箱滚轮急促的哒哒声，喘息声与人群的嘈杂",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S16.png"
+      }
     },
     {
       "scene_id": "E22S17",
@@ -443,6 +491,9 @@
       "source_anchor": {
         "start": 382,
         "end": 411
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S17.png"
       }
     },
     {
@@ -466,6 +517,9 @@
       "source_anchor": {
         "start": 412,
         "end": 432
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S18.png"
       }
     },
     {
@@ -496,6 +550,9 @@
       "source_anchor": {
         "start": 433,
         "end": 446
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S19.png"
       }
     },
     {
@@ -526,6 +583,9 @@
       "source_anchor": {
         "start": 447,
         "end": 466
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S20.png"
       }
     },
     {
@@ -557,6 +617,9 @@
       "source_anchor": {
         "start": 515,
         "end": 530
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S21.png"
       }
     },
     {
@@ -586,6 +649,9 @@
       "source_anchor": {
         "start": 531,
         "end": 544
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S22.png"
       }
     },
     {
@@ -613,6 +679,9 @@
       "source_anchor": {
         "start": 545,
         "end": 558
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S23.png"
       }
     },
     {
@@ -635,6 +704,9 @@
       "source_anchor": {
         "start": 559,
         "end": 586
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S24.png"
       }
     },
     {
@@ -664,6 +736,9 @@
       "source_anchor": {
         "start": 587,
         "end": 618
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E22S25.png"
       }
     }
   ]

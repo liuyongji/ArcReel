@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:39.878149+00:00",
-    "updated_at": "2026-12-28T03:39:39.878149+00:00",
+    "updated_at": "2026-12-29T09:29:19.854575+00:00",
     "revision_source_digest": "ff21ad3250495752b778c474e12d369693f366b05fee91058f319a6fb597d0a6",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -37,6 +37,9 @@
       "source_anchor": {
         "start": 64,
         "end": 95
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S01.png"
       }
     },
     {
@@ -65,6 +68,9 @@
       "source_anchor": {
         "start": 96,
         "end": 118
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S02.png"
       }
     },
     {
@@ -88,6 +94,9 @@
       "source_anchor": {
         "start": 119,
         "end": 129
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S03.png"
       }
     },
     {
@@ -110,6 +119,9 @@
       "source_anchor": {
         "start": 152,
         "end": 178
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S04.png"
       }
     },
     {
@@ -132,6 +144,9 @@
       "source_anchor": {
         "start": 179,
         "end": 191
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S05.png"
       }
     },
     {
@@ -148,7 +163,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏特写，@[老家房间]旧书桌的抽屉被推得严严实实，@[林小满]的手还按在木抽屉的把手上没有松开，指节微微用力泛白，手背的皮肤在光里显出细纹；旧木桌边缘的漆面磨得发亮，台灯的光从画面右侧斜切进来，在桌面拉出一道暖黄色的边线。背景里摊开的教材露出一角。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 台灯暖黄光（约 3000K）从右侧以低角度擦过桌面，在手背与抽屉把手上切出一条明亮的高光，左侧沉在暗部，木纹被照得清晰，浅景深\n  ambiance: 房间里静得能听见呼吸，光带里浮着几粒微尘，手边的阴影一动不动",
-      "video_prompt": "Action: 按在把手上的手指慢慢收紧又松开，手背轻轻发颤了一下，犹豫片刻后手指从把手上离开，悬在半空停住。\nCamera_Motion: Static\nAmbiance_Audio: 木抽屉极轻的一声响动，缓慢的呼吸声，窗外的夜风"
+      "video_prompt": "Action: 按在把手上的手指慢慢收紧又松开，手背轻轻发颤了一下，犹豫片刻后手指从把手上离开，悬在半空停住。\nCamera_Motion: Static\nAmbiance_Audio: 木抽屉极轻的一声响动，缓慢的呼吸声，窗外的夜风",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S06.png"
+      }
     },
     {
       "scene_id": "E21S07",
@@ -176,6 +194,9 @@
       "source_anchor": {
         "start": 192,
         "end": 238
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S07.png"
       }
     },
     {
@@ -199,6 +220,9 @@
       "source_anchor": {
         "start": 239,
         "end": 256
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S08.png"
       }
     },
     {
@@ -218,7 +242,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏特写，@[老家房间]书桌的台灯下，那张模拟测验卷摊在中央，@[林小满]的右手握着红笔，笔尖正落在某道错题旁，写下工整的订正步骤，卷面上已经添了几行红字与箭头；桌角@[手机]屏幕亮着录音播放界面，一条声波线轻轻跳动，摊开的@[教材]压着卷角，台灯的暖光把纸面照得透亮。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 台灯暖黄光（约 3000K）从右上方压低，纸面被照成蜜色，红笔的笔尖在纸面投下一小截锐利的影子，手机屏幕的冷光在桌角补一点白，浅景深\n  ambiance: 光圈内安静专注，纸页被笔尖压出浅浅的凹痕，浮尘在光里慢慢飘",
-      "video_prompt": "Action: 红笔落在错题旁，一笔一划写下订正的第一步，停顿一下又添上第二步，随后在旁边画出一条指向正确答案的箭头；笔尖提起时在纸上留下一个红点，手背跟着字迹缓缓移动。\nCamera_Motion: Push In\nAmbiance_Audio: 红笔笔尖划过纸面的沙沙声，手机里录音的模糊人声，窗外夜虫的底噪"
+      "video_prompt": "Action: 红笔落在错题旁，一笔一划写下订正的第一步，停顿一下又添上第二步，随后在旁边画出一条指向正确答案的箭头；笔尖提起时在纸上留下一个红点，手背跟着字迹缓缓移动。\nCamera_Motion: Push In\nAmbiance_Audio: 红笔笔尖划过纸面的沙沙声，手机里录音的模糊人声，窗外夜虫的底噪",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S09.png"
+      }
     },
     {
       "scene_id": "E21S10",
@@ -242,6 +269,9 @@
       "source_anchor": {
         "start": 277,
         "end": 310
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S10.png"
       }
     },
     {
@@ -262,7 +292,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景跟拍，黄昏的@[城市街道]人行道上，@[林小满]肩上挎着帆布包，胸前挂着@[工牌]，一只耳朵塞着白色耳机线，右手把@[手机]举在耳边听课程，左手把@[教材]抱在胸前，齐肩黑直发被晚风吹起几缕；梧桐树影落在路面，连排店铺的招牌灯次第亮起，下班的人流在她两侧走过。\nComposition:\n  shot_type: Medium Shot\n  lighting: 黄昏的暖橘天光（约 3400K）从侧后方铺来，把她的侧脸与发丝镀暖，店铺灯牌与初亮的路灯从正面补上暖黄，行人虚成暗色剪影\n  ambiance: 归家的车流在远处汇成灯带，晚风把她的衣摆和发梢吹向身后，街道带着一天的余温",
-      "video_prompt": "Action: 她一边走一边把手机贴紧耳边，眼睛看着前方的路，嘴唇跟着耳机里的课程无声地动着；走到树下时脚步慢下来，低声重复了一个术语，把怀里的教材往上托了托继续往前。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 耳机漏出的细碎讲课声，街道上的车流与自行车铃，脚步声踏在人行道上"
+      "video_prompt": "Action: 她一边走一边把手机贴紧耳边，眼睛看着前方的路，嘴唇跟着耳机里的课程无声地动着；走到树下时脚步慢下来，低声重复了一个术语，把怀里的教材往上托了托继续往前。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 耳机漏出的细碎讲课声，街道上的车流与自行车铃，脚步声踏在人行道上",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S11.png"
+      }
     },
     {
       "scene_id": "E21S12",
@@ -283,7 +316,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，周末午后的@[咖啡店]靠窗木桌旁，窗外街景虚成柔和的光斑，玻璃窗上凝着薄薄水汽。@[林小满]坐在桌边，齐肩黑直发别在耳后，浅灰针织开衫的袖子挽到小臂，面前摊着@[教材]与@[笔记本]，草稿纸上画满箭头与划掉的句子，一只@[咖啡杯]搁在桌角、杯口留着咖啡渍，@[手机]倒扣在书页旁；她一只手撑着下巴，另一只手转着笔，眉头皱得紧紧的。\nComposition:\n  shot_type: Medium Shot\n  lighting: 午后斜阳从玻璃窗照进来（约 4000K）把桌面染成暖黄，吧台的暖光吊灯补一圈柔光，窗外的光斑在她手背上慢慢移动，浅景深\n  ambiance: 咖啡店内安静，研磨声从吧台后间或传来，水汽贴着窗玻璃，光尘在斜阳里漂浮",
-      "video_prompt": "Action: 她转着笔，眼睛在题目和草稿纸之间来回，忽然把头埋得更低，用笔尖在那段文字下划出一道线，又划掉重来，笔杆在指间转得越来越快，最后停住，撑着下巴长长呼出一口气。\nCamera_Motion: Static\nAmbiance_Audio: 笔杆敲在纸上的轻响，吧台后咖啡机的研磨声，窗外模糊的街道人声"
+      "video_prompt": "Action: 她转着笔，眼睛在题目和草稿纸之间来回，忽然把头埋得更低，用笔尖在那段文字下划出一道线，又划掉重来，笔杆在指间转得越来越快，最后停住，撑着下巴长长呼出一口气。\nCamera_Motion: Static\nAmbiance_Audio: 笔杆敲在纸上的轻响，吧台后咖啡机的研磨声，窗外模糊的街道人声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S12.png"
+      }
     },
     {
       "scene_id": "E21S13",
@@ -307,6 +343,9 @@
       "source_anchor": {
         "start": 311,
         "end": 330
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S13.png"
       }
     },
     {
@@ -337,6 +376,9 @@
       "source_anchor": {
         "start": 331,
         "end": 355
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S14.png"
       }
     },
     {
@@ -367,6 +409,9 @@
       "source_anchor": {
         "start": 356,
         "end": 372
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S15.png"
       }
     },
     {
@@ -391,6 +436,9 @@
       "source_anchor": {
         "start": 373,
         "end": 388
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S16.png"
       }
     },
     {
@@ -417,6 +465,9 @@
       "source_anchor": {
         "start": 407,
         "end": 440
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S17.png"
       }
     },
     {
@@ -443,6 +494,9 @@
       "source_anchor": {
         "start": 441,
         "end": 465
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S18.png"
       }
     },
     {
@@ -472,6 +526,9 @@
       "source_anchor": {
         "start": 466,
         "end": 501
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S19.png"
       }
     },
     {
@@ -490,7 +547,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[林小满]坐在@[老家房间]的旧书桌前，双手捧着@[手机]，齐肩黑直发别在耳后；她盯着屏幕，眼睛一点点睁大，眼眶先泛了红，嘴角却忍不住往上翘，笑意从眼角漫开。手机屏幕的冷光从下方照亮她的鼻尖与下颌，台灯的暖黄光从右侧落在她的发丝与耳廓上，身后的窗棂透出浓黑夜色。\nComposition:\n  shot_type: Close-up\n  lighting: 手机屏幕的冷白光（约 6500K）自下而上托亮下颌与眼睛，台灯暖黄光（约 3000K）从右侧勾出轮廓，脸颊出现冷暖交界，眼泪的亮光在眼下闪动，浅景深\n  ambiance: 屏幕上“笔试通过”的反光落在她的瞳孔里，暗房间里只有这一小块亮，空气轻轻颤了一下",
-      "video_prompt": "Action: 她盯着屏幕，睫毛眨了两下，眼睛一点点睁大，嘴角先是抖了一下，随后慢慢往上翘，笑意一点点漫到眼角，鼻翼轻轻吸了一下，喉咙里漏出半声没忍住的笑。\nCamera_Motion: Static\nAmbiance_Audio: 安静的暗房间，她一声短促的鼻息笑，窗外夜虫的叫声，手机轻微的电流底噪"
+      "video_prompt": "Action: 她盯着屏幕，睫毛眨了两下，眼睛一点点睁大，嘴角先是抖了一下，随后慢慢往上翘，笑意一点点漫到眼角，鼻翼轻轻吸了一下，喉咙里漏出半声没忍住的笑。\nCamera_Motion: Static\nAmbiance_Audio: 安静的暗房间，她一声短促的鼻息笑，窗外夜虫的叫声，手机轻微的电流底噪",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S20.png"
+      }
     },
     {
       "scene_id": "E21S21",
@@ -508,7 +568,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[林小满]坐在@[老家房间]的旧书桌前，双手捧着@[手机]，齐肩黑直发别在耳后；笑意还挂在嘴角，眼泪却已经顺着脸颊掉下来，一滴正落在手机屏幕上晕开一小片水痕，她的眼睫湿成一簇一簇。手机屏幕的冷光自下照亮她的下巴与泪痕，台灯的暖黄光从右侧落在发丝上，身后窗棂外是浓黑夜色。\nComposition:\n  shot_type: Close-up\n  lighting: 手机屏幕冷白光（约 6500K）从下方把泪痕照得发亮，台灯暖黄光（约 3000K）从右侧勾出轮廓，湿润的眼睛里有细碎高光，浅景深\n  ambiance: 暗房间里只有屏幕与台灯两块光，泪滴落在玻璃上散开，空气轻轻颤动",
-      "video_prompt": "Action: 她笑着，眼泪却一颗接一颗往下掉，一滴砸在手机屏幕上；她抬手用手背去擦脸颊，越擦越多，只好把额头抵在捧手机的手背上，肩膀轻轻抖起来，笑声和抽气声混在一起。\nCamera_Motion: Push In\nAmbiance_Audio: 压不住的抽气声与断断续续的笑，泪水滴在手机玻璃上的极轻一声，台灯电流的细微嗡声"
+      "video_prompt": "Action: 她笑着，眼泪却一颗接一颗往下掉，一滴砸在手机屏幕上；她抬手用手背去擦脸颊，越擦越多，只好把额头抵在捧手机的手背上，肩膀轻轻抖起来，笑声和抽气声混在一起。\nCamera_Motion: Push In\nAmbiance_Audio: 压不住的抽气声与断断续续的笑，泪水滴在手机玻璃上的极轻一声，台灯电流的细微嗡声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S21.png"
+      }
     },
     {
       "scene_id": "E21S22",
@@ -536,6 +599,9 @@
       "source_anchor": {
         "start": 502,
         "end": 526
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E21S22.png"
       }
     }
   ]

@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:38.885803+00:00",
-    "updated_at": "2026-12-28T03:39:38.885803+00:00",
+    "updated_at": "2026-12-29T09:29:05.142814+00:00",
     "revision_source_digest": "57ea79ee905dc0d617ce153d534cb9df6992f39570a7f87f57aa743849b89140",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -38,6 +38,9 @@
       "source_anchor": {
         "start": 64,
         "end": 93
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S01.png"
       }
     },
     {
@@ -64,6 +67,9 @@
       "source_anchor": {
         "start": 94,
         "end": 114
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S02.png"
       }
     },
     {
@@ -82,7 +88,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[林小满]坐在@[社区教育中心]前台的浅木桌对面，齐肩黑直发别在耳后，浅灰针织开衫的袖口贴着腕骨，白衬衫领口翻出；她垂下视线，两只手环住桌上那只玻璃杯，拇指在杯壁上轻轻摩挲，指节微微泛白，嘴唇抿了一下。桌角搁着屏幕朝上的@[手机]，背后玻璃门上的招聘启事只留一个虚化的白边，暖光从门缝渗进来铺在她侧脸。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 侧向来光柔和偏暖（约 4500K）泡亮她半边脸颊，室内顶灯的冷白补在另半边，杯壁把光折成一圈细亮的水线，浅景深\n  ambiance: 杯口热气轻轻升起又散，背景门上的光影安静，空气里浮着细微光尘",
-      "video_prompt": "Action: 她的视线从对面缓缓垂落到桌面，双手环住玻璃杯，拇指在杯壁上无意识地来回摩挲，指节一点点泛白，嘴唇抿住又松开，喉头轻轻动了一下才抬起头。\nCamera_Motion: Static\nAmbiance_Audio: 指尖摩擦玻璃杯壁的极轻声响，走廊远处的广播提示音，窗外隐约车声"
+      "video_prompt": "Action: 她的视线从对面缓缓垂落到桌面，双手环住玻璃杯，拇指在杯壁上无意识地来回摩挲，指节一点点泛白，嘴唇抿住又松开，喉头轻轻动了一下才抬起头。\nCamera_Motion: Static\nAmbiance_Audio: 指尖摩擦玻璃杯壁的极轻声响，走廊远处的广播提示音，窗外隐约车声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S03.png"
+      }
     },
     {
       "scene_id": "E20S04",
@@ -110,6 +119,9 @@
       "source_anchor": {
         "start": 115,
         "end": 141
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S04.png"
       }
     },
     {
@@ -130,6 +142,9 @@
       "source_anchor": {
         "start": 161,
         "end": 186
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S05.png"
       }
     },
     {
@@ -148,7 +163,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[林小满]坐在@[社区教育中心]前台桌前，身体微微前倾，齐肩黑直发别在耳后，目光定定地停在画外右前方的人脸上，睫毛几乎不眨，嘴唇轻轻抿着，像在等一句话落下来；她垂在桌沿下的手悄悄掐着深色工装裤的裤缝。桌上玻璃杯的热气已经淡了，桌角@[手机]屏幕亮着一小块微光。\nComposition:\n  shot_type: Close-up\n  lighting: 侧前方玻璃门的暖白光落在她的眉心与鼻梁，室内冷白顶灯把耳后的发丝勾亮，背景压暗成柔和的灰米色\n  ambiance: 空气像被屏住，光尘在斜射的光柱里悬停不动，桌面光影静止",
-      "video_prompt": "Action: 她屏着呼吸前倾了半寸，眼睛一眨不眨地等着对面开口，睫毛在最后一刻轻颤一下；桌沿下的手指掐紧裤缝，肩膀绷着，最后慢慢把一口气吐出来，仍没等到那句问话。\nCamera_Motion: Push In\nAmbiance_Audio: 几乎静下来的室内底噪，远处一声模糊的铃声，她自己压得很轻的呼吸"
+      "video_prompt": "Action: 她屏着呼吸前倾了半寸，眼睛一眨不眨地等着对面开口，睫毛在最后一刻轻颤一下；桌沿下的手指掐紧裤缝，肩膀绷着，最后慢慢把一口气吐出来，仍没等到那句问话。\nCamera_Motion: Push In\nAmbiance_Audio: 几乎静下来的室内底噪，远处一声模糊的铃声，她自己压得很轻的呼吸",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S06.png"
+      }
     },
     {
       "scene_id": "E20S07",
@@ -174,6 +192,9 @@
       "source_anchor": {
         "start": 187,
         "end": 203
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S07.png"
       }
     },
     {
@@ -202,6 +223,9 @@
       "source_anchor": {
         "start": 204,
         "end": 223
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S08.png"
       }
     },
     {
@@ -228,6 +252,9 @@
       "source_anchor": {
         "start": 224,
         "end": 242
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S09.png"
       }
     },
     {
@@ -250,6 +277,9 @@
       "source_anchor": {
         "start": 243,
         "end": 262
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S10.png"
       }
     },
     {
@@ -278,6 +308,9 @@
       "source_anchor": {
         "start": 263,
         "end": 279
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S11.png"
       }
     },
     {
@@ -306,6 +339,9 @@
       "source_anchor": {
         "start": 280,
         "end": 306
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S12.png"
       }
     },
     {
@@ -326,6 +362,9 @@
       "source_anchor": {
         "start": 327,
         "end": 356
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S13.png"
       }
     },
     {
@@ -354,6 +393,9 @@
       "source_anchor": {
         "start": 357,
         "end": 375
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S14.png"
       }
     },
     {
@@ -377,6 +419,9 @@
       "source_anchor": {
         "start": 376,
         "end": 399
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S15.png"
       }
     },
     {
@@ -404,6 +449,9 @@
       "source_anchor": {
         "start": 400,
         "end": 418
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S16.png"
       }
     },
     {
@@ -432,6 +480,9 @@
       "source_anchor": {
         "start": 419,
         "end": 430
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S17.png"
       }
     },
     {
@@ -458,6 +509,9 @@
       "source_anchor": {
         "start": 431,
         "end": 450
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S18.png"
       }
     },
     {
@@ -481,6 +535,9 @@
       "source_anchor": {
         "start": 469,
         "end": 495
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S19.png"
       }
     },
     {
@@ -504,6 +561,9 @@
       "source_anchor": {
         "start": 496,
         "end": 510
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S20.png"
       }
     },
     {
@@ -532,6 +592,9 @@
       "source_anchor": {
         "start": 511,
         "end": 538
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S21.png"
       }
     },
     {
@@ -561,6 +624,9 @@
       "source_anchor": {
         "start": 539,
         "end": 574
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E20S22.png"
       }
     }
   ]

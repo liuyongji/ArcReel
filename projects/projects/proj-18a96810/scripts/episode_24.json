@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:42.994549+00:00",
-    "updated_at": "2026-12-28T03:39:42.994549+00:00",
+    "updated_at": "2026-12-29T09:30:09.863785+00:00",
     "revision_source_digest": "b69265158e4de0b7d29157c8de9bcff74b7762212b0e1e1b41a400f6cabf56ba",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -37,6 +37,9 @@
       "source_anchor": {
         "start": 63,
         "end": 95
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S01.png"
       }
     },
     {
@@ -63,6 +66,9 @@
       "source_anchor": {
         "start": 96,
         "end": 112
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S02.png"
       }
     },
     {
@@ -91,6 +97,9 @@
       "source_anchor": {
         "start": 113,
         "end": 130
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S03.png"
       }
     },
     {
@@ -114,6 +123,9 @@
       "source_anchor": {
         "start": 150,
         "end": 175
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S04.png"
       }
     },
     {
@@ -142,6 +154,9 @@
       "source_anchor": {
         "start": 176,
         "end": 199
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S05.png"
       }
     },
     {
@@ -170,6 +185,9 @@
       "source_anchor": {
         "start": 200,
         "end": 222
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S06.png"
       }
     },
     {
@@ -192,6 +210,9 @@
       "source_anchor": {
         "start": 223,
         "end": 242
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S07.png"
       }
     },
     {
@@ -214,6 +235,9 @@
       "source_anchor": {
         "start": 242,
         "end": 260
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S08.png"
       }
     },
     {
@@ -243,6 +267,9 @@
       "source_anchor": {
         "start": 261,
         "end": 292
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S09.png"
       }
     },
     {
@@ -265,6 +292,9 @@
       "source_anchor": {
         "start": 313,
         "end": 338
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S10.png"
       }
     },
     {
@@ -284,7 +314,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 中景，@[出租屋]的门边，@[阿乔]站在门口，宽松的灰色卫衣拉链拉到胸口，浅棕短卷发在头顶灯下蓬松，一只手已经搭在门把上，另一只手举起来朝书桌方向摆了摆，脸上带着松下来的笑；书桌前的@[林小满]侧过身回头看她，手里握着@[手机]，轻轻点了一下头。台灯的暖黄光从书桌漫到门口，门外的走廊只留一线暗光。\nComposition:\n  shot_type: Medium Shot\n  lighting: 台灯暖黄光（约 3000K）从书桌一侧照向门口，阿乔的半边脸与肩被照亮，门口处光线渐暗，走廊的冷光从门缝漏进来一线，浅景深\n  ambiance: 门口和书桌之间隔着一小段安静的距离，空气很轻",
-      "video_prompt": "Action: 阿乔从床沿站起来，把卫衣拉链拉好，走到门口握住门把；她回头朝书桌方向摆了一下手，小满侧过头轻轻点头；门被慢慢带上，走廊的光在门缝里收成一条细线后消失。\nCamera_Motion: Static\nAmbiance_Audio: 拖鞋踩在旧木地板上的轻响，卫衣布料摩擦声，门锁合上的轻轻一声"
+      "video_prompt": "Action: 阿乔从床沿站起来，把卫衣拉链拉好，走到门口握住门把；她回头朝书桌方向摆了一下手，小满侧过头轻轻点头；门被慢慢带上，走廊的光在门缝里收成一条细线后消失。\nCamera_Motion: Static\nAmbiance_Audio: 拖鞋踩在旧木地板上的轻响，卫衣布料摩擦声，门锁合上的轻轻一声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S11.png"
+      }
     },
     {
       "scene_id": "E24S12",
@@ -304,6 +337,9 @@
       "source_anchor": {
         "start": 327,
         "end": 338
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S12.png"
       }
     },
     {
@@ -332,6 +368,9 @@
       "source_anchor": {
         "start": 339,
         "end": 361
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S13.png"
       }
     },
     {
@@ -360,6 +399,9 @@
       "source_anchor": {
         "start": 362,
         "end": 391
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S14.png"
       }
     },
     {
@@ -382,6 +424,9 @@
       "source_anchor": {
         "start": 392,
         "end": 416
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S15.png"
       }
     },
     {
@@ -410,6 +455,9 @@
       "source_anchor": {
         "start": 417,
         "end": 435
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S16.png"
       }
     },
     {
@@ -433,6 +481,9 @@
       "source_anchor": {
         "start": 454,
         "end": 478
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S17.png"
       }
     },
     {
@@ -462,6 +513,9 @@
       "source_anchor": {
         "start": 479,
         "end": 492
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S18.png"
       }
     },
     {
@@ -491,6 +545,9 @@
       "source_anchor": {
         "start": 493,
         "end": 513
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S19.png"
       }
     },
     {
@@ -509,6 +566,9 @@
       "source_anchor": {
         "start": 514,
         "end": 527
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S20.png"
       }
     },
     {
@@ -529,6 +589,9 @@
       "source_anchor": {
         "start": 527,
         "end": 542
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S21.png"
       }
     },
     {
@@ -551,6 +614,9 @@
       "source_anchor": {
         "start": 543,
         "end": 587
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S22.png"
       }
     },
     {
@@ -577,6 +643,9 @@
       "source_anchor": {
         "start": 543,
         "end": 587
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S23.png"
       }
     },
     {
@@ -599,6 +668,9 @@
       "source_anchor": {
         "start": 543,
         "end": 587
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S24.png"
       }
     },
     {
@@ -621,6 +693,9 @@
       "source_anchor": {
         "start": 543,
         "end": 587
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E24S25.png"
       }
     }
   ]

@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:46.235927+00:00",
-    "updated_at": "2026-12-28T03:39:46.235927+00:00",
+    "updated_at": "2026-12-29T09:30:55.411098+00:00",
     "revision_source_digest": "7762e7003a494ab8ac78b9a1b2c2f65eea1f6eed0be7cd295116dda2f6e81242",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -37,6 +37,9 @@
       "source_anchor": {
         "start": 63,
         "end": 86
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S01.png"
       }
     },
     {
@@ -61,6 +64,9 @@
       "source_anchor": {
         "start": 87,
         "end": 113
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S02.png"
       }
     },
     {
@@ -87,6 +93,9 @@
       "source_anchor": {
         "start": 114,
         "end": 132
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S03.png"
       }
     },
     {
@@ -113,6 +122,9 @@
       "source_anchor": {
         "start": 151,
         "end": 197
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S04.png"
       }
     },
     {
@@ -139,6 +151,9 @@
       "source_anchor": {
         "start": 198,
         "end": 220
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S05.png"
       }
     },
     {
@@ -163,6 +178,9 @@
       "source_anchor": {
         "start": 221,
         "end": 239
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S06.png"
       }
     },
     {
@@ -189,6 +207,9 @@
       "source_anchor": {
         "start": 240,
         "end": 259
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S07.png"
       }
     },
     {
@@ -209,6 +230,9 @@
       "source_anchor": {
         "start": 260,
         "end": 279
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S08.png"
       }
     },
     {
@@ -235,6 +259,9 @@
       "source_anchor": {
         "start": 280,
         "end": 305
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S09.png"
       }
     },
     {
@@ -249,7 +276,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[分享会后台]的折叠桌一侧，那位三十岁出头、齐耳短发别在耳后、穿米白色西装套装的品牌代表脸上的笑僵了一瞬，嘴角还保持着上扬的形状，眼神却凉了一层；她垂下眼看了看手里捏着的名片，随即把名片塞回西装内袋，指尖在袋口按了一下，肩膀跟着转开半步。背景里化妆镜的灯带虚成一圈暖白光点，幕布缝透出的舞台暖光扫过她的背脊。\nComposition:\n  shot_type: Close-up\n  lighting: 化妆镜灯带（约 3600K）从侧后方打亮她的短发与西装肩线，舞台暖光在另一侧铺一层橘色，面部正面由灯带漫反射补亮，笑意在光里显得很薄\n  ambiance: 后台的空气微微发紧，灯带的光点安静地排成一圈",
-      "video_prompt": "Action: 她的笑意在脸上停了一拍，嘴角僵着没掉，垂下眼看了手里的名片一眼，随即把名片插回西装内袋，指尖在袋口按了按；随后她扬起同一个笑，微微颔首，转身退开半步，高跟鞋在地板上磕出一声轻响。\nCamera_Motion: Static\nAmbiance_Audio: 名片塞进衣料的摩擦声，高跟鞋磕地的一声，幕布外观众席的嗡鸣"
+      "video_prompt": "Action: 她的笑意在脸上停了一拍，嘴角僵着没掉，垂下眼看了手里的名片一眼，随即把名片插回西装内袋，指尖在袋口按了按；随后她扬起同一个笑，微微颔首，转身退开半步，高跟鞋在地板上磕出一声轻响。\nCamera_Motion: Static\nAmbiance_Audio: 名片塞进衣料的摩擦声，高跟鞋磕地的一声，幕布外观众席的嗡鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S10.png"
+      }
     },
     {
       "scene_id": "E27S11",
@@ -275,6 +305,9 @@
       "source_anchor": {
         "start": 323,
         "end": 353
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S11.png"
       }
     },
     {
@@ -301,6 +334,9 @@
       "source_anchor": {
         "start": 354,
         "end": 374
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S12.png"
       }
     },
     {
@@ -327,6 +363,9 @@
       "source_anchor": {
         "start": 375,
         "end": 407
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S13.png"
       }
     },
     {
@@ -341,7 +380,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[分享会后台]折叠桌一侧，那位四十岁上下、圆脸、戴细框眼镜、穿深蓝西装外套、胸前别着活动工作证的主办方负责人，眼镜后的眼睛眨了两下，脸上商量的神色慢慢收起来；他低头翻了翻手里的一张流程单，指尖在纸面上停了一下，再抬头时嘴唇动了动，眼里多了一点犹豫的认同。背景里化妆镜的灯带虚成一圈暖白光点，幕布缝的舞台暖橘色光斜落在他肩头。\nComposition:\n  shot_type: Close-up\n  lighting: 化妆镜灯带（约 3600K）从侧后方照在他的圆脸上，幕布缝的暖橘光从另一侧薄薄扫过，眼镜片上一道细亮的反光，面部柔和偏暖\n  ambiance: 后台的空气松动了一点，流程单的纸角在他指间轻轻发颤",
-      "video_prompt": "Action: 他听完抿住嘴，眼睛眨了两下，低头把流程单翻了个面，指尖在纸面上来回蹭了两下；再抬起头时肩膀松了一点，嘴唇张开又合上，最后只是点了点头，把流程单折了一折。\nCamera_Motion: Static\nAmbiance_Audio: 纸页翻动的脆响，幕布外主持人走动的脚步声，后台的安静底噪"
+      "video_prompt": "Action: 他听完抿住嘴，眼睛眨了两下，低头把流程单翻了个面，指尖在纸面上来回蹭了两下；再抬起头时肩膀松了一点，嘴唇张开又合上，最后只是点了点头，把流程单折了一折。\nCamera_Motion: Static\nAmbiance_Audio: 纸页翻动的脆响，幕布外主持人走动的脚步声，后台的安静底噪",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S14.png"
+      }
     },
     {
       "scene_id": "E27S15",
@@ -363,6 +405,9 @@
       "source_anchor": {
         "start": 408,
         "end": 442
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S15.png"
       }
     },
     {
@@ -385,6 +430,9 @@
       "source_anchor": {
         "start": 408,
         "end": 442
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S16.png"
       }
     },
     {
@@ -403,7 +451,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[分享会后台]折叠桌前的@[林小满]，齐肩黑直发别在耳后，浅灰针织开衫的领口整齐；她的一只手按在刚合上的@[笔记本]封面上，另一只手还捏着笔，头微微抬起，目光越过桌面望向幕布缝外透进来的暖光，肩背慢慢挺直。身后化妆镜的灯带一圈圈亮着，幕布缝里舞台的暖橘光在她侧脸拉出一道明亮的光带。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 幕布缝的舞台暖橘光（约 3000K）从侧前方斜落在她的脸上，形成一条明亮的光带，化妆镜灯带（约 3600K）从后方勾亮发梢，面部其余部分沉在柔和的暖灰里\n  ambiance: 后台安静，呼吸变得很稳，幕布外的声音像在等她出去",
-      "video_prompt": "Action: 她垂眼看着新写的标题，指尖在纸角上按了按，把笔记本合上，手掌压着封面停了一瞬；随后抬起眼望向幕布缝外的暖光，轻轻吐出一口气，背脊一点点挺直，捏着笔的手慢慢松开。\nCamera_Motion: Push In\nAmbiance_Audio: 笔记本合上的闷响，她的呼气声很轻，幕布外观众席的嘈杂渐渐清晰"
+      "video_prompt": "Action: 她垂眼看着新写的标题，指尖在纸角上按了按，把笔记本合上，手掌压着封面停了一瞬；随后抬起眼望向幕布缝外的暖光，轻轻吐出一口气，背脊一点点挺直，捏着笔的手慢慢松开。\nCamera_Motion: Push In\nAmbiance_Audio: 笔记本合上的闷响，她的呼气声很轻，幕布外观众席的嘈杂渐渐清晰",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S17.png"
+      }
     },
     {
       "scene_id": "E27S18",
@@ -421,7 +472,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，@[分享会后台]靠舞台的幕布边缘，@[林小满]侧身站在丝绒幕布旁，齐肩黑直发别在耳后，浅灰针织开衫的肩线平整，一只手把合上的@[笔记本]夹在腋下，另一只手抬起来扶着幕布边缘；幕布的缝隙被拉开一道，舞台那边一盏盏灯亮起，暖橘色的光从缝里涌进昏暗的后台，把地面的线缆、折叠椅腿与她的半边身子照得发亮。\nComposition:\n  shot_type: Medium Shot\n  lighting: 幕布缝里涌出的舞台暖光（约 3000K）是主光，从侧前方把她的侧脸与肩头打成金橘色，后台的冷白顶灯只留一层弱的底光，形成强烈的暖暗对比\n  ambiance: 舞台灯依次亮起的嗡声里，幕布被照得透出丝绒的纹路，后台的暗部浓重",
-      "video_prompt": "Action: 舞台方向传来灯光依次亮起的嗡响，暖光一道一道从幕布缝里涌出来，把后台的地面照亮；林小满把笔记本夹稳，抬手扶住幕布边缘，深吸一口气，肩膀往前一送，把幕布掀开一道更宽的口子。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 舞台灯光点亮的电流声，观众的嗡嗡声骤然变大，幕布被掀开时的布料摩擦声"
+      "video_prompt": "Action: 舞台方向传来灯光依次亮起的嗡响，暖光一道一道从幕布缝里涌出来，把后台的地面照亮；林小满把笔记本夹稳，抬手扶住幕布边缘，深吸一口气，肩膀往前一送，把幕布掀开一道更宽的口子。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 舞台灯光点亮的电流声，观众的嗡嗡声骤然变大，幕布被掀开时的布料摩擦声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S18.png"
+      }
     },
     {
       "scene_id": "E27S19",
@@ -443,6 +497,9 @@
       "source_anchor": {
         "start": 463,
         "end": 489
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S19.png"
       }
     },
     {
@@ -469,6 +526,9 @@
       "source_anchor": {
         "start": 490,
         "end": 524
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S20.png"
       }
     },
     {
@@ -483,7 +543,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，@[分享会现场]的观众席，一排排座椅坐满了人，舞台的暖光从前方斜斜铺来，在每一张仰起的脸上落下柔和的亮边，其余部分沉在暗影里；画面中间一个二十多岁的年轻观众还半站着，一只手举在半空刚放下，嘴唇抿着；四周的人身体微微前倾，没有人说话。背景板的一角与台前的灯光在远处发亮。\nComposition:\n  shot_type: Medium Shot\n  lighting: 暖色舞台灯（约 3200K）从前上方斜扫过观众席，前排的脸被照亮，后排渐渐隐入暗部，明暗一层层往深处退\n  ambiance: 全场安静，只有舞台灯微微的电流声与远处空调的低鸣",
-      "video_prompt": "Action: 站着的年轻观众缓缓坐下来，举起的手落在膝头；四周的人有的转头看了一眼台上，有的把身子坐直，前排一个人下意识屏住了呼吸；人群一张张仰起的脸在舞台灯的余光里一动不动。\nCamera_Motion: Push In\nAmbiance_Audio: 全场几乎听不见说话声，只有衣料轻微的摩擦与一声压低的咳嗽，之后是一阵更深的静"
+      "video_prompt": "Action: 站着的年轻观众缓缓坐下来，举起的手落在膝头；四周的人有的转头看了一眼台上，有的把身子坐直，前排一个人下意识屏住了呼吸；人群一张张仰起的脸在舞台灯的余光里一动不动。\nCamera_Motion: Push In\nAmbiance_Audio: 全场几乎听不见说话声，只有衣料轻微的摩擦与一声压低的咳嗽，之后是一阵更深的静",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S21.png"
+      }
     },
     {
       "scene_id": "E27S22",
@@ -503,6 +566,9 @@
       "source_anchor": {
         "start": 525,
         "end": 543
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S22.png"
       }
     },
     {
@@ -529,6 +595,9 @@
       "source_anchor": {
         "start": 544,
         "end": 579
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E27S23.png"
       }
     }
   ]

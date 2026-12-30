@@ -32,6 +32,18 @@
       "artifact_path": "characters/陈姐.png",
       "basis_digest": "sha256-v1:35c9dcd7f7afaddf1d8a9c59d6ec7f5513f022058bfde21f2ce663bd60b69581"
     },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLlkpbllaHmna8iXQ": {
+      "artifact_path": "props/咖啡杯.png",
+      "basis_digest": "sha256-v1:2dd508c07c9bb7161b87c55cc77ef0f12bc57f0659780efdb9d5b546c6f92bb1"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLlpZblk4HmuIXljZUiXQ": {
+      "artifact_path": "props/奖品清单.png",
+      "basis_digest": "sha256-v1:18af990f6502c4d73c135b871aa809eedb69debf19128a0516f59f782a1f768b"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLlt6XniYwiXQ": {
+      "artifact_path": "props/工牌.png",
+      "basis_digest": "sha256-v1:d7b95a07d39bcd4bb59606e1eba1e056a367204ac2de3e30146b70b1325bc18f"
+    },
     "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLmiYvmnLoiXQ": {
       "artifact_path": "props/手机.png",
       "basis_digest": "sha256-v1:395c171003f586527465c277215c56d894b57aa969a789e5c5ebcc5b7b33e345"
@@ -40,33 +52,717 @@
       "artifact_path": "props/护照.png",
       "basis_digest": "sha256-v1:064d1586408e6b5f873732392c38e31d58c8df4b0db3ed903f0a88e2ce45ac95"
     },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLml6XljoYiXQ": {
+      "artifact_path": "props/日历.png",
+      "basis_digest": "sha256-v1:ebeaa11dc305083ab4d0c937578000ec63868843f48904d7fbfd5a9199c6278f"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLmlZnmnZAiXQ": {
+      "artifact_path": "props/教材.png",
+      "basis_digest": "sha256-v1:7ffd4dba293d3231d4f84d278b808a5d7b4820d999faf27ef5dd4f9375250594"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLmlZnmoYgiXQ": {
+      "artifact_path": "props/教案.png",
+      "basis_digest": "sha256-v1:70945370ae60f1c39152073a8e65f0a65c9aefce0c7d15d67d6ba2f29d184d4a"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLms6HpnaIiXQ": {
+      "artifact_path": "props/泡面.png",
+      "basis_digest": "sha256-v1:805227e63c46fa68a71665213e58e57026ba18ecb01698b52f51abfd5c796c1f"
+    },
     "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLnm5Lppa0iXQ": {
       "artifact_path": "props/盒饭.png",
       "basis_digest": "sha256-v1:9d8f32b3f3cc19ff21572b691212d6a22b2eeb027bae9d9f6344c26f9c23e57b"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLnm7jmnLoiXQ": {
+      "artifact_path": "props/相机.png",
+      "basis_digest": "sha256-v1:c82f609954fc1d6ca6a216774b9b8ad76729c45e4810cb5212322d3a0729c17c"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLnmbvmnLrniYwiXQ": {
+      "artifact_path": "props/登机牌.png",
+      "basis_digest": "sha256-v1:53360af6084dc297d70222866dcb229a02df3f09b77663e2bf2b25b5f056f8e9"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLnrJTorrDmnKwiXQ": {
+      "artifact_path": "props/笔记本.png",
+      "basis_digest": "sha256-v1:4972b26a3bba58cebef2be641b29b7f0218fc474a236609b72dbec21cc152e5e"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLoja_nm5IiXQ": {
+      "artifact_path": "props/药盒.png",
+      "basis_digest": "sha256-v1:65ecbdb7b66e549d9796c07a906f5ab1c9ead432e52254fa1fcd0ea1494d4614"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLom4vns5UiXQ": {
+      "artifact_path": "props/蛋糕.png",
+      "basis_digest": "sha256-v1:16f6e7c2ec058b399c59c9f3795faa837cd94a1750a9a5e709e1b36a6108f46b"
     },
     "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLooYzmnY7nrrEiXQ": {
       "artifact_path": "props/行李箱.png",
       "basis_digest": "sha256-v1:2ea6c57860740ebf8201416d8a9f1097b0e6ce7dec568a5fa6aac59668b22bfd"
     },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLovazku4vljZUiXQ": {
+      "artifact_path": "props/转介单.png",
+      "basis_digest": "sha256-v1:b31e20771f85ed188c2c241388a9e57d50c13ea8542ef85a002e658863957f8a"
+    },
     "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLovp7ogYzkv6EiXQ": {
       "artifact_path": "props/辞职信.png",
       "basis_digest": "sha256-v1:2f1c06274b5dd41a06be092081ce959da230950f8f80f97ddb49ec0daa0e6f40"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLplKbpsqTnlLsiXQ": {
+      "artifact_path": "props/锦鲤画.png",
+      "basis_digest": "sha256-v1:1637cfbf2832423670783e0a1a31eb7880659f4172211e1169936c4c940547be"
     },
     "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLplKbpsqTotLTnurgiXQ": {
       "artifact_path": "props/锦鲤贴纸.png",
       "basis_digest": "sha256-v1:d87577951374b42aef81a38fa3cb44fc11f81f7da56b318af5f919dc76a33c11"
     },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLpooTnuqbljaEiXQ": {
+      "artifact_path": "props/预约卡.png",
+      "basis_digest": "sha256-v1:46a4442fa5c7d8d9c70a277e8ed5282e77e15151c2fd33b7688ae811b1dd7b90"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInByb3AiLCLpsbznvLgiXQ": {
+      "artifact_path": "props/鱼缸.png",
+      "basis_digest": "sha256-v1:935e85f11beca91e1888afb1c7c52558c41eb440f0a39350490c4084b1a234b6"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi55Sc5ZOB5bqXIl0": {
+      "artifact_path": "scenes/甜品店.png",
+      "basis_digest": "sha256-v1:e15946d8b7d648bb3ba2c64080d1e6afa3b9629fcd473ee7da287655290c9f78"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi56S-5Yy65pWZ5a6kIl0": {
+      "artifact_path": "scenes/社区教室.png",
+      "basis_digest": "sha256-v1:e8a9b299ecda864586bfd96029f439911952b6768fc3aee7b915f11be3743f98"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi56S-5Yy65pWZ6IKy5Lit5b-DIl0": {
+      "artifact_path": "scenes/社区教育中心.png",
+      "basis_digest": "sha256-v1:2a11a143518655542123436ee789a51e85e2151dd422326f77b4374e812075d2"
+    },
     "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5YaF5b-D5bCP5Ymn5Zy6Il0": {
       "artifact_path": "scenes/内心小剧场.png",
       "basis_digest": "sha256-v1:5c363586921ac35d98083f55f0fe63fbed5bc9345fcde68d00ad4045c479a5e0"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5YaZ5a2X5qW85Lya6K6u5a6kIl0": {
+      "artifact_path": "scenes/写字楼会议室.png",
+      "basis_digest": "sha256-v1:3a9c8fe6ce04fb3fffd59880edc38b30e09ad20586d702755689d49dd7d014e5"
     },
     "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5YaZ5a2X5qW85bel5L2NIl0": {
       "artifact_path": "scenes/写字楼工位.png",
       "basis_digest": "sha256-v1:4c16ff82092ebb9b444cfeaa87eb79bc2f0199e4c83627a7638b1e38ce011337"
     },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5Ye656ef5bGLIl0": {
+      "artifact_path": "scenes/出租屋.png",
+      "basis_digest": "sha256-v1:3745264786a1af670aa2c8f01a72742b2a7b3d47ba2763ed7fd12dfff23f332c"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5YiG5Lqr5Lya546w5Zy6Il0": {
+      "artifact_path": "scenes/分享会现场.png",
+      "basis_digest": "sha256-v1:7168dd237a7b0025a9fc1fa86e19d4165715b84c8ffc2ed3a1dc230f6ee36ee6"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5YiG5Lqr5Lya5ZCO5Y-wIl0": {
+      "artifact_path": "scenes/分享会后台.png",
+      "basis_digest": "sha256-v1:fb39fb8e58639b56cc21ebd4de0cf33f4ff21d501bbd18e58b61ad853130bc1c"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5Yy76Zmi6K-K5a6kIl0": {
+      "artifact_path": "scenes/医院诊室.png",
+      "basis_digest": "sha256-v1:5dedbe71224571dd6ec7c3cd261d3d0532a6ad1d62dacc418f283326e80cd239"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5Yy76Zmi6LWw5buKIl0": {
+      "artifact_path": "scenes/医院走廊.png",
+      "basis_digest": "sha256-v1:7138de11b7aba389012340b37e437ca51a846ef81deb3d4c6b5c1049f8468a1d"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5Z-O5biC6KGX6YGTIl0": {
+      "artifact_path": "scenes/城市街道.png",
+      "basis_digest": "sha256-v1:9729125969cfb75cc7195b57fdf31ac952154b7981b03dee995c7d2f0df903ec"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5ZKW5ZWh5bqXIl0": {
+      "artifact_path": "scenes/咖啡店.png",
+      "basis_digest": "sha256-v1:c1c7db57650a5ad457c215356219b2ced09f821434839f1e4bc6a17769f3ffea"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5ZWG5Zy65Lit5bqtIl0": {
+      "artifact_path": "scenes/商场中庭.png",
+      "basis_digest": "sha256-v1:2b8660169e4ed7a24dda758fadfc3788ef499bb7206d17cb85b10f039650df33"
+    },
     "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5Zyw6ZOB6L2m5Y6iIl0": {
       "artifact_path": "scenes/地铁车厢.png",
       "basis_digest": "sha256-v1:502c666deceedc580104c87f90c5b65774bfa65bb37ef2fcb749142b7b4a0b8e"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5b-D55CG5ZKo6K-i5a6kIl0": {
+      "artifact_path": "scenes/心理咨询室.png",
+      "basis_digest": "sha256-v1:56bd7e6eb28042c26e24a7d3dd5f7c208fa13853fd7fb731c86364cd4b227fb3"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5py65Zy65YCZ5py65Yy6Il0": {
+      "artifact_path": "scenes/机场候机区.png",
+      "basis_digest": "sha256-v1:ad53004eb01987ab7e30171f06fe2d3df8dcade72309f2e5f03e309b6d52156a"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi5py65Zy65Ye65Y-R5aSn5Y6FIl0": {
+      "artifact_path": "scenes/机场出发大厅.png",
+      "basis_digest": "sha256-v1:2c0877a9e3117f3bcf73cf1ec3ca0813a5184ac1fbcc3f298c00107cdef4bca6"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi6ICB5a625oi_6Ze0Il0": {
+      "artifact_path": "scenes/老家房间.png",
+      "basis_digest": "sha256-v1:67d70a6296d8e291fd01a8ece0646c98df527a48d2a9cc8435da202843f20e61"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi6ICB5a626L2m56uZIl0": {
+      "artifact_path": "scenes/老家车站.png",
+      "basis_digest": "sha256-v1:181448e54d917eb9c72c2fc5eabc80ee629272a984a772bd60cd6a5fe0a71fa8"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi6YWS5bqX5oi_6Ze0Il0": {
+      "artifact_path": "scenes/酒店房间.png",
+      "basis_digest": "sha256-v1:d6d6a315e24e362bf7e4e2132321def78bd5e147a602cae5de8627537f28a86f"
+    },
+    "artifact-key-v1:WyJhc3NldC1zaGVldCIsInNjZW5lIiwi6Z2S5bm05peF6IiN5YmN5Y-wIl0": {
+      "artifact_path": "scenes/青年旅舍前台.png",
+      "basis_digest": "sha256-v1:fafa397c8711640acf4fb7286992b71af60ca03f3f44ead6fd79b84b5e2a57cd"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E14S01.png",
+      "basis_digest": "sha256-v1:0e56b5a6242d3d7b6eb91bf28206147dffbeb6d9ff209c2ff70bfbde466cb6eb"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E14S02.png",
+      "basis_digest": "sha256-v1:8f68768d3c59741bf045ebd7cff032072dc094ee21dadec772f92b32851ce204"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E14S03.png",
+      "basis_digest": "sha256-v1:ec1d2ddbe085ea78316d1c5728888339a4b8598cc8d86ba806a3a162038105b2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E14S04.png",
+      "basis_digest": "sha256-v1:591b8ca7ee6781e4d11c45c8142f8ba738a58e9629b7099f3bf6cc175b5ff35e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E14S05.png",
+      "basis_digest": "sha256-v1:d9f1ecb0409ac8d848a997f642a5d131c79f9afb0d347d0ea35c86cbc29a1747"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E14S06.png",
+      "basis_digest": "sha256-v1:ae32caf20456ed7c5d89157bb625a8522663f38dafcecaab60eff0d480c7f79e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMDciXQ": {
+      "artifact_path": "storyboards/scene_E14S07.png",
+      "basis_digest": "sha256-v1:34d1dfa5d9d8813324450ece82136d6f88e6facf0147b38d50eedf3314cc6d86"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E14S08.png",
+      "basis_digest": "sha256-v1:e18a0fadc050a7b231fc5d9e3b1b8ee196dcb71dfdf1ff11901dfb53a2667c4d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E14S09.png",
+      "basis_digest": "sha256-v1:5b4f4c2ec50aae45bb9533443d69eeaebee7f48b60a818406b99edca55a7e74a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E14S10.png",
+      "basis_digest": "sha256-v1:9695d53ddc285408eca60d70e981ac739fb18b4a5bbea016c608aee9cdc2a6b9"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E14S11.png",
+      "basis_digest": "sha256-v1:87b7dc85b7868e0e23a7af5a9a66f01c44475b0a420330b8863258ed2a6c5f5f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E14S12.png",
+      "basis_digest": "sha256-v1:87e5ee80f336ee7f1d6767a66c221b181f74d177f90a8ad90f901481b0859475"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E14S13.png",
+      "basis_digest": "sha256-v1:719e6818b9cba0e530952a074e73e605389aea98e85449418371e8ffadd55632"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E14S14.png",
+      "basis_digest": "sha256-v1:8af1194f82b1c88673e5ce04a42142e2b3fbc53463dcad26d6498576f40c33f1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E14S15.png",
+      "basis_digest": "sha256-v1:2fcc9333aaf470c8ba81c64610fb83f83d3ede901decf440a7a247f60113bacf"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E14S16.png",
+      "basis_digest": "sha256-v1:43e2df6a67f7c9f40343807db98ae98f263c747e13deb84907aabfd42cbb7599"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMTciXQ": {
+      "artifact_path": "storyboards/scene_E14S17.png",
+      "basis_digest": "sha256-v1:abbe3fd726ec03d55fdd07adcef665bad1cc428efe123f64b07f53ad239828e1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E14S18.png",
+      "basis_digest": "sha256-v1:20b89e0daa935a63a34d8649e9945e12e35c555a22551cca81c5b9ffc35990c0"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E14S19.png",
+      "basis_digest": "sha256-v1:0a245e13facc3c23dfee5dd3d3166e06281a508bde87a328e4a63a930b1d807f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E14S20.png",
+      "basis_digest": "sha256-v1:aba17d4f14479cc1bc6ed0980c1ecfec3a3b68cace36b927b6764069c02c0b18"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E14S21.png",
+      "basis_digest": "sha256-v1:b5a6358f60815b006e54ddd643937bae3d34700ad1167aa7179dbeaf31218270"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E14S22.png",
+      "basis_digest": "sha256-v1:e7a27ea5ace3929e44ad6ded4906906bc3baac4bd32083001c554c5983b7baec"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE0LCJFMTRTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E14S23.png",
+      "basis_digest": "sha256-v1:df528bdb9afbaa924228cc09cb02634bc6bc4aad99c430472deff87546f67563"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E15S01.png",
+      "basis_digest": "sha256-v1:fb5da51fc466f198ac77ae518ab26af6c61c7f854791a70f28e9292ab26da653"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E15S02.png",
+      "basis_digest": "sha256-v1:97fb83c069cb565d7409ecdda01f12697d827eafdb2c3fe5155d89d494cc0650"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E15S03.png",
+      "basis_digest": "sha256-v1:ee44fdf7fe886807bd48ae8ef6d72a242f22b9e567dd24c81a20a9e77ab00b89"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E15S04.png",
+      "basis_digest": "sha256-v1:1744b75b3b564866dd2bb118b9a693d1382d9668d191e5ebf81abac9b937676d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E15S05.png",
+      "basis_digest": "sha256-v1:7874369911243c7d2665ee3d7032f4ccded6a90099cb82f828da374e1377ac1d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E15S06.png",
+      "basis_digest": "sha256-v1:5a2e8dd64febec94ffc715d0ea424b500509c0e952889b250e496fa3af461825"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMDciXQ": {
+      "artifact_path": "storyboards/scene_E15S07.png",
+      "basis_digest": "sha256-v1:14b02768cb776cec15984d357ea09df1dd5abe7f0ef2c1f93b43e95fc2cd323a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E15S08.png",
+      "basis_digest": "sha256-v1:82c39f256b05d4ff98631cb8d16e948079c6b12022b9044077b179bdb57ee016"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E15S09.png",
+      "basis_digest": "sha256-v1:9018977b6932c59325cd16c5a05d73bba14845c3e0a0340f408d4146a9277e0a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E15S10.png",
+      "basis_digest": "sha256-v1:f4f69ef6152c1ae8a442312489683825eae3472e3ae5e4de0183f5d93b071416"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E15S11.png",
+      "basis_digest": "sha256-v1:122d6b496f5457d0f1ee5d2b1953a8ef5e0904596027f8f6e0365cbbdeda2ff2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E15S12.png",
+      "basis_digest": "sha256-v1:041715bfbe372d10aade9df86c249c2cc5e87eddfccd406ddd88ec133caca2af"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E15S13.png",
+      "basis_digest": "sha256-v1:faf6e69a41d7f5db0d2efd565f945559711e68eaaae95d2720b250e18626af59"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E15S14.png",
+      "basis_digest": "sha256-v1:6e157f4b59b91fcb08578dfcd2ea68d79d2c4517f608ee21393d6bfedc442edd"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E15S15.png",
+      "basis_digest": "sha256-v1:29a22caf26aff6269e0fd082fe44eed33692c24882a25ea4b56bd6981ef5e58a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E15S16.png",
+      "basis_digest": "sha256-v1:494d162c9f4ac50f440cc7d2bd75ec9433934ccd33c307130a1076433a1e8ee5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMTciXQ": {
+      "artifact_path": "storyboards/scene_E15S17.png",
+      "basis_digest": "sha256-v1:cdff98ea7fda173df7ddac87680dd7ab03834597ebac396f1762cca9a7dd3f8d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E15S18.png",
+      "basis_digest": "sha256-v1:02944c56bbf207355f2cb8fbe00a5c4160bebf610a5d984ce43942f99ae91baa"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E15S19.png",
+      "basis_digest": "sha256-v1:6d115838b29e7bd51372755d0cc390cc9872576091e8360a1dca332e36702a6c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E15S20.png",
+      "basis_digest": "sha256-v1:8fef614a70aa41ec144af7ce8f75a968be478d6bc226d3c22f28eba828241df3"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E15S21.png",
+      "basis_digest": "sha256-v1:56960906a5455c394fc5cc4ba802f3af9a8683d58fea9b08dfe1643968d10b7d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E15S22.png",
+      "basis_digest": "sha256-v1:ba2da1ea51ba58a892b6a9d8660eead7c1fe7389bca52aaf5fcb9447951a1479"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE1LCJFMTVTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E15S23.png",
+      "basis_digest": "sha256-v1:acafb87c55b8b76e8cfab42ee70cd2592c60bc5dc1fe9ba8b0f078859df077cc"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E16S01.png",
+      "basis_digest": "sha256-v1:b52f6eeb56d10d8b8865892258ee955b9d85a125d92677826bea0364457b49e1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E16S02.png",
+      "basis_digest": "sha256-v1:04b7e876fcf36dd5758829aaedf1538ecf47ba850729d30ee5bfc7b47aecf6c6"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E16S03.png",
+      "basis_digest": "sha256-v1:5c95dd868b88e20a4b613474a42ef6a5cd97bbef4d9b50c57886822f6907de08"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E16S04.png",
+      "basis_digest": "sha256-v1:af5954fde41901f4680eb8b5b1587a95fa7781d7912d9035f6129083b2b26f3a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E16S05.png",
+      "basis_digest": "sha256-v1:6c126ad1b0fe24d345df85bc31cb8769a4fbfe96868f31b76a24ea6498b1af5c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E16S06.png",
+      "basis_digest": "sha256-v1:24d5f16c235b38ec9a4a792ef815cc8c5aac6436c1179510249a81faf9663c76"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMDciXQ": {
+      "artifact_path": "storyboards/scene_E16S07.png",
+      "basis_digest": "sha256-v1:6edca3e0f2051a46f2d716caa280142f668055be0f8015bfbfe94ae7c26fdb2d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E16S08.png",
+      "basis_digest": "sha256-v1:0234add7615369fd699f162e577cc3c9427b51a76920ddedc1a24b6388021bd9"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E16S09.png",
+      "basis_digest": "sha256-v1:7ffcc4d8d6089ccd3f7ac39218d265e16859c297c8a9d69cf8e2c244c67cab7a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E16S10.png",
+      "basis_digest": "sha256-v1:be67c7eccc54e9b665b5f726c5814731df8d3691648c7b3906d790a81eccd5a1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E16S11.png",
+      "basis_digest": "sha256-v1:6cd9ea36f87922303efeef0ce1affb177e356953fced9bcb2c54f7d5512e95d0"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E16S12.png",
+      "basis_digest": "sha256-v1:608cea5c32df8b64e6c6c017a106f6a7eac534e6318c466df1ae0f5537cbad41"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E16S13.png",
+      "basis_digest": "sha256-v1:a45e044f87a9562e7735ef48d7906bac3bdda6331d68c22a8c19d92d9e5b449f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E16S14.png",
+      "basis_digest": "sha256-v1:bdfae23bdee2401d4470c55bc3ac0fbabb27e96c8e3221190bc91a8a78e79236"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E16S15.png",
+      "basis_digest": "sha256-v1:4b6d5ab3d3984ed101a065352e8698317deb083a1b5f0904d5525b2bf0538e6a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E16S16.png",
+      "basis_digest": "sha256-v1:20041335a8a1aeebeae6e9fa1539a1b3296e2e5f79f2ca30991ae40a03d028b8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMTciXQ": {
+      "artifact_path": "storyboards/scene_E16S17.png",
+      "basis_digest": "sha256-v1:271b7ae821a6bb37d7815f0a1898e5c2f62436c42b730f0eb6f8849c53a43bda"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E16S18.png",
+      "basis_digest": "sha256-v1:a6233fd20b58280f76086d61b3e4ccbfb7d9f68ea1fb530bfa0cd46ca2b9b954"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E16S19.png",
+      "basis_digest": "sha256-v1:309f84fdffe9d1455b222d7ce9d0335a411e1e0eb52c641ed8e67fa6aec66932"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E16S20.png",
+      "basis_digest": "sha256-v1:72a5093f962a48d9691cbd991ca2279af234f84cd16c9fe650ee9017c906ae68"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E16S21.png",
+      "basis_digest": "sha256-v1:651c9138146e192f249533d1044178bf267ed4b0e66c9a576e39af5fa80811d3"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E16S22.png",
+      "basis_digest": "sha256-v1:24a2d7d7a4cfba8a235d2d6d873e4a0b0a62c87c69a8cfb8cf0703f781d80e2d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE2LCJFMTZTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E16S23.png",
+      "basis_digest": "sha256-v1:ac231d71e1449ef3c97858d491e58a80eeab7219beb28dc222567b8cdf76c1c0"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E17S01.png",
+      "basis_digest": "sha256-v1:b0102b1cde65a511d6b5d797f784f151cf31118ddb42b134dcf99ab15d1451ec"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E17S02.png",
+      "basis_digest": "sha256-v1:06948ccc4bffc8e5156501568efe9d3056ff13f165049d170bd0be2e5eb4787e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E17S03.png",
+      "basis_digest": "sha256-v1:c442d22f4e4f2f25169da35983820972d8c7f8576cd3eb98cf7682568b45f856"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E17S04.png",
+      "basis_digest": "sha256-v1:2d90c4e20ba7eaf7919c4b8b5355f43ced12fbc33d122f7be18d68fa777b5924"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E17S05.png",
+      "basis_digest": "sha256-v1:b747bd7398fdb9af835d2cf27855ded728ef5a7e3897fce9657309d1b15a473f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E17S06.png",
+      "basis_digest": "sha256-v1:d60a20b013209fbeb8fd3cfde53ba2e8dc0a74ed6805321abd5f5795aed4f8fc"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMDciXQ": {
+      "artifact_path": "storyboards/scene_E17S07.png",
+      "basis_digest": "sha256-v1:89e937072f86f638e721eccf1c3d168319888c008be9fa311fc1b90a13d7cfb9"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E17S08.png",
+      "basis_digest": "sha256-v1:027ad7b0f20c538f6f0ef843bc951d1a82dcd3acd002de649fe8e4fa01e23d4c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E17S09.png",
+      "basis_digest": "sha256-v1:36442f7f14cf70ec6f08cb1ff6f0e94e10d5c42268c6cb32597f3e066624e36d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E17S10.png",
+      "basis_digest": "sha256-v1:0212e6e420da7799792dad48772f5cc4c62f11b1fac915b407e4387e976f9296"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E17S11.png",
+      "basis_digest": "sha256-v1:fda65a09e4b49d151945b7f5b3af0d73bf284a0baf3b76f877b1a9841d71dc69"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E17S12.png",
+      "basis_digest": "sha256-v1:ea1d3ad3b9b3756a1e56a9b3385067b2743216cb686b875285b49d52c7e5b97e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E17S13.png",
+      "basis_digest": "sha256-v1:5c23305b54e8e8d2295a4979e9e249cc01dd7fa9ad173dab4dfc36f91d1b8111"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E17S14.png",
+      "basis_digest": "sha256-v1:08eeabefccb35251cdc629edf7d929acb53978eb2dc9536e20e075e8e1f1aaa7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E17S15.png",
+      "basis_digest": "sha256-v1:2822eda38c74ccc0188cbb648de367e7b56452b276d6195fc8097668e12653bb"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E17S16.png",
+      "basis_digest": "sha256-v1:ae7b7330d85050638ba8e12cc8581b07bd4339ea2e297e74ab136b64756c97a3"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMTciXQ": {
+      "artifact_path": "storyboards/scene_E17S17.png",
+      "basis_digest": "sha256-v1:292404b911ca631a4eb25a01afe873973a46182fa3f817a4375885bfb98ef3f2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E17S18.png",
+      "basis_digest": "sha256-v1:585a8c79c338d5caf32d9c55586b6fb6e5115eaa64047a363a66d6da2b594ab4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E17S19.png",
+      "basis_digest": "sha256-v1:96db10fd0d937f33b8ccee915d9e2fcefd8a20de6c9944ceb660a9812c36e4a1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E17S20.png",
+      "basis_digest": "sha256-v1:b99d678d833989bc239b1768959732d328371c06bf50f55236e4fc6590425305"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E17S21.png",
+      "basis_digest": "sha256-v1:e94ac66103262fc25c6669dffe0960922e6686718790a24716fe1542e8020b62"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E17S22.png",
+      "basis_digest": "sha256-v1:b3efd85bbd2d82e4658852bb18f38f22eb3c424a8d81deb98fac0e720d84821e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE3LCJFMTdTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E17S23.png",
+      "basis_digest": "sha256-v1:e3fb814b33a99434a40d9e8a0a05e06f2d0954c6e2d0e313d7fbbbadc1971a80"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E18S01.png",
+      "basis_digest": "sha256-v1:e42b5d7e6727325341c7dd26be1c488016aca6a351c0c30fcfebb053509af0be"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E18S02.png",
+      "basis_digest": "sha256-v1:3fedf76e8742534101977b13b5421bdac1f4331e38d2fd3c39d17eab701eca27"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E18S03.png",
+      "basis_digest": "sha256-v1:64942706daf321228a48f5ba2f0028ee4d7685fcfd144de93ec50cfed755a23f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E18S04.png",
+      "basis_digest": "sha256-v1:f9d9aff3219402f97b0d94cc5ad71b3975dadeb0d05dcf6b80eaf2a7076dfce9"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E18S05.png",
+      "basis_digest": "sha256-v1:7c04c27929db78ec5001ee9605eff9f3fc10868f0fd028fb77d31112e7b62ac1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E18S06.png",
+      "basis_digest": "sha256-v1:d8da35a5a3e2206ae938d770283ecf09c25ee8bc2bdaaf5685eaf7727e66305d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMDciXQ": {
+      "artifact_path": "storyboards/scene_E18S07.png",
+      "basis_digest": "sha256-v1:50d57ac3d5e1829824d74be2ccca004ace19d9f013c5cec526b5b0e85d1dbb4a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E18S08.png",
+      "basis_digest": "sha256-v1:605208fca8ecbc171640c43bbd4bd898bea4d62221f9172427126be38f5d2263"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E18S09.png",
+      "basis_digest": "sha256-v1:4ca3cc626a4d30dcfa5f12cf0badd9afeb01d8592a5c2b2e49e87731a5ff7b96"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E18S10.png",
+      "basis_digest": "sha256-v1:5ccdab56cd305f2fc373b91b240428e635811b59197aca4fe76a3bced1ed8214"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E18S11.png",
+      "basis_digest": "sha256-v1:a97708c9d66da004035b9874edda4ab9e86da828f6880f9bd9dd0c43f9d95b14"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E18S12.png",
+      "basis_digest": "sha256-v1:f47e985837d1daf85cafc1339df11371d3273d85b616e45162afe086799ceaf6"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E18S13.png",
+      "basis_digest": "sha256-v1:60c9c5232db860182a2048a5334c08d5c6db7afd5d5199389a96dad83cb1f88a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E18S14.png",
+      "basis_digest": "sha256-v1:bf9579d7a58090cba87aca6503a366a53a0d41fb1a878b82d33ad237ea9f39f6"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E18S15.png",
+      "basis_digest": "sha256-v1:dba34d26b336a8136180fb97322ffb0da9b53e1d67763d94a51a01f0921c9079"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E18S16.png",
+      "basis_digest": "sha256-v1:b6c3a4ce6bdfbc301afe10cbf97d3936c9f581253b066aa48063f90d5478026d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMTciXQ": {
+      "artifact_path": "storyboards/scene_E18S17.png",
+      "basis_digest": "sha256-v1:561607e01c61e3b3dbe7ebd0a607147566969cdfd9d4c7d75e70d7370f266414"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E18S18.png",
+      "basis_digest": "sha256-v1:fe26911fb6454dc81a0a957ef66403db4a5bde26692729c51f126b86e906d58c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E18S19.png",
+      "basis_digest": "sha256-v1:ffade9a219109d5b16ac4cd4e69b45e58c2fe14725a0ba45e7333db99aa4e0e9"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E18S20.png",
+      "basis_digest": "sha256-v1:adee16dd5005921630438b38b63d967500479c3280db1f4747c5c6c85aeab99b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E18S21.png",
+      "basis_digest": "sha256-v1:b554872cf4901cec35402a43bd2eeefc99c68e1c587337a383bef3bf1e50140f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E18S22.png",
+      "basis_digest": "sha256-v1:97a6f7cde158dc3e048f3c98e70884a7f1ea607781c1e6c4191414b65daab4b6"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE4LCJFMThTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E18S23.png",
+      "basis_digest": "sha256-v1:580f2c54d5225524ff258475762a92b5c5e34af8cc1a724ce11df1df14e48ebc"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E19S01.png",
+      "basis_digest": "sha256-v1:8f7e8d5b17df86acdb1bd9f710c33419a4b87ed6af6cf224e41d4c9ff71830fc"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E19S02.png",
+      "basis_digest": "sha256-v1:b9fc3441100ed4536cecc7874c7a098eeafa9e6b5499deb442b8ad8b55658e05"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E19S03.png",
+      "basis_digest": "sha256-v1:181cbec141fbeb87ece686e45837af86477180c8ce00f4337af77879607a86db"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E19S04.png",
+      "basis_digest": "sha256-v1:cbde811f45eb36de722edf2ca8cbdb849f9b99765908c12bb7a5dc75e8f1d9f4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E19S05.png",
+      "basis_digest": "sha256-v1:ce4c90560252a2c826755d0b579cd1c7aa17573bbfaab9a393e35e798e6dac09"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E19S06.png",
+      "basis_digest": "sha256-v1:27d004504a3a0638d7caa4503c0346421786428bb60fdf91f7bf8baaefe27826"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMDciXQ": {
+      "artifact_path": "storyboards/scene_E19S07.png",
+      "basis_digest": "sha256-v1:2c8a3a79c47f72db0fac0490a2909339c1cc255128061df147c0887fc5f670e1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E19S08.png",
+      "basis_digest": "sha256-v1:edaec6e672a15ba73d260bb296b8b647389b5f02eec59e10e91bfe29c3cdbccf"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E19S09.png",
+      "basis_digest": "sha256-v1:7d571ee1c48679c8418757c8afe24563c3093a49b72a840c458fc9092c5e01a8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E19S10.png",
+      "basis_digest": "sha256-v1:c752ae259b6a284a6e0f8bca9643d64c213862aa1294fc1ccceb662eeac74c68"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E19S11.png",
+      "basis_digest": "sha256-v1:3caa248fe52bef39ebfac5e57aae5d821bd8b4deda488101b03607d9e9cb1363"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E19S12.png",
+      "basis_digest": "sha256-v1:23158c0c5dbee06254b21a8071c5ff193b3d072fd5a7d593b6a6ec1317ac01d1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E19S13.png",
+      "basis_digest": "sha256-v1:2a3c7c380545820462d83ed43d3d5018b440165f98b0d6c8e5215254c64b6ac4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E19S14.png",
+      "basis_digest": "sha256-v1:c98aa4d9dc58106ec1389c209669699061dd63b36684046ca6a7157b655bd1b7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E19S15.png",
+      "basis_digest": "sha256-v1:3b4137cddc6ee74e75252f8f93974aed2fd98553005695fe52e18c790da81ade"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E19S16.png",
+      "basis_digest": "sha256-v1:569721cc43bd5d2a52c7f54a59564eadf13ad5db1e6375cb4390ea78ad05d831"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMTciXQ": {
+      "artifact_path": "storyboards/scene_E19S17.png",
+      "basis_digest": "sha256-v1:6883c7a8660eda70ca36fc5f2c6dcfdcc1b97e1ff9aa2314e9269c1c2cfce562"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E19S18.png",
+      "basis_digest": "sha256-v1:d118eb4845bdac8759ae428876d34b52b8f005599b80625cf87f2813712e8bc7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E19S19.png",
+      "basis_digest": "sha256-v1:64e98656d8de824a159e1e73d6cc23158cabcf23e3ec216a22fdf67e0541dfd1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E19S20.png",
+      "basis_digest": "sha256-v1:6d812635827156e050c20e384ddab668d3e5bf9b9a080943ac8c4b806e19664f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E19S21.png",
+      "basis_digest": "sha256-v1:6a8a4d2ee70ad2fd8b45da4e58618bf30cd6bcf6603957a45428d63957e439e5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E19S22.png",
+      "basis_digest": "sha256-v1:6cff5e0775429519c6f3bffe0d08266eafbcfd69073d90ef2bf0cc333790fa1f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E19S23.png",
+      "basis_digest": "sha256-v1:95005b0f9d2f23accafc221b5493717cdb42dfdec5838c0fa56609f4dee204de"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDE5LCJFMTlTMjQiXQ": {
+      "artifact_path": "storyboards/scene_E19S24.png",
+      "basis_digest": "sha256-v1:d0336240485dbb120c7cf20a4043d3fc289849c1f2c0ec48a6f591b2ac6d43cd"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEsIkUxUzA0Il0": {
       "artifact_path": "storyboards/scene_E1S04.png",
@@ -174,143 +870,1023 @@
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMDEiXQ": {
       "artifact_path": "storyboards/scene_E10S01.png",
-      "basis_digest": "sha256-v1:d4877aa64a00e7c4720f86df24ae231f34ed81d27d95497fe3ddce09b140fe5d"
+      "basis_digest": "sha256-v1:e04407dd7461d25f0dccfb35a7ee909988e4a08b400762da7c79f3a25381548e"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMDIiXQ": {
       "artifact_path": "storyboards/scene_E10S02.png",
-      "basis_digest": "sha256-v1:492cad4d2f4ea08415716a07100d0eb36e6129458414b32b0886fdfdf391b0ba"
+      "basis_digest": "sha256-v1:191d9abbc69fa26a653fc79c8f329dce0e549b65a18b865269e9ee7532b762a5"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMDMiXQ": {
       "artifact_path": "storyboards/scene_E10S03.png",
-      "basis_digest": "sha256-v1:f1a5021d64a94e7a467b9ea227e074ac22c709e3d3849a29df4a505c2c826516"
+      "basis_digest": "sha256-v1:051fde4656c8042d6e4d0a9aef692b7d57df6789e10f3402fc43185648434fd0"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMDQiXQ": {
       "artifact_path": "storyboards/scene_E10S04.png",
-      "basis_digest": "sha256-v1:08f54b289ec6cce80547a121e22af8c5bec932cd962fe3017b3a1211e3e1f373"
+      "basis_digest": "sha256-v1:1744094130d9bc9fd1c3075a1fb8b047fbe8ebc0fce7827822072280becdae4d"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMDUiXQ": {
       "artifact_path": "storyboards/scene_E10S05.png",
-      "basis_digest": "sha256-v1:df3322072d4ce4beca56e41c9bb8d5b7cbe5199394d027bb01813b9596b08688"
+      "basis_digest": "sha256-v1:156d777ca16ac32b16b586e61bb1743c6b949e3044b12b7887a917b9015dd671"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMDYiXQ": {
       "artifact_path": "storyboards/scene_E10S06.png",
-      "basis_digest": "sha256-v1:fcbcd4f52eedfc724f788b78382dafa0fd15f6c68164c40c6a161c91c631abdb"
+      "basis_digest": "sha256-v1:987203bffd6ef415229af239e8c421acdcf7ddd3bdf02ab8775c7ea167cd3c01"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMDciXQ": {
       "artifact_path": "storyboards/scene_E10S07.png",
-      "basis_digest": "sha256-v1:1f19a2901d0789e5740ecd9873cb4c44ab8ecb480bb2f23295aed0d701dc3a05"
+      "basis_digest": "sha256-v1:3c0a0b1683ba61465012c8b374958e1a72df4f1f267594a0f5d7d0cfacbfb5e2"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMDgiXQ": {
       "artifact_path": "storyboards/scene_E10S08.png",
-      "basis_digest": "sha256-v1:c55a17f5bd49a787bbf987672588b6c7f5b51444699c18cb2fce14e6fb015cfb"
+      "basis_digest": "sha256-v1:19cc763996cf6bf99adbca1add816862be0d1ff8044b5b9291d5f3c7976107b3"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMDkiXQ": {
       "artifact_path": "storyboards/scene_E10S09.png",
-      "basis_digest": "sha256-v1:5a472380778c57499b9f29173a8130c6600e52411ff46ff65e6037e8445d5142"
+      "basis_digest": "sha256-v1:2858f392b9c126d0fb133dbc5422dbadd1a1d2710aaede55ad18046a274a1089"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMTAiXQ": {
       "artifact_path": "storyboards/scene_E10S10.png",
-      "basis_digest": "sha256-v1:b83a7c7267ccb7cc62f484aca67e4a69df36141f214d87d7ef4efa238539b425"
+      "basis_digest": "sha256-v1:920c9004504844612bd7a51cf1781a81e7fd433146fde5cd2be09fb27a79a03c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMTEiXQ": {
       "artifact_path": "storyboards/scene_E10S11.png",
-      "basis_digest": "sha256-v1:fa080753565368ce6711c6c1bd18a215819f9da6b2a193d27e957d29a8db763e"
+      "basis_digest": "sha256-v1:c261c0c89c0c566c088882d8188cd8e6be39091b6f5449daf59bc627855ba138"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMTIiXQ": {
       "artifact_path": "storyboards/scene_E10S12.png",
-      "basis_digest": "sha256-v1:d080d2f8612de05f64d4f0e910a16a3286b798dcab6011426971347b5fe8c62a"
+      "basis_digest": "sha256-v1:e3150bd94678592d0bef1bd367b402f1ff06ba34b3589e32ba4a7ca0b25a2b71"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMTMiXQ": {
       "artifact_path": "storyboards/scene_E10S13.png",
-      "basis_digest": "sha256-v1:e972ac72a0ecfe8594821c3db3a495ef9c59440c704787bcb75a1c792935aff6"
+      "basis_digest": "sha256-v1:da98230e88d3aea52b3f00f35900e9b507cbf2d0776199fe3403f0fb04606179"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMTQiXQ": {
       "artifact_path": "storyboards/scene_E10S14.png",
-      "basis_digest": "sha256-v1:ab405437ed0b0fd72261233c1f7fa184abd2dcb27d8ba26c4dc218e140a584e5"
+      "basis_digest": "sha256-v1:e05d568d287b24190fd532ec6e89b7e61665dfbeaad2946621f3a22601e523e6"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMTUiXQ": {
       "artifact_path": "storyboards/scene_E10S15.png",
-      "basis_digest": "sha256-v1:4e152d693ddc9436c88ec7afdee6ac937d314a53f0af26a39db342fb8d1975ca"
+      "basis_digest": "sha256-v1:3960d8c350a130dd1bf3140fc74f5233585206b2bc4e152ae2dfd91539bd09b3"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMTYiXQ": {
       "artifact_path": "storyboards/scene_E10S16.png",
-      "basis_digest": "sha256-v1:efcd2c12ccaf236b49e5fbc5ac40b0a876a9587601a0e8c8dbba12e98d08adea"
+      "basis_digest": "sha256-v1:9e70f855817ebc964435979865d6ad789768571a52ea88c829b5ef44bdb6b06c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMTciXQ": {
       "artifact_path": "storyboards/scene_E10S17.png",
-      "basis_digest": "sha256-v1:78f58a1572e0a71cf3f2e55721ada2e46e9fc5e9ae98820a0c8231fe30184ada"
+      "basis_digest": "sha256-v1:ff5dddbc8e456aa2e910f00956ddcbe4dde35ed223a87053bb57c5d739a0d079"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMTgiXQ": {
       "artifact_path": "storyboards/scene_E10S18.png",
-      "basis_digest": "sha256-v1:a498ebce985971b369d676e1c1327391bb38cf6383ce92fb292a644426f843af"
+      "basis_digest": "sha256-v1:13641eb90cffb72eb5a5fa9501dce01e8c61d5f76d8f2305f0600ab4c7459167"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMTkiXQ": {
       "artifact_path": "storyboards/scene_E10S19.png",
-      "basis_digest": "sha256-v1:02ca63b943b5a652b861dc2224ce67c6eda58dcbe6b9c12e838b39b6f123569c"
+      "basis_digest": "sha256-v1:b141debac800b83e94313f429b9d8d52c663689b1b4f638e66914320cc80f8f5"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMjAiXQ": {
       "artifact_path": "storyboards/scene_E10S20.png",
-      "basis_digest": "sha256-v1:0a9a8446f174577cdf7e6cbfa85b7f1f59f325a2b834af3dff59cd083bff7ee8"
+      "basis_digest": "sha256-v1:fcb3e0f84fad69e5f4ed9e8be7471a77d6fc9ff9484d4df531539be8144334b5"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMjEiXQ": {
       "artifact_path": "storyboards/scene_E10S21.png",
-      "basis_digest": "sha256-v1:06797e22c4c0992e696b7a2b8feb626999d673b0a024b895334dea32220d707f"
+      "basis_digest": "sha256-v1:3c91db3a65afb650889023e7701bc4a21fc0754d8af6c4bddbf2f57e80284ba4"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMjIiXQ": {
       "artifact_path": "storyboards/scene_E10S22.png",
-      "basis_digest": "sha256-v1:7b0fabd221b1c4d0cb3e9febdfbfcf445224903eb5f1d997dadba64d4c0c32a0"
+      "basis_digest": "sha256-v1:db209423727bef0b5d64f9db4e81e3b33c8ac409f17bbac68b7d048ca96858fe"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMjMiXQ": {
       "artifact_path": "storyboards/scene_E10S23.png",
-      "basis_digest": "sha256-v1:38ddb4f9ee3a21e69e56aa186654f5cc0daab46dcceb0674bea2d89150c3bf2f"
+      "basis_digest": "sha256-v1:08d98e7554b5e9fcf4ff373d91ea6351083cf42b8bfc89f60b397dd652b1c968"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMjQiXQ": {
       "artifact_path": "storyboards/scene_E10S24.png",
-      "basis_digest": "sha256-v1:1c623580bc9d54a574160211f246017608ec96a8b4207f3cfb66c94fe95f8db3"
+      "basis_digest": "sha256-v1:84c12d3a5594ed0e6a2abadd6a9e8c1be55f87cbd1cfd5d47bd99cf3df6c9998"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMjUiXQ": {
       "artifact_path": "storyboards/scene_E10S25.png",
-      "basis_digest": "sha256-v1:29a3a898468f9a9da8755d32a5a930c382fa509f37fb6f872ea62e0fbf79cef2"
+      "basis_digest": "sha256-v1:9c1f63ce2ac3577d7337788579773cc231ab8be813484af142785422eb44247d"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEwLCJFMTBTMjYiXQ": {
       "artifact_path": "storyboards/scene_E10S26.png",
-      "basis_digest": "sha256-v1:810572a7b6dacba3485d6e950e3140f3309518cfc973434bbd80391c6cf66852"
+      "basis_digest": "sha256-v1:610a8ee20869ce219b4c4777ad16fc26d143b900dabda8e485456e90343207be"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E11S01.png",
+      "basis_digest": "sha256-v1:47c703dab0b3e68578b88c1b98c4a97b5ee2d25964eca5dc9e3cac89a13e9d15"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E11S02.png",
+      "basis_digest": "sha256-v1:c4b968da48b533bd939f22315746209bb3f3cd11cccafeda1d2ca29b7cf424c8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E11S03.png",
+      "basis_digest": "sha256-v1:70020323b9308bdf98f89f30c2a72ebed4b3302aa6339ee3efa3de93d73fe648"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E11S04.png",
+      "basis_digest": "sha256-v1:7d246f33b490cb5382a51176dbca21e97c7c2b4e57f50b17966ba498c9595ec4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E11S05.png",
+      "basis_digest": "sha256-v1:4aa0608b5fde4ba69e6ee7c1d9d1fd1a3b6312d6037b2108c97fc14073bcb0f1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E11S06.png",
+      "basis_digest": "sha256-v1:68e056c103bb5c1f851b8b601a0eedf693831e1935d62ccbf6e708b057cad118"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMDciXQ": {
+      "artifact_path": "storyboards/scene_E11S07.png",
+      "basis_digest": "sha256-v1:3b208091e32b61b04c575d2011170b422468edfa3c02c0387705e20aa5034bb1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E11S08.png",
+      "basis_digest": "sha256-v1:987936d403fa9c1ce6eb444f77097e3bd51cd4aa70cda008c26268d00807a373"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E11S09.png",
+      "basis_digest": "sha256-v1:f6c65f2042dc9ca5fc86e4a01f1e4241c291ab2dcc30749c1318d9ddff873995"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E11S10.png",
+      "basis_digest": "sha256-v1:0aef76a6324cfa1fafe7b8462d320221bb83c174dd3cf864f8993e5e7485f804"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E11S11.png",
+      "basis_digest": "sha256-v1:14e22892b4fe6dbea65816b481c825d7f9619c9d08d1f7ac6ebbdee74b3d428b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E11S12.png",
+      "basis_digest": "sha256-v1:e951919c39310c411dbeedec3f801a9cafadf206e05571103bbd06ebb179a51b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E11S13.png",
+      "basis_digest": "sha256-v1:35accb7ef0368f1302cfc50134c83741a1067e7025cd1f0387c802062572331b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E11S14.png",
+      "basis_digest": "sha256-v1:d13a8e46b12e4b33ce3185b40e458899373fcb34ae7044b6697fb2ece7f3be31"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E11S15.png",
+      "basis_digest": "sha256-v1:3d14051bfd161f43ad6305f26ee9155db069cb42b35468354c0e1fb6af15a49d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E11S16.png",
+      "basis_digest": "sha256-v1:c359688c77c5033dbde3a2a0d83ef5b7891e97881c0b2cbd8dd1df711aebdf17"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMTciXQ": {
+      "artifact_path": "storyboards/scene_E11S17.png",
+      "basis_digest": "sha256-v1:7bb0e06110cc009596dd77e3cfdebf67822471b80643dbc2b8c0ef2e0e82a150"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E11S18.png",
+      "basis_digest": "sha256-v1:15417f23993df03bac4b8dfb89c6a6c232f8e9ce579e104840265e6922829cb2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E11S19.png",
+      "basis_digest": "sha256-v1:5d12866ec0fcabd638461cb229058bd37c2e0348060c6dd36c35dbf2aaf29540"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E11S20.png",
+      "basis_digest": "sha256-v1:405a30fcc45d0a2e6cebc3f1a2b363535b54b98504d9e9f19bf0ffe82722c880"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E11S21.png",
+      "basis_digest": "sha256-v1:d795148e50a0efb720f0ba415f2dde33d3ed49ea79639e0c7288df66da76ef04"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E11S22.png",
+      "basis_digest": "sha256-v1:eda59a804486fa1d31541548e69cd17260962191c4ac46fdcb318feef5eaad41"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E11S23.png",
+      "basis_digest": "sha256-v1:517d231898597bd333066ab22dbbc4ac16679694315b5dda932b0566318bc477"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMjQiXQ": {
+      "artifact_path": "storyboards/scene_E11S24.png",
+      "basis_digest": "sha256-v1:3bd408d7b09aabb8ce38cd48fada6e553836406794a4b8506b6ffb78bff5ca40"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDExLCJFMTFTMjUiXQ": {
+      "artifact_path": "storyboards/scene_E11S25.png",
+      "basis_digest": "sha256-v1:363503294c41cf64eef5c7c04acabd41768c4f0dfc42da81e06e3533baaa5e89"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E12S01.png",
+      "basis_digest": "sha256-v1:2e64d00fd693803e5f5ddf78a4590c91ee4c18e9476c4057d6aad63aab78e772"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E12S02.png",
+      "basis_digest": "sha256-v1:9da8efb5db7700636c01381338eea24dd4ddba1d2e1c77372cc768bce46904d1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E12S03.png",
+      "basis_digest": "sha256-v1:6c33b03ff65b2df0906401c855f028871b9886e0fa844a7f7e6e129ce5e35620"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E12S04.png",
+      "basis_digest": "sha256-v1:2236ac72e22bb2af2874325387a85fa2f9426d150c0f562cc5dfe08e3863cde4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E12S05.png",
+      "basis_digest": "sha256-v1:85e67f85e16476d6e1fc22601f6bbf12c444d5e105f7711b5ead7106fdc224a9"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E12S06.png",
+      "basis_digest": "sha256-v1:93ee8e3af1d9cb52646ae85b28211ceb58d097f0cfd072a95d9e720d11849cf7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMDciXQ": {
+      "artifact_path": "storyboards/scene_E12S07.png",
+      "basis_digest": "sha256-v1:102f87cd5c4c501b1d74dfe5a142005064e21a78c30b7e909bd0524341fe6d2d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E12S08.png",
+      "basis_digest": "sha256-v1:4aaf20f0ed3d2d0f411e9b926652d972450a507fac53d93974fac3ed6db155a4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E12S09.png",
+      "basis_digest": "sha256-v1:d864f9e07b4cf66ec8bc2a57764c89be5bcd64019a9c795c554d03fc4fbe0ee6"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E12S10.png",
+      "basis_digest": "sha256-v1:d3bbc317860c24dee9e9106a191cd3c7b76758ff09f9a97b217011fceee94710"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E12S11.png",
+      "basis_digest": "sha256-v1:1d25eff322efa67b0a3095a365bff8efba693eb502f8cd0e1234e5afeee3a86c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E12S12.png",
+      "basis_digest": "sha256-v1:eae540f44bb68b4d7c018231bb14e0e5a90fe92f3250da15e5f64ef8fdfb6d8a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E12S13.png",
+      "basis_digest": "sha256-v1:dbb4f25cd856204985ed748fe5f897720ef53839e5873bbf99d293b7f2de4cd2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E12S14.png",
+      "basis_digest": "sha256-v1:55c8ca22af21d89b725f9b2cca2b3137f2f8e89a362c63891f671b49085e0706"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E12S15.png",
+      "basis_digest": "sha256-v1:eb292000ade1cf45fc710f2381b7e783d6a696e42d9e608066ab62a40af5ad9f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E12S16.png",
+      "basis_digest": "sha256-v1:f28c79cda5d4b89c7d0917272affa5135ddb85e2869f94f2997acad10ded01f4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMTciXQ": {
+      "artifact_path": "storyboards/scene_E12S17.png",
+      "basis_digest": "sha256-v1:7dfea9c7f925735ea22e6242dbb75c8b43386b04185f1efbc4b4fdf746486931"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E12S18.png",
+      "basis_digest": "sha256-v1:08fa3d81bbded038b19925011142769574e5d07be55918fa5a0e44e6e208b78b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E12S19.png",
+      "basis_digest": "sha256-v1:f09e9b891c7f70249e26734c22d3bbd5c8ad53b2cb67c0b2553d4a8b1975af2b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E12S20.png",
+      "basis_digest": "sha256-v1:850ac9fafa88a996d6c374364e9b92f7cafe36a202ae5d5b2772f57fd3bc1aec"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E12S21.png",
+      "basis_digest": "sha256-v1:7c5a7bd094b2efc2d04ce666a8911da1dfe8a67228521e96898627161b09ee83"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E12S22.png",
+      "basis_digest": "sha256-v1:41dd578acf18f221e782653f4af203f230fc433258e701565f500cd1f03bb2fd"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E12S23.png",
+      "basis_digest": "sha256-v1:919da4c85f231327fa1258b3d6c06fd04a409d9b7f744476268453335f565379"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMjQiXQ": {
+      "artifact_path": "storyboards/scene_E12S24.png",
+      "basis_digest": "sha256-v1:54bb927792e9b3b629bd150eac83ba8e277bf84a5f355385fc904405e216c6c4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMjUiXQ": {
+      "artifact_path": "storyboards/scene_E12S25.png",
+      "basis_digest": "sha256-v1:cd41d19db052117da53f9f6a89d4843e0ffc2bdeaa35a9fc210ac44c3252cd11"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEyLCJFMTJTMjYiXQ": {
+      "artifact_path": "storyboards/scene_E12S26.png",
+      "basis_digest": "sha256-v1:ab0728d4fed6a032596877a60d1aead946088a18a0477112e81862afc6037e80"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E13S01.png",
+      "basis_digest": "sha256-v1:54340d5df736922b5cd98a5c8583707928aa2677e22b3ba40574bdab7c46f743"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E13S02.png",
+      "basis_digest": "sha256-v1:649d7613cf05fcce1682770e03eabe1d230d4f5f96e23c4672356e2011674207"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E13S03.png",
+      "basis_digest": "sha256-v1:62fed29966910426cfc807ada2db6702b8e6cd1e121a15a86c9ab1b4b62f9fd5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E13S04.png",
+      "basis_digest": "sha256-v1:3c12f577b475967306208d02c7fa25aa38889197a60d872b115337f696afa8c3"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E13S05.png",
+      "basis_digest": "sha256-v1:e981f6136f05129273fc0c20643d4c91cfdc1013d52ac3cf57238bd3f052eb0c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E13S06.png",
+      "basis_digest": "sha256-v1:b288ca93e7ab29b6285996f23b49d6b0c3590e5fad0486366c3452aca922ca49"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMDciXQ": {
+      "artifact_path": "storyboards/scene_E13S07.png",
+      "basis_digest": "sha256-v1:a50263b6026e1dcf0728e6c299e3405c187155ddcd1cd702b69a515d572829fb"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E13S08.png",
+      "basis_digest": "sha256-v1:fcd54b61b076529983846faa2f8e3fff9a5b8f7d7e01dd9245f2de888f253585"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E13S09.png",
+      "basis_digest": "sha256-v1:b1ef34eabba28f5b1682719aeab83a9e0970f0a1f78bef27d9c74a647733f3cd"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E13S10.png",
+      "basis_digest": "sha256-v1:03f62d63dfdef6719b50f130589f6fe268c95fa14b8fc41359ee2062cac85937"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E13S11.png",
+      "basis_digest": "sha256-v1:abcd680c92be8e6a64d3ad4a2f46bd07fccfe293dc86197915ced26f9727be9b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E13S12.png",
+      "basis_digest": "sha256-v1:f6c1245e14fcb32e4c0f4ee3f33efdbc1ad9469d016e5fee7c8bb3b564988870"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E13S13.png",
+      "basis_digest": "sha256-v1:2a21093793c20d35f32dca115c0d7ebeb407d683d8100b166e46eada0d4bbefc"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E13S14.png",
+      "basis_digest": "sha256-v1:b72acce3edd614270f228e0000e62ccbe675fc458adcdd7b309b8ba8d54ed1e5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E13S15.png",
+      "basis_digest": "sha256-v1:7bdfbf57dee03a8f7caf96162ec38119872170cf795328408d9bb58535d8cdf4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E13S16.png",
+      "basis_digest": "sha256-v1:361299a8c9973491448ec0f1e153ed999c457d4ac2f2b675dc7ced5d4bd27e1c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMTciXQ": {
+      "artifact_path": "storyboards/scene_E13S17.png",
+      "basis_digest": "sha256-v1:0810fcbe33489fefd524719588effc71e0e57beca2e8639d3950408c6dd84092"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E13S18.png",
+      "basis_digest": "sha256-v1:ee4225a3b471b7f403f41770c93d3d098e359e789c92e954a655ef1c1912cfe5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E13S19.png",
+      "basis_digest": "sha256-v1:58a187d5eb6f3597a8090cb7a7b88b118bcd69842c93a357e4eb53e17f9054d4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E13S20.png",
+      "basis_digest": "sha256-v1:ee1d5a3d3c709b4f0f14d7fdf5d9257e98ee4bc7664a34da1893dd044fa33fef"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E13S21.png",
+      "basis_digest": "sha256-v1:917b740ddb4eca7331781d79c4e661130fca47b0484a90e2211de85fe2e1b335"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E13S22.png",
+      "basis_digest": "sha256-v1:5aed32a5cb32dd1c885aca7877aafdb3b73a0252171d304fceb77fb198eec028"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E13S23.png",
+      "basis_digest": "sha256-v1:68023c35cb603236a0711c2a938eb3dffe55b2c4808df14148a49805e8096b15"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMjQiXQ": {
+      "artifact_path": "storyboards/scene_E13S24.png",
+      "basis_digest": "sha256-v1:848ac8a64612fbd86e512681a76b41694bc218555bcf9ebfbc11297aef75eec6"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMjUiXQ": {
+      "artifact_path": "storyboards/scene_E13S25.png",
+      "basis_digest": "sha256-v1:f966526ceee522f10ae738e53555870fa9d35986f35e8440a0746d79990a7ae2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEzLCJFMTNTMjYiXQ": {
+      "artifact_path": "storyboards/scene_E13S26.png",
+      "basis_digest": "sha256-v1:36254d1533d71a0eef675dd31e7b051af0de57c332acdba1cc051aa3e669410f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E24S01.png",
+      "basis_digest": "sha256-v1:d3c3190fdd440c8292387f33041cba73f37c956c52bf01affa8d91973579c496"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E24S02.png",
+      "basis_digest": "sha256-v1:649b19ad9d0e433064f719953cb1fcafc4b47165bb3f460f41058a0e7a2711c1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E24S03.png",
+      "basis_digest": "sha256-v1:c23b2b510ff0d9ba3b7b70c20d2ba332267d4d5304685ea0a5804cac8b3203f9"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E24S04.png",
+      "basis_digest": "sha256-v1:edf9b2209666c4a710da4a9c25ebe798049283578101246b436e8864b2ecf7b8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E24S05.png",
+      "basis_digest": "sha256-v1:ad245377a3a18aa78ababd7a15fc5b2153c6ffa69e44106f4d46e3786a9f7754"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E24S06.png",
+      "basis_digest": "sha256-v1:747d96e67f3e0eb3a23e4d82cd00cf65ec26e3b537763facb51d5e8a4ccf2067"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMDciXQ": {
+      "artifact_path": "storyboards/scene_E24S07.png",
+      "basis_digest": "sha256-v1:f9d868e5a432cfd69c029b3ed01498ed175db23f545b32bfa878dac15d126f57"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E24S08.png",
+      "basis_digest": "sha256-v1:5fc33c14c6dad8ee04e0db014e18d5eb9fbe2cbb3a78b7c6d40af54907f5d258"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E24S09.png",
+      "basis_digest": "sha256-v1:f9bdc7ad50e945b56762fbdfd63bd0dfa9fd74e22e2ead209dc1076b27923363"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E24S10.png",
+      "basis_digest": "sha256-v1:6038ff7a0ea8e3e4adad06ba08649f1c0ff489442682a72e316697e817262f2a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E24S11.png",
+      "basis_digest": "sha256-v1:b4671e4aedc35f4902301a13b800ed7532b859b8544fff2d6c985604e236bc97"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E24S12.png",
+      "basis_digest": "sha256-v1:ff9fa4b365a433b77493157741c4c1dec401d518118175c711d1426fe2ef02ab"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E24S13.png",
+      "basis_digest": "sha256-v1:e2b768f5e877a508d3336b90c135de9ef9f0143dd51ff03922d8cc73cd04c408"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E24S14.png",
+      "basis_digest": "sha256-v1:c718195b9c3c07b94f089ccc8ade668dcb23cfacef743dd307c5e05784c4fb92"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E24S15.png",
+      "basis_digest": "sha256-v1:87d87aea72b441cee23b80f05d270df83ee610628c3899e8f8bdaadd16018e20"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E24S16.png",
+      "basis_digest": "sha256-v1:05d9dc7480f51811c0a17730c755edc7ea24397f2148c547544fc596b34b2281"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMTciXQ": {
+      "artifact_path": "storyboards/scene_E24S17.png",
+      "basis_digest": "sha256-v1:32510f902ef9563b235522e4c98c484f94df244ab8747d30e3901f51dcc6a7bb"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E24S18.png",
+      "basis_digest": "sha256-v1:d3f9f4a7a36b67a7ae422d37af91671b611d24677db2574e6b0aef9c2daba96e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E24S19.png",
+      "basis_digest": "sha256-v1:5d2965ea698a5c78db781b830d2bc34fc9d3d3f741c0954115406585a9d7ca71"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E24S20.png",
+      "basis_digest": "sha256-v1:3f6bd86954b7b9d7fdf6b123a0bd24b3812b5ba96f2674a31a32dd56af51f035"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E24S21.png",
+      "basis_digest": "sha256-v1:d28c55139a1a5f50944dbeca6c9372e5cdf31b9ec6c46f117d018cfccc4fa583"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E24S22.png",
+      "basis_digest": "sha256-v1:2fdb9affcd3e74e4d8694638206456ce4a6f7fe16eabaf875a86251d54f2ef7b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E24S23.png",
+      "basis_digest": "sha256-v1:a569dd9f44beee02681c767b3d19f756ee0ff93c02bedde1f5ee25ab109fd870"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMjQiXQ": {
+      "artifact_path": "storyboards/scene_E24S24.png",
+      "basis_digest": "sha256-v1:288afe2ac27f93548d459c18977bf0ff1f70c4154adabec98b5c507533aa2fe0"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI0LCJFMjRTMjUiXQ": {
+      "artifact_path": "storyboards/scene_E24S25.png",
+      "basis_digest": "sha256-v1:7132b54aa736aef3fb53c17a9d1da8b2f9ac1a7f02fb72fa7f220f38d497ccc8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E25S01.png",
+      "basis_digest": "sha256-v1:7520b2a2ad4844f4b3341a0e66775796f434de8b07fa55f42e7b7092899b7f0a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E25S02.png",
+      "basis_digest": "sha256-v1:3280047d5bd973f78350a03c8feef377ddf69bcb832d90583946073e5887ced5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E25S03.png",
+      "basis_digest": "sha256-v1:335e4c7ef4f98e713642580953693cd70ab9cfb03b078e727ddb7832fdef4ac2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E25S04.png",
+      "basis_digest": "sha256-v1:3c2e5dedd65e3c2e8fd1e3b5b04f917d75a7d4476aa9cb2ba875c4403de580f7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E25S05.png",
+      "basis_digest": "sha256-v1:130b51998d06e232b7ec047d13abe058063581d8740e6409f92973281157d82a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E25S06.png",
+      "basis_digest": "sha256-v1:cb3ab8189907e7f4061c13ea8e1eda040fbea2351130d9c6101d1374cc6e2ea8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMDciXQ": {
+      "artifact_path": "storyboards/scene_E25S07.png",
+      "basis_digest": "sha256-v1:abd8c3aa41594d5d18065c871da381d58c4bf0abd56635e002c23641ee97985b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E25S08.png",
+      "basis_digest": "sha256-v1:e587071d9ac1d11d262cfde69e83a54108930ced005e449b5c8c12126f0ec9c0"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E25S09.png",
+      "basis_digest": "sha256-v1:99940a4248d146561000b74509acf0a9dcc10a6d2f307f1d4ed1810a7659e2df"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E25S10.png",
+      "basis_digest": "sha256-v1:7fb79adc03478abcf943e7f5445f4f9172bdd925a49930cfe073725d98c73a39"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E25S11.png",
+      "basis_digest": "sha256-v1:1ca6f622f527942eff44a6ec711e29776347eb7bd7de631af3f131711d6b7ae5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E25S12.png",
+      "basis_digest": "sha256-v1:b3bbee891d457a2ed1543d02a48c27e5bce19a73a469d2520d12a0ac31cfab02"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E25S13.png",
+      "basis_digest": "sha256-v1:5bd3419f27eb577f154edbf1db88471b9db973a841296ae1cf5cb7f8a8ad28b8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E25S14.png",
+      "basis_digest": "sha256-v1:1e873691179710f90de92ffdc1906db673dfdbe7ae570e01e42fa9c6215e3de8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E25S15.png",
+      "basis_digest": "sha256-v1:a2c67f8ec0786965685d74e3d72ba6de781099af12ada0a3b99c000b7edb5d13"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E25S16.png",
+      "basis_digest": "sha256-v1:c7338fd18e169c5ae28cf63d34910cf789765ec5685ef60cd88622e4a81a73c8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMTciXQ": {
+      "artifact_path": "storyboards/scene_E25S17.png",
+      "basis_digest": "sha256-v1:b6aa958d94c2107a87657a03ba7ac8de32771344e2a677a2853605e0e37bc293"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E25S18.png",
+      "basis_digest": "sha256-v1:12d63e4aea74d6bf8e8610636054e3f5f8178fe0d5c35c8c54ee42ce7580c893"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E25S19.png",
+      "basis_digest": "sha256-v1:ba1572fa41432221572e42d9cd5ceca96ee46bf0aa8a1dbaaaa8509f6e119f24"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E25S20.png",
+      "basis_digest": "sha256-v1:d42007c43c1a5a48581d95a971bc3e259f9d7376cbdcb1b485be9791af590ad3"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E25S21.png",
+      "basis_digest": "sha256-v1:eeada2d568a7532fadbc7fffff14a3c2840fe555b57cca5f2d454b88a4da8d02"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E25S22.png",
+      "basis_digest": "sha256-v1:bd679b387fa7c7275fc60419b555fca3d765c0214d06b0ca097d1c1172d6baf7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E25S23.png",
+      "basis_digest": "sha256-v1:99040c6b4a7c22a0e734e39a7253cee97cb7e8a7c0eae34be34c4364a9989734"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMjQiXQ": {
+      "artifact_path": "storyboards/scene_E25S24.png",
+      "basis_digest": "sha256-v1:73025b683026cd372eace2348069e8e7dec7fa7b33e4f1136b6bfa129b3d8e74"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI1LCJFMjVTMjUiXQ": {
+      "artifact_path": "storyboards/scene_E25S25.png",
+      "basis_digest": "sha256-v1:7ec6f495cc6519915ca79aed83f94430f7aaac9fbde1b1d3895bea3938ac8cc5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E26S01.png",
+      "basis_digest": "sha256-v1:792cdba90ae6cb4babe10e904d461abdd8a8de7fed628462ebe19167651213ef"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E26S02.png",
+      "basis_digest": "sha256-v1:6e2379d08c490e14fb3433895301919ef18c17f0959468f652444740f4dcb8ff"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E26S03.png",
+      "basis_digest": "sha256-v1:6edb8ee3ad1be505f3d1132e6ab5ea7993dbc82a6fb64359dbe204f8417ae999"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E26S04.png",
+      "basis_digest": "sha256-v1:9b1397f0e0d49caefe0e56e4fdfc7b02912d2b53dcafbafe13fe293d51c6b1ae"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E26S05.png",
+      "basis_digest": "sha256-v1:2abdbf74f5a2cb399caad6cfb3efd40223b93ce2baf8bbfcb207cd6e369c3df3"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E26S06.png",
+      "basis_digest": "sha256-v1:62fb4f2b3dd2ab82cfc05317418dee40609ab06ebaf0fc5be57e62327135e181"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMDciXQ": {
+      "artifact_path": "storyboards/scene_E26S07.png",
+      "basis_digest": "sha256-v1:d19691bd3c913612e533cd06296561dbf1550493967c9550cc4993d8e351ced7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E26S08.png",
+      "basis_digest": "sha256-v1:8ab378bf47d5a8c8b380e2af198bc936171eeb3386e6f4f7a1c7c6df69f5bd56"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E26S09.png",
+      "basis_digest": "sha256-v1:5eaadeb3f9bdf349a6086dd586093858b6b5653589f2312c53fed9565dd071f7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E26S10.png",
+      "basis_digest": "sha256-v1:abb7ae6affa2daf2f864497e7426d7e7b9ace89d7deb9e33a1aee1cbfb38ecaa"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E26S11.png",
+      "basis_digest": "sha256-v1:85e86e8cd7529c2fd48356d47cae55f4f3b81194c6145148213c6311b309cda5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E26S12.png",
+      "basis_digest": "sha256-v1:11ae719f95c916ef1e362e80064dcee589edcc2431b3f192f04284e1fcf41bac"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E26S13.png",
+      "basis_digest": "sha256-v1:73f68e754962beea8c652015b4ce7862fb10e3aa07a1090f1543803134c40780"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E26S14.png",
+      "basis_digest": "sha256-v1:932039ea820897e0ea446bef1ad24dfe5013178cb39717478f00150e1a498621"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E26S15.png",
+      "basis_digest": "sha256-v1:185da6483d1464ee31fe4371a3289de8f434cdb4f18379dd10bbdbe85da26a44"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E26S16.png",
+      "basis_digest": "sha256-v1:23ac864abae4419ab4e7cff5e54b65af7b9c0b512ad02fcc9fe2e67d6ba9be0f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMTciXQ": {
+      "artifact_path": "storyboards/scene_E26S17.png",
+      "basis_digest": "sha256-v1:d09a7df49c958e1c061310477c95c68a93bad981a6a62207dc1356524b91692b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E26S18.png",
+      "basis_digest": "sha256-v1:ccc4eda17a213f9fb87e663485235aac7a4304ec52ccd59ac62c4d112336ebb5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E26S19.png",
+      "basis_digest": "sha256-v1:c6641dc801dd86fa118ab7f76ea430bcd839993054e6dc08bd5c81a625ebadd8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E26S20.png",
+      "basis_digest": "sha256-v1:d9fb9cf1ef80a53d18a5134bdcb7bc9df200b66743c4db4267980e6d62aac62b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E26S21.png",
+      "basis_digest": "sha256-v1:56b94f8096aace3250d1af8f0e0cf59ae0c78eba7768f7c357c0d1e56fc6a7ab"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E26S22.png",
+      "basis_digest": "sha256-v1:8d2f12350c177d015c066c4ca4ae972f07bb2e84e93a51c4c10172dc45a4016c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI2LCJFMjZTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E26S23.png",
+      "basis_digest": "sha256-v1:bf8d741a5f0bf5fceb4ffdc94965f3d39764bc78f0e1ad8974cf144a868bd569"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E27S01.png",
+      "basis_digest": "sha256-v1:c7054bbf1d427f5c720f27d5c4c0671673f888803a2a7c1914e4fd424f751700"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E27S02.png",
+      "basis_digest": "sha256-v1:8e142a9e3da17cff1119d3114b7f6f75b93050560a461c6760656e08681ca2bf"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E27S03.png",
+      "basis_digest": "sha256-v1:1493743ca153d0b8bd521673107791b4cefc2c3bc8de82f0c941b34044da906d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E27S04.png",
+      "basis_digest": "sha256-v1:552aa0ff2edd85c153fc2458f2122dc26216d6ec694354b75b2ffe660b65d94e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E27S05.png",
+      "basis_digest": "sha256-v1:bde26097dbeb6803cffedbe8d2b81344e9ecf4db76839470cc154153753d7df0"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E27S06.png",
+      "basis_digest": "sha256-v1:ab8968b70c04c96886e6ef8da2c6e14ae65b48f05e1e875bf921daad196dca3a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMDciXQ": {
+      "artifact_path": "storyboards/scene_E27S07.png",
+      "basis_digest": "sha256-v1:a2f1c62e21c02158013359afd0ac5bf9e1c52fa22b95cb14e55ffe9385a5b2e1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E27S08.png",
+      "basis_digest": "sha256-v1:128798248f6c6510bc064c3ea67d5455e755b490cf32d2dd40253e2890a694db"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E27S09.png",
+      "basis_digest": "sha256-v1:d9b4696e436ced1d4e3b481a832ed49e91c78432211f864cc3d65a1de844a3d8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E27S10.png",
+      "basis_digest": "sha256-v1:ca13079df9fa897de7923dab776313e25ddc90897366d7845a65d903c798545b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E27S11.png",
+      "basis_digest": "sha256-v1:461ffa469dbc073da54a2ec83c213f4a073d28108d001be5bb8a780b960ba32c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E27S12.png",
+      "basis_digest": "sha256-v1:5e04fd2cccdd4db22fe2f3b34510ba83a2495959bf419d323eebe92d8578130e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E27S13.png",
+      "basis_digest": "sha256-v1:9a29b30e8b801f81fbf0f617463963b2f088ecf3562e048f0b39f43e5c544200"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E27S14.png",
+      "basis_digest": "sha256-v1:b1e189a386c668e573f8c8ae5611a761181bae2485da754aa279f0ad5acd8716"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E27S15.png",
+      "basis_digest": "sha256-v1:e25502d3852a68a745b97f7c150a2183eaa7d2d64f408dca2032bcf3bf0c1c91"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E27S16.png",
+      "basis_digest": "sha256-v1:3f0015151ca47d5c18c9d1f0a53a549e6384d952b660668511908499c2790b8b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMTciXQ": {
+      "artifact_path": "storyboards/scene_E27S17.png",
+      "basis_digest": "sha256-v1:0385ddc90efe9e0ac7d379cb68aa159e3d26fb378aefaa77033c54b7fc380e55"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E27S18.png",
+      "basis_digest": "sha256-v1:735b4911e83cbb2ba29e9e04afef893579a1d7bf59f52b2c9e02194c8931762c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E27S19.png",
+      "basis_digest": "sha256-v1:1f1b3063eb51c3dc20d3fd9ba537f293d41d8fc4f08dc9ac4c4f885dba2776af"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E27S20.png",
+      "basis_digest": "sha256-v1:f511f0954b6c3aa378bce26fcd7c70d52eeea9fa8307ea9ccd5d41ee21a99be2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E27S21.png",
+      "basis_digest": "sha256-v1:c7ba3793a0f15a21611e03cce975c4e3c32e9ff36fc765ed4027402ba11bda01"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E27S22.png",
+      "basis_digest": "sha256-v1:97ad1ebe66622cae8923f252f5c48244cd0eaa7af1ea00045bf1f68f86c420e9"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI3LCJFMjdTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E27S23.png",
+      "basis_digest": "sha256-v1:660314da87a8646cc0002ee6aaab78a5e517bfcdade2f323fba3703102c057a8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E28S01.png",
+      "basis_digest": "sha256-v1:03b44d636f60efaac9f6c2e79fb55b1d937872ff6d50099ae5302f3cac563e57"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E28S02.png",
+      "basis_digest": "sha256-v1:708f63cfbed9bd07e2ee3f2811af88fd4d9139df60d01cbcf92e7c6a7e72643c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E28S03.png",
+      "basis_digest": "sha256-v1:8dfe477bea32f44773854f45accb9020e33d44b6a1e2506fe2472e335e01005c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E28S04.png",
+      "basis_digest": "sha256-v1:04c35fbfff76155ae24dee6ae9d530629ead6580699d6f513d9461c1ba565b46"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E28S05.png",
+      "basis_digest": "sha256-v1:3e2d2f61aaf8c0c71f9efebc3bb9bea82d2d2cacdd3be405b4344c0bf613513e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E28S06.png",
+      "basis_digest": "sha256-v1:437f322ff71420184cbc05c39bf7466c7f2eab04bd85978ced9b1a0a9eba3c1f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMDciXQ": {
+      "artifact_path": "storyboards/scene_E28S07.png",
+      "basis_digest": "sha256-v1:03522b02f673c4806cb89a74d6ff469c37ddad45d3c14df3b1bc0724b2f347fd"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E28S08.png",
+      "basis_digest": "sha256-v1:0b61bcfcf533b201bff0a9abcc13018a06bb2499df59dce352629cc6686a91bd"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E28S09.png",
+      "basis_digest": "sha256-v1:c4b5e5400b7bf3e8247819b7fb3629c77bb6bb099c3cf8d8cfdd13f617f0e4d1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E28S10.png",
+      "basis_digest": "sha256-v1:8072b00c273b16e33679d66d12a1d200c5a699d61d8685399d5f441d67d92055"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E28S11.png",
+      "basis_digest": "sha256-v1:e5d3f38cf907cce858a9b9ccc3ec8850b998aefcdd2c8bcc37568af61dd637d5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E28S12.png",
+      "basis_digest": "sha256-v1:2f4f54a4ac34678366369dfa0fd57f8147c52a1c8f5bb725f758a99efa5d8af6"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E28S13.png",
+      "basis_digest": "sha256-v1:3e1ebb990cbf02613f8d7c7c3502cb5b1020f635ac51e5c4c8f936840c4d94af"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E28S14.png",
+      "basis_digest": "sha256-v1:8bbd2568dedccc35dfcb6a3b54c5a9aea168159e0fe9f940032e03cbed7ce7dd"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E28S15.png",
+      "basis_digest": "sha256-v1:b4279533cee88382661459640de3e018f94dbba64c971ff0c922749830c71d81"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E28S16.png",
+      "basis_digest": "sha256-v1:f03db0487e750478d221c16ba8fb6ad2f31300d4618605d50c3196b1ef8e6e2c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMTciXQ": {
+      "artifact_path": "storyboards/scene_E28S17.png",
+      "basis_digest": "sha256-v1:a70c9619e9141062e4dd75f7bb06babd08b7338b10adba9a9c8afa49e4f85b2f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E28S18.png",
+      "basis_digest": "sha256-v1:105e1aeec5637d3a77d36e9a139c140b7e14b642f1dfc408d4f1d2063c6928dd"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E28S19.png",
+      "basis_digest": "sha256-v1:6a0dbc4a7706c036a780acf5e06112f17d7f3ce489d87f767d422701966b273b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E28S20.png",
+      "basis_digest": "sha256-v1:d0a6eb99d822e41f46be1eaa542952b42a9536eaa1c271ef13325ee4e5112408"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E28S21.png",
+      "basis_digest": "sha256-v1:147cdcfad926cc402016208adbf32ac5d26d6bb12895bce8998957d0121bbe86"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E28S22.png",
+      "basis_digest": "sha256-v1:6c9e56b30afdf85a5257bff8ecb0bcc4e497eb3b0b104729b43138e53c0f1a37"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI4LCJFMjhTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E28S23.png",
+      "basis_digest": "sha256-v1:15e6103afbf76ec203bc87d10f24563e23c72a1ff56c242f2a169533dbc849c0"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E29S01.png",
+      "basis_digest": "sha256-v1:aa99144fb9b3a31a34ccf2696848a72efadf28bf7faf883a3062a62ff4db5602"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E29S02.png",
+      "basis_digest": "sha256-v1:ba636bd1eb9b6df2880ed1740f3ed2229bbca62db56f01ab60072fe39dd51b05"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E29S03.png",
+      "basis_digest": "sha256-v1:f903c5b5de5d51b8634355ce40f3b86409892df740cdacdbc439c895fe00c0e9"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E29S04.png",
+      "basis_digest": "sha256-v1:36986459f3edfd64eb4e553621b415963e10aa1f7443c2b29f86b6ba65845c0c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E29S05.png",
+      "basis_digest": "sha256-v1:2237a01e3335bec6f3ad6ac64fd1e9db2db03404811b9eebeef7d3b41da39bfa"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E29S06.png",
+      "basis_digest": "sha256-v1:233a8f27479be7d64671b4818920ddc636c8fd399bde0034eea14dc05ab7d62e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMDciXQ": {
+      "artifact_path": "storyboards/scene_E29S07.png",
+      "basis_digest": "sha256-v1:19acc4de46db8d0cd4e6b86a273a134a416292085bbcab3cbdeba8cc705255f4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E29S08.png",
+      "basis_digest": "sha256-v1:b0cdffbf2644c73b8017f2bbb18640add8cfdae78c6ecd494ea844eeb8badd1e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E29S09.png",
+      "basis_digest": "sha256-v1:a08920cb323c488e3eb1321cee7817732c43e4581e2c749274dce0892b6fff5f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E29S10.png",
+      "basis_digest": "sha256-v1:29485a98e1e4ec07eae047681c0e742b3c97c801afd6bf1182773154e33ab2b5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E29S11.png",
+      "basis_digest": "sha256-v1:e76d25e5c0c9de56fb83e46e8076dbff9ff5f04bedd2c4a5439030c671cdfab6"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E29S12.png",
+      "basis_digest": "sha256-v1:c4e2ac9c176a66f04a056a83093b2ea0dbc744b50e39e2579b181075f4257a00"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E29S13.png",
+      "basis_digest": "sha256-v1:8ba77cd9ccc79bff7ec8ec8fb84cf47a79187a2868a647b2d20d38298e1c44b2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E29S14.png",
+      "basis_digest": "sha256-v1:3f4793c5623e297b098e96e2314d813b4874211f6086b7ef48142fb4ef6c93da"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E29S15.png",
+      "basis_digest": "sha256-v1:fab5a6fcfe54d1e61fb61ebe385e122db887584d0eacf7c76cfa099f7e619740"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E29S16.png",
+      "basis_digest": "sha256-v1:b2c3d52c09790497e93c102998d8c472beda9e95b3cba03c07352fd3e0e9efd3"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMTciXQ": {
+      "artifact_path": "storyboards/scene_E29S17.png",
+      "basis_digest": "sha256-v1:b58752f7fdc2fd2ca3402c4295fa44555c54b9afbe6e7f56b800cb9fde1adbd7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E29S18.png",
+      "basis_digest": "sha256-v1:afcebd2a638e4ec37bc0ddcf913e3eb7fe67c33dd292fd84ec187d8ebfa483b9"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E29S19.png",
+      "basis_digest": "sha256-v1:1b476c6ea02673189d7f816c1646b82b2b6f6ca02060e322fa0bfeb9ea946352"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E29S20.png",
+      "basis_digest": "sha256-v1:f067fc72a11296737f668b53f1d8361fe35f3027a567806fae8f8dfd00b781cc"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E29S21.png",
+      "basis_digest": "sha256-v1:599c08a732ea9ec71c9d6de78e7697d8245b907e9d7eeffa6dbe078fbcae6711"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E29S22.png",
+      "basis_digest": "sha256-v1:384547b4c3aa0059f2ef8371f5a54bf5dc6be227df986f916058f68e69bcc4e6"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E29S23.png",
+      "basis_digest": "sha256-v1:1d7c24563b73a5660e46762f59a27bb1d87f6af6dd1c0a936a7e01852f597a7b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDI5LCJFMjlTMjQiXQ": {
+      "artifact_path": "storyboards/scene_E29S24.png",
+      "basis_digest": "sha256-v1:345bfc8ecc5f9a1392fe83cf097c8d600a2e6912624d5827b098221221331e3c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzA0Il0": {
       "artifact_path": "storyboards/scene_E2S04.png",
-      "basis_digest": "sha256-v1:9875bd7d4c036e7c2d1f99f10a1516a84b3b5a78d018cb6d54e2562a286f5ed4"
+      "basis_digest": "sha256-v1:fe3a111e97beb59eebea15d997a324a0d8249627f7e91d7058eb76f47e52bc2c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzA1Il0": {
       "artifact_path": "storyboards/scene_E2S05.png",
-      "basis_digest": "sha256-v1:087feee6796c4cda0d0d188166d802aa0b4825c88b3ea449ed606d6400eaa363"
+      "basis_digest": "sha256-v1:37602bfa0eb8a0ab0279ea1c55718757619ebc5acac660e6f5d0eecb2215e36a"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzA2Il0": {
       "artifact_path": "storyboards/scene_E2S06.png",
-      "basis_digest": "sha256-v1:4467d67567e7b5f261c86ee5e33a714a7efcc05123163752af57cf160725bcc9"
+      "basis_digest": "sha256-v1:7c7aca7d746b8417d95a1ddb2f2cf96efe5d86190134b91b3b8562861baa01f1"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzA3Il0": {
       "artifact_path": "storyboards/scene_E2S07.png",
-      "basis_digest": "sha256-v1:051546ac331c3fcffbf99642d6b95c456b862046f135f4fb83cf401f3e05e521"
+      "basis_digest": "sha256-v1:a7fbc37308e5e8ed0bdf4bf4e1f3e27183425d3bc094847ec840f5867b02e33e"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzA4Il0": {
       "artifact_path": "storyboards/scene_E2S08.png",
-      "basis_digest": "sha256-v1:11ab66aacaf8045f441ad9af45adb1daf014e8c1c1823c64ec55ebee5da05524"
+      "basis_digest": "sha256-v1:86000ed6168a94f7efa91aa2dd4de5c9f8f1f80b20fd31ef43a5b22a2f10b51b"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzA5Il0": {
       "artifact_path": "storyboards/scene_E2S09.png",
-      "basis_digest": "sha256-v1:5b5b92b4b497b5ecc7cd7d0e70a1dccc9eb097ee2dfef4ca27de355ca9881265"
+      "basis_digest": "sha256-v1:90286f077c15361a57106ccdc1d1f35d300f5b164df577af6a4733c53d8812d0"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzAxIl0": {
       "artifact_path": "storyboards/scene_E2S01.png",
-      "basis_digest": "sha256-v1:9e976d25faf3538b45d4f67ddae90052565ea2577b533155852d806fbcd9813d"
+      "basis_digest": "sha256-v1:87ef23a14344f552f4858a46130eddf48846abdcef419559e6b078fd7fec8877"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzAyIl0": {
       "artifact_path": "storyboards/scene_E2S02.png",
-      "basis_digest": "sha256-v1:86be07e5a3f81902b56368d3fd2057b5f43be69eff3326184447a1110b2bd46f"
+      "basis_digest": "sha256-v1:7cffc91a3e2ea010d3542144021c59f13ec15ec143bafc3d3a72241917a3ef50"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzAzIl0": {
       "artifact_path": "storyboards/scene_E2S03.png",
-      "basis_digest": "sha256-v1:229f2ca5d505a04da0124dcebdbb9a76d4caf8549a11da9ed01b78abf87e50e0"
+      "basis_digest": "sha256-v1:8c404907b5bb10659a51b820f8bd7c9c3e98812779dcf3ec3fe68c36441f767f"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzE0Il0": {
       "artifact_path": "storyboards/scene_E2S14.png",
@@ -318,195 +1894,663 @@
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzE1Il0": {
       "artifact_path": "storyboards/scene_E2S15.png",
-      "basis_digest": "sha256-v1:ccb0b63ee43eafd82b5d5f5fec378f584f9814a44619739152f86eb3afd8071b"
+      "basis_digest": "sha256-v1:beb4d9cfa1c538f4904bf6adaf2763134a788188963f2fd531edcd3addd27c16"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzE2Il0": {
       "artifact_path": "storyboards/scene_E2S16.png",
-      "basis_digest": "sha256-v1:af60865c993621853b4446151131dd46c0904fc54ce311a78471dcf66d08636e"
+      "basis_digest": "sha256-v1:d2548be9a13d9d3a5c2207a5337ad632c39bfe7c4bbb612fae9afb58de2b3799"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzE3Il0": {
       "artifact_path": "storyboards/scene_E2S17.png",
-      "basis_digest": "sha256-v1:e700f1bcd31f62b798a658f565a5060207ffdbd816ae68905c3fd5d9d04a7064"
+      "basis_digest": "sha256-v1:6facc09aac1d8051fa677ecac9caa436a932f4cb4ff4d97f2f417314b3b6570d"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzE4Il0": {
       "artifact_path": "storyboards/scene_E2S18.png",
-      "basis_digest": "sha256-v1:84fd5a77abac53d8a0258e4102a7d98caaa1217566aad0cb6f022d9a2c92cf2c"
+      "basis_digest": "sha256-v1:7a0bdc03a447a451e207b5ebdf2cdf4b0348339f447c4c72b611fad2d3508727"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzE5Il0": {
       "artifact_path": "storyboards/scene_E2S19.png",
-      "basis_digest": "sha256-v1:f26f8c6fb02cddd3ce6b07ae8130851e3d8b900448bca1038f9c2c7dcff0aa89"
+      "basis_digest": "sha256-v1:0460712ce7fc292dbb0fafddf78bfb867a9127b066bc5cae1c25f7d6c5c1badb"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzEwIl0": {
       "artifact_path": "storyboards/scene_E2S10.png",
-      "basis_digest": "sha256-v1:a1de9727096216912e40e76307a2bb82e32eb278e2cf308cefa56ba49ff1d50f"
+      "basis_digest": "sha256-v1:abb19b664ce29dd717b2f580608c7ec29df890812e0b61fd4d865db17f6b8c83"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzExIl0": {
       "artifact_path": "storyboards/scene_E2S11.png",
-      "basis_digest": "sha256-v1:efeb4eb27b4be0c89017fc535d4eeb12a1b5dbcdfb281e55f9568017d2e14a61"
+      "basis_digest": "sha256-v1:064fcb15a4e4dcb97ea96e90261da9322f5cbc58e6f9f7e9101b20e604ce217e"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzEyIl0": {
       "artifact_path": "storyboards/scene_E2S12.png",
-      "basis_digest": "sha256-v1:829fb2bde291059c76344943488c66e7688713dae7c290df30f4143563fce5a9"
+      "basis_digest": "sha256-v1:f011480d2280ea73831d828765d8fd0f887f3e7bc7a39e0e4af85e5a366acea1"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzEzIl0": {
       "artifact_path": "storyboards/scene_E2S13.png",
-      "basis_digest": "sha256-v1:88e7d9fa5286f9ebe684882636cf816da3e484cad9790330629585f656a1c4dc"
+      "basis_digest": "sha256-v1:22ea14fa7aed6b4b183fe43c6708b6851bc594f1162c333dfe26c9e140824bde"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIsIkUyUzIwIl0": {
       "artifact_path": "storyboards/scene_E2S20.png",
-      "basis_digest": "sha256-v1:c44f211453f724de5832deea3cf1115655175eda58cdfd03bd63faa3fdd02891"
+      "basis_digest": "sha256-v1:40e81682d609e062bff5a309f5beb456621e70ae6aab2544f7e017fd80e0d523"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E20S01.png",
+      "basis_digest": "sha256-v1:cec0c620c57b082fee47c6e7af70d6da635c9ec18eed0fc913a95d3c1b14b2b3"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E20S02.png",
+      "basis_digest": "sha256-v1:74f908d263fb440e20ad8956ad39655ce3ee8ee93e17b4aaf3c1c7ba664aa677"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E20S03.png",
+      "basis_digest": "sha256-v1:bb50f413b4ce2964017d06fa24c080b79bb98d51400e0542dda5fb39976106c8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E20S04.png",
+      "basis_digest": "sha256-v1:fe090b0580cb0131f69759b5d485e6345ca6f083f5a61bac74131968dacd5530"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E20S05.png",
+      "basis_digest": "sha256-v1:f77721c6848ec4ca9c75eccf5f0f7577bef069136ce88480c46f7d3b080dc9d5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E20S06.png",
+      "basis_digest": "sha256-v1:ac0aaf205e144758c1e37fa763a2b4aeee48866398a2941e05b2f3e0cba389ba"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMDciXQ": {
+      "artifact_path": "storyboards/scene_E20S07.png",
+      "basis_digest": "sha256-v1:a719110ac3c8ee2840a0745f2779596c8c4d98442ec6ea6737752bef4cc8a010"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E20S08.png",
+      "basis_digest": "sha256-v1:73299014bd939f979f9fda06ddf619586caee0666347f758b4eb9cc77fa9f1cf"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E20S09.png",
+      "basis_digest": "sha256-v1:5868f006121fad761302be6405265d6a71c85c0f94fba05895b3edf17e530333"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E20S10.png",
+      "basis_digest": "sha256-v1:fc8b96118c046198a940489f726ab337e7e721b2e89820a22217c5773dde67f2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E20S11.png",
+      "basis_digest": "sha256-v1:2bbde9569150b9d50ec020b386ec5f08d75704542ce4237aef8853f1b5673ac9"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E20S12.png",
+      "basis_digest": "sha256-v1:1831d81ab62045d3118b20f5e6ea6365cb53934362fc54771016ad491255032c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E20S13.png",
+      "basis_digest": "sha256-v1:45347a1e5c04926f8dbc6fce6a50cc99b7e15eaedf03dceb20d4f0c89920adb4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E20S14.png",
+      "basis_digest": "sha256-v1:c88812295f8647466d50681159adf359a1218ea80e22d0ac10efe8f7e0f6e005"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E20S15.png",
+      "basis_digest": "sha256-v1:97b414812daba5dc56a2a6f1540ff048804d219c3370bcafe67438d446d830f7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E20S16.png",
+      "basis_digest": "sha256-v1:59f3ad7338335209be054634a5624eb8be0553491808d4f13b1d5055fe141834"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMTciXQ": {
+      "artifact_path": "storyboards/scene_E20S17.png",
+      "basis_digest": "sha256-v1:801167514169c332519da677946523e9a775b3c87336f74b39986fa092356e03"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E20S18.png",
+      "basis_digest": "sha256-v1:d4ea23b0a9cabd8d26ab3aa12318b375cdabe9703cfb7ed71b163e434cd41058"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E20S19.png",
+      "basis_digest": "sha256-v1:b04bcf71c75de3037611016c5dbc6a68b30d18de3a670d1a36ec7593f271ca91"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E20S20.png",
+      "basis_digest": "sha256-v1:1bd2ed190c3de6fedf873513ad8c09235d0110f848663552c33a2d5ca6ff241b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E20S21.png",
+      "basis_digest": "sha256-v1:74c63d9355638543b544215a45947a02787bbf26f9c168624d761e9f48d10ffa"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIwLCJFMjBTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E20S22.png",
+      "basis_digest": "sha256-v1:b9370d956dc53c57bd3251900643d7307a718f905f10f478daa40933cf75b31d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E21S01.png",
+      "basis_digest": "sha256-v1:11a9c83051e696169cd989012284d2ee9d91b27bdb68224ea00a8d48e16c5680"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E21S02.png",
+      "basis_digest": "sha256-v1:ece2af035ec2319ca080718409cdde73bdc01facc00506cd50749d01877f3848"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E21S03.png",
+      "basis_digest": "sha256-v1:a5e2540500b396bd49095a515783f2f52015991e29a6067d725f7096978d2213"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E21S04.png",
+      "basis_digest": "sha256-v1:01da110d94ca82567cd718a42b6715120ca5af404ae06a3604c7fb09d0c1f777"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E21S05.png",
+      "basis_digest": "sha256-v1:625d44cead8eb48d451bd4cf9fc569cce7a105d47abed2c38c113d235b15157c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E21S06.png",
+      "basis_digest": "sha256-v1:d6a9b21525ae458c56c05f33a802b95e0a1d33695a7de980b46b2dfab278549d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMDciXQ": {
+      "artifact_path": "storyboards/scene_E21S07.png",
+      "basis_digest": "sha256-v1:3a761154d875ef0f1f7b53aee4bdcdb67fd648e7f4baf9244964e2d9249e2e23"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E21S08.png",
+      "basis_digest": "sha256-v1:90f1cab6349cdfee5e741a62981b5d645c417f65020c534d5148f72e52ad6472"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E21S09.png",
+      "basis_digest": "sha256-v1:4ec151bb0c1eb2ae002056b4add3f26c9c173c2b2eccb280b79192b33db9e81d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E21S10.png",
+      "basis_digest": "sha256-v1:528f20b8c215d9db0d71ccacc34bd40b1ed69f9e4e2b7614d89442cae1414628"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E21S11.png",
+      "basis_digest": "sha256-v1:4e03e902d63dbe4e83b84fc95d22f8a6cc01086676499cd50405b5c58d193d8d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E21S12.png",
+      "basis_digest": "sha256-v1:decb1b0be4762afcfda3075c5c996d80acc248d0d83d63044e2534cec954dfca"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E21S13.png",
+      "basis_digest": "sha256-v1:58d2ed8e489870afb441a61881130c67bb3b0f33b62c8974b6b184222f6c0310"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E21S14.png",
+      "basis_digest": "sha256-v1:95a8ce0fc6a8be6bfa567bf823320bfa93dc107d151cac90338683502022e1c7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E21S15.png",
+      "basis_digest": "sha256-v1:3b7163fedf71f28de873882206dbdab7cbe286af813055d4229071052b2291c2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E21S16.png",
+      "basis_digest": "sha256-v1:8234c86723849dbd26e4e3f29a47e05e14647de4b393ba9319220e19eeb8dd51"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMTciXQ": {
+      "artifact_path": "storyboards/scene_E21S17.png",
+      "basis_digest": "sha256-v1:9309db42831c301cd0735ac590361572a43ea60e6f2c0c5031c6d84412421790"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E21S18.png",
+      "basis_digest": "sha256-v1:c98084730f4126506d0cb3a5f051d155ee8197df242378855b8fbda232eb724c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E21S19.png",
+      "basis_digest": "sha256-v1:f55c2b73dbf47d82993c51d44a2ec9bf93dec5ac4af01bfb8e240ba3fa4c667f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E21S20.png",
+      "basis_digest": "sha256-v1:745b0e0a75aa6570a65995a34251a35113f2a3290361fa99b749e701a48bb6b7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E21S21.png",
+      "basis_digest": "sha256-v1:eaf719c823e262e9878a88b2c7a60c07606e7d940dd9f303d029cc45aa70c8af"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIxLCJFMjFTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E21S22.png",
+      "basis_digest": "sha256-v1:7c87699a16d3d09a746be4e09052a437d9bb56deb23caa50a4473f715103814d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E22S01.png",
+      "basis_digest": "sha256-v1:729f83bb2e7a4891d55b9524081d583078b6c861b005451dbce5471561ca88b4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E22S02.png",
+      "basis_digest": "sha256-v1:5db419aba4ce0a61606162072e8386d44db8dee950708e33007249e795557563"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E22S03.png",
+      "basis_digest": "sha256-v1:1c12f540357aec0088f95289c1dffa7a2b9d7473f356f5356637bed6ed84632b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E22S04.png",
+      "basis_digest": "sha256-v1:66e0b9f7c071dd26e1bea7773e55e4c57c20325170c510342afe8d8ac9fef8f4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E22S05.png",
+      "basis_digest": "sha256-v1:f873a50fe69262244dd5cb448345b73c8011b8550f391e889da66dd1b2f76a0c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E22S06.png",
+      "basis_digest": "sha256-v1:20fb2bb41827e3b30c928f86c1b427ad5c5f8301e1b8deb2ad7466b19f699fc4"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMDciXQ": {
+      "artifact_path": "storyboards/scene_E22S07.png",
+      "basis_digest": "sha256-v1:625c9e7daff696d031b93551567f9b8db42ed6756c9f9c0f4660f49464c51dc7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E22S08.png",
+      "basis_digest": "sha256-v1:6f03813b73b1d8693eedbc766ebfbda4246b0c3dbcc55cf370c521239ed8b11b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E22S09.png",
+      "basis_digest": "sha256-v1:04b5119f172e813e96bb757c6866c437e65abb4e0c5091fb5ce4fc24f51973e1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E22S10.png",
+      "basis_digest": "sha256-v1:2424b53d2bbe5d7ef4467c369ee30b72c32dbf297c0bf2d6929797b925789ea2"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E22S11.png",
+      "basis_digest": "sha256-v1:3e05d1f021d35d3ee26825de048d2456cce941159dcac29206c483697b1f3a45"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E22S12.png",
+      "basis_digest": "sha256-v1:272a190404e9b95dd2e5c3746a5211e27762e17a793c7299110ed4b7a5a70802"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E22S13.png",
+      "basis_digest": "sha256-v1:9612ea3c6d4a5a8146ea7d25fb397cb89f322d671c6efc006df7aa4c7253d6bc"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E22S14.png",
+      "basis_digest": "sha256-v1:565e8a616c294d2b2ea64be89ed466f1c0f046d7cbc30a4d882403f31af8fba0"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E22S15.png",
+      "basis_digest": "sha256-v1:91f313f5b37e9aa5e8438257f405c73e91a7d11573b616a4f5598d3b3ecffec7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E22S16.png",
+      "basis_digest": "sha256-v1:f069616c8220924f7f6d5ebdb37ef33b534352780b242cd07cef8005f5137691"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMTciXQ": {
+      "artifact_path": "storyboards/scene_E22S17.png",
+      "basis_digest": "sha256-v1:c4215916d813cf9a04a1340dd6d43e92ce7b2a6e42e36b12025353c7f63e217a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E22S18.png",
+      "basis_digest": "sha256-v1:0e28299bbbdecdbeadc1861be7e94e672b2e9b3222371edba5a208a40e68be61"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E22S19.png",
+      "basis_digest": "sha256-v1:cfa6f142afde1a73018ce11208da4bb40d467af37d4f7457c05ad649c023f788"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E22S20.png",
+      "basis_digest": "sha256-v1:8f6d78f333d3e34e5da554d6b2525df4ba69a04d76f1c00a18b02142543bd45e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E22S21.png",
+      "basis_digest": "sha256-v1:6bea649ed95b19c90fba7069757db3cec32126fdfc3f38b2016e9e90b6660a16"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E22S22.png",
+      "basis_digest": "sha256-v1:6dbda0140a359bf8585f1112005ceaf2f323daa5390652341b49a73d4275a789"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E22S23.png",
+      "basis_digest": "sha256-v1:244b9543899105e8ccebc01258268c77aa88690dd71b8b22ffb8661b84bea521"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMjQiXQ": {
+      "artifact_path": "storyboards/scene_E22S24.png",
+      "basis_digest": "sha256-v1:059e7967ef24c657ff49b6f2e0d50d72438b7d3dd04ce1d2cb3db03de96fd1ae"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIyLCJFMjJTMjUiXQ": {
+      "artifact_path": "storyboards/scene_E22S25.png",
+      "basis_digest": "sha256-v1:9bf57ba1cb4a1402ceff4c8fed51e36897bd90d4a590e44862663c4564647641"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E23S01.png",
+      "basis_digest": "sha256-v1:bc98ac3d51f6193dc1ab636c80c2d0d37b565b361a357c99d96b0c2ef5c4c70e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E23S02.png",
+      "basis_digest": "sha256-v1:77fee8b0ea80fcdf0e72b166e2b511d0a660671c77ac9605ebfdac4974e4f6c1"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E23S03.png",
+      "basis_digest": "sha256-v1:5bd6a9b29821f6d16b7aeb5e48572f9e0bfedb642606e35620ef05f658fd1d20"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E23S04.png",
+      "basis_digest": "sha256-v1:52846bf992aaaf7a1241c7b2844ef865891fc1d454095b6c6f92b784401024aa"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E23S05.png",
+      "basis_digest": "sha256-v1:ca97084ff25c846297d4277699cb9ed5a88ef98ed3dfda61e1a41acbbd36ad6f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E23S06.png",
+      "basis_digest": "sha256-v1:609aa805966686032c589a8ca9c324abfaaa8e0ae8fc320f66136eb8a055e32c"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMDciXQ": {
+      "artifact_path": "storyboards/scene_E23S07.png",
+      "basis_digest": "sha256-v1:eeabbc9e7a0ca8205379945e4e59cb379f11d9fc88203ce29f7fd0de10d96ed7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E23S08.png",
+      "basis_digest": "sha256-v1:26fc98e49c0928c13e9073680d841ad5e17552b5822af73c1754665facbd7435"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E23S09.png",
+      "basis_digest": "sha256-v1:4f6f9f9683ea536574b655452c44210b11df3a491bdcef1e521ed3d47871fa42"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E23S10.png",
+      "basis_digest": "sha256-v1:4680ca73653a7ddf927fec234c3255b09a53d73ec0bffde08990301d27222355"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E23S11.png",
+      "basis_digest": "sha256-v1:b3fb407abf30ba7b6b8e1f19edde4d4250be47f6dfaf32a8c2eb51875f0c749a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E23S12.png",
+      "basis_digest": "sha256-v1:2d79493a77c7e8d55b0df7e9a9713b163e9975c8c3f25bd84ab8cb2eb20ea6e0"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E23S13.png",
+      "basis_digest": "sha256-v1:a99ab1b486ededd7be5fa5393efca26df29a566a1b2601099c1253680ee5697a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E23S14.png",
+      "basis_digest": "sha256-v1:62a28bfebbe0aea735ce8d3e83bd9fd218354cf8188d02534579a49269e876a6"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E23S15.png",
+      "basis_digest": "sha256-v1:b36d660321551535067490bcddd36558176b3bc93aebb60c13e2d2e14e303034"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E23S16.png",
+      "basis_digest": "sha256-v1:b2738e4bde151d635ffeeb96629d4486b9dd37172b4c61cf9f908af0f18c1267"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMTciXQ": {
+      "artifact_path": "storyboards/scene_E23S17.png",
+      "basis_digest": "sha256-v1:fc76f0c39a70c950860b9f6ed70dc280eab4f84ae5e9adac38f33c948a2e1d5d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E23S18.png",
+      "basis_digest": "sha256-v1:511a6ee2501d13f507fbcfd9e86deae93009a96545270eeff8397b45477981a8"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E23S19.png",
+      "basis_digest": "sha256-v1:d05d0a04b99acfae4be1f28a4a67e1585a350b727e75a30814ee4bd3885e6617"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E23S20.png",
+      "basis_digest": "sha256-v1:fe578262d3e387d839b3af489efcb5b566799fe04dabee2127a0f7a1e839547f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E23S21.png",
+      "basis_digest": "sha256-v1:3671b1da5d45079ba85ad9d64ae181ec995e45ad16a9bf08e7716eac8ef78578"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E23S22.png",
+      "basis_digest": "sha256-v1:1aace8996e974c762e1196cd64382538cfc6df7ef265a2718088d0d3b3747682"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E23S23.png",
+      "basis_digest": "sha256-v1:f15bc45c5b2105cf465908f4313b6e531aae6bda17952ea8c9c0e93a507c8404"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMjQiXQ": {
+      "artifact_path": "storyboards/scene_E23S24.png",
+      "basis_digest": "sha256-v1:51d66f62367aac58e1352d24b7234ef6552606f24f6860512d58998df3268f34"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDIzLCJFMjNTMjUiXQ": {
+      "artifact_path": "storyboards/scene_E23S25.png",
+      "basis_digest": "sha256-v1:dad064592c5efd137ff6999cb6c7c7bc6a49a1245040694b345f4543f536f37e"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzA0Il0": {
       "artifact_path": "storyboards/scene_E3S04.png",
-      "basis_digest": "sha256-v1:e416e070ac9941f7589c636ad0eda7e034b00bd0e2e21aa98b5de6d8c17cf71c"
+      "basis_digest": "sha256-v1:0c9bd8a21c0fa42c7b35ab9fe3f90b6ef32e1906112a7a6ef9facc8df11cfb63"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzA1Il0": {
       "artifact_path": "storyboards/scene_E3S05.png",
-      "basis_digest": "sha256-v1:2bf4cc7786336cfb2de100d62311621ae6cb164a63dc97520ab9ab5a631088e6"
+      "basis_digest": "sha256-v1:4162389d2a333ee9816273ef3aa5c656d50ba3032aea877e847a9a8930b7d4dd"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzA2Il0": {
       "artifact_path": "storyboards/scene_E3S06.png",
-      "basis_digest": "sha256-v1:d73ce80a361b6f94dbb377df3bf990fe45db51cb8ba7413dd17412c80a62fcb5"
+      "basis_digest": "sha256-v1:127a15e377e199b058edc5244d3e18507fcbcc3d6e45c44a5a1aa2d4ce8b228f"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzA3Il0": {
       "artifact_path": "storyboards/scene_E3S07.png",
-      "basis_digest": "sha256-v1:ba708597dd740516d7b681cff417a552489ce6b8a5532cb24a6638800b3a106e"
+      "basis_digest": "sha256-v1:42488d78c020f758f9a0ccc43b53b6dc6da17d96cef2d4c61486372ead0f9f81"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzA4Il0": {
       "artifact_path": "storyboards/scene_E3S08.png",
-      "basis_digest": "sha256-v1:6d2c83383c9a0785c9144c88a4131354970be53c5f269cfc389f9d30cf4d4689"
+      "basis_digest": "sha256-v1:d883d97ca124aabf468504af0f47c3f8dde4a4d33bfec6e93097157d5fa6bcc2"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzA5Il0": {
       "artifact_path": "storyboards/scene_E3S09.png",
-      "basis_digest": "sha256-v1:92a1acf24b736827d65ffbb4d8dcdec0171e38c3033f54374af9695d75fc2251"
+      "basis_digest": "sha256-v1:3d3292ebf7eeaedf9e967c1f1020526644135b0d00c63454a9fd42841b337f33"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzAxIl0": {
       "artifact_path": "storyboards/scene_E3S01.png",
-      "basis_digest": "sha256-v1:5a7e25d10ed4d15b078ca0fc2b26662aa1f79f0bc683429271e108a60a11715b"
+      "basis_digest": "sha256-v1:4921d6a3b6997ca7d530bae007d68d11ecb0f2cf0a86516116dc965e37b85f8b"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzAyIl0": {
       "artifact_path": "storyboards/scene_E3S02.png",
-      "basis_digest": "sha256-v1:d8ad22935f58d8ba1c1b9e73daa06a4c7075071850c0fc2d03c23263db0437bb"
+      "basis_digest": "sha256-v1:fd0e86cfb30e455c65e07f717f790f06cae8b7a3b6408c74dd18b9baa7e98a34"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzAzIl0": {
       "artifact_path": "storyboards/scene_E3S03.png",
-      "basis_digest": "sha256-v1:d74793250a8db85d4264cff5d680f07c3623ee319f6b52b431c035c2f2245332"
+      "basis_digest": "sha256-v1:b5ef5103831becdb2d491640b1ef74ad7f1e31ab84b77925635c12ff723f486f"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzE0Il0": {
       "artifact_path": "storyboards/scene_E3S14.png",
-      "basis_digest": "sha256-v1:47e422f7f0019f7c98b0b84de9f1c35e98fe455998370d0c47a17ad1b60a7992"
+      "basis_digest": "sha256-v1:9b63fe019c19d82f844fcaeaa9347c6c560c2bac86a82d69d010505ac18f80f9"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzE1Il0": {
       "artifact_path": "storyboards/scene_E3S15.png",
-      "basis_digest": "sha256-v1:2e8296c274697cfb6df898e2383e070439a1513901dda2ff86e206d226a8c296"
+      "basis_digest": "sha256-v1:d82a239402bc74aefab5f67b4ad7f29e91073c09d2dc7c0559ca90eb0a5444a8"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzE2Il0": {
       "artifact_path": "storyboards/scene_E3S16.png",
-      "basis_digest": "sha256-v1:fd5d0288b60992740aa110168d96fb36b061da96aa071abb6651bb992dbf7179"
+      "basis_digest": "sha256-v1:202a3260d016f3bdd621ebee475e097b5fb6c5b3e1bc14c68cf2bbd50c0c8a27"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzE3Il0": {
       "artifact_path": "storyboards/scene_E3S17.png",
-      "basis_digest": "sha256-v1:cef93a326849232e4bc6fd3204f43872d8895829ba5dff67124edc89f4e79774"
+      "basis_digest": "sha256-v1:1ae7c9a49760b5aee40c259cb4599b9160a204139b950c9cc05b95401b26ba7a"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzE4Il0": {
       "artifact_path": "storyboards/scene_E3S18.png",
-      "basis_digest": "sha256-v1:6787db9b471cb2f07675e5dad3ff1dbf184e5a7476e09796b809a7ef3dcda7e6"
+      "basis_digest": "sha256-v1:83e30892dfd197d0c69a35812ac6c19b4168d2cb9197d01b46353ded4e54b5a7"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzE5Il0": {
       "artifact_path": "storyboards/scene_E3S19.png",
-      "basis_digest": "sha256-v1:a964b551c67bcfdc74adc104f3ac78384787ac39355082185c007544176e1184"
+      "basis_digest": "sha256-v1:62503038584177604a604418f4e7afd3361813059b7f90e2ac38f04fd3d9a5f2"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzEwIl0": {
       "artifact_path": "storyboards/scene_E3S10.png",
-      "basis_digest": "sha256-v1:e9ec8ff7def1740c3f255e173d75281bc301553420b968ff6823743efbe61e1a"
+      "basis_digest": "sha256-v1:72463bba348c5a7c01f99e2749174d0004dd8b0eebe74cce2e5f8d7f80988ab9"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzExIl0": {
       "artifact_path": "storyboards/scene_E3S11.png",
-      "basis_digest": "sha256-v1:0265e7a4ebef948d81eb285de533e95ecb4ce56ea0e5a293ffea224fca45dc93"
+      "basis_digest": "sha256-v1:68d8114279a129ee04e4ec4751a4c2f66cd2ca5d6c77543823af977a95bafba8"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzEyIl0": {
       "artifact_path": "storyboards/scene_E3S12.png",
-      "basis_digest": "sha256-v1:81be7810b4ac32c29122a9f1d39885f27e786cc7433cad4704b40814c5e71e79"
+      "basis_digest": "sha256-v1:3d12ab8bf4c233f6e4ad823aa2fbdefbc0f26ecdaa45908c2d651ed4d052ce06"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzEzIl0": {
       "artifact_path": "storyboards/scene_E3S13.png",
-      "basis_digest": "sha256-v1:7656b87bd8817ebb1340b188625abf8bd5c410beae011056c5b62e8a59936ba1"
+      "basis_digest": "sha256-v1:aed7a47b1347725bee73a22bed323aa2152cd13cf7238ed6f2584e8bf7e6acff"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzIwIl0": {
       "artifact_path": "storyboards/scene_E3S20.png",
-      "basis_digest": "sha256-v1:d1b6395659abeb1f1345a112da861c71deb6f5a009f9e7d4a9fc9c85515797f2"
+      "basis_digest": "sha256-v1:65c9b2f55d1e52868393e2194fed78e20330bbe99b361796ab4c4b01301fc376"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzIxIl0": {
       "artifact_path": "storyboards/scene_E3S21.png",
-      "basis_digest": "sha256-v1:82d56baa73035570700fe96ed4b5be231f6ddd2eedd84187abcca38acae05823"
+      "basis_digest": "sha256-v1:248c88876cdd8709af802bae8ff451ed013a279135bf0744421f7419bf2773cc"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMsIkUzUzIyIl0": {
       "artifact_path": "storyboards/scene_E3S22.png",
-      "basis_digest": "sha256-v1:fbad2a1c9d12026c76a88bf8395e8b9cf57d81caadd062ee720d463dd56c4adb"
+      "basis_digest": "sha256-v1:f168cd906f450b15de27dc0f33e8a537623174d860dbd179b357898139573c64"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMDEiXQ": {
+      "artifact_path": "storyboards/scene_E30S01.png",
+      "basis_digest": "sha256-v1:ffe871ba061159d8a6a1248ea8d62b597ce5a66ed8fbd28c02786fbcc08288fe"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMDIiXQ": {
+      "artifact_path": "storyboards/scene_E30S02.png",
+      "basis_digest": "sha256-v1:740b6903d62291d570b8f143252c86a276c84a1c1a640ffadfaefdb70726c09b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMDMiXQ": {
+      "artifact_path": "storyboards/scene_E30S03.png",
+      "basis_digest": "sha256-v1:4a04c1066abfd60020d738b5ab3b338a60e7fcadc41f35e68150e0d07812ff1e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMDQiXQ": {
+      "artifact_path": "storyboards/scene_E30S04.png",
+      "basis_digest": "sha256-v1:c33ff881f9ce58b5bd931f02f51f0d54ee2bf142894e32abc09685a679d24db7"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMDUiXQ": {
+      "artifact_path": "storyboards/scene_E30S05.png",
+      "basis_digest": "sha256-v1:bcc3d13f72b21c6d0879f85cde2efcb332fd770bb6b5000086344dc9282382ba"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMDYiXQ": {
+      "artifact_path": "storyboards/scene_E30S06.png",
+      "basis_digest": "sha256-v1:13a01642564262108471291aaf5ccabc40e0a21ac91d28afec4f4afbdb666d0e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMDciXQ": {
+      "artifact_path": "storyboards/scene_E30S07.png",
+      "basis_digest": "sha256-v1:4ccb1c3f17061339a7f09f7a9d8c0c51fda457f3464d076380c7bb7b1498c55e"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMDgiXQ": {
+      "artifact_path": "storyboards/scene_E30S08.png",
+      "basis_digest": "sha256-v1:5b3a200c1ab42f38ee8423a3a19fdc5ab7d03efd2a5ba3d9fc0784b9bf2a5140"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMDkiXQ": {
+      "artifact_path": "storyboards/scene_E30S09.png",
+      "basis_digest": "sha256-v1:d87244a8d53e39d9f0180667c5853c333ecc4df664313b1924d9a01804936b0a"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMTAiXQ": {
+      "artifact_path": "storyboards/scene_E30S10.png",
+      "basis_digest": "sha256-v1:959531dd8e8099fe9e9f09711f24a0d4724ca015ea48b17df16d92196c68439d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMTEiXQ": {
+      "artifact_path": "storyboards/scene_E30S11.png",
+      "basis_digest": "sha256-v1:6a142912148ffeb133d89c274a17434bf7c58c939f9afb77febd503f6b589e8b"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMTIiXQ": {
+      "artifact_path": "storyboards/scene_E30S12.png",
+      "basis_digest": "sha256-v1:c51e3d4e09c50c0861ae87b0785103810975abba1083adfbf5daba69659f3be5"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMTMiXQ": {
+      "artifact_path": "storyboards/scene_E30S13.png",
+      "basis_digest": "sha256-v1:be39e7e3c02848c0ff4d0a6af439f82fac4a950ee9574e70e0a1e3bc9a4e40da"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMTQiXQ": {
+      "artifact_path": "storyboards/scene_E30S14.png",
+      "basis_digest": "sha256-v1:edc317dd0c8846700b35e166e70ceba956a64f762b1333e973ce52663c1fc203"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMTUiXQ": {
+      "artifact_path": "storyboards/scene_E30S15.png",
+      "basis_digest": "sha256-v1:402e6a82878617c281a624f88269731e69a9785f6a26460ebf5737a42714613f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMTYiXQ": {
+      "artifact_path": "storyboards/scene_E30S16.png",
+      "basis_digest": "sha256-v1:3e9cdb92924fd178539d16ada4ea8bf46227443ea89e59831eae2c807b8e269f"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMTciXQ": {
+      "artifact_path": "storyboards/scene_E30S17.png",
+      "basis_digest": "sha256-v1:a26fab40c428dc51b9604d2140ee3416dd4965c8557f2ffda19c4d3ffadf6aaf"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMTgiXQ": {
+      "artifact_path": "storyboards/scene_E30S18.png",
+      "basis_digest": "sha256-v1:b4aee3495eb65ed5270a8b2702e68b45273adaf8c740d0e5bc0bc2c054d74224"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMTkiXQ": {
+      "artifact_path": "storyboards/scene_E30S19.png",
+      "basis_digest": "sha256-v1:559af47e3f99a8a66c07347c5e4a4f23e826025d6a76da59014ea9c76229884d"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMjAiXQ": {
+      "artifact_path": "storyboards/scene_E30S20.png",
+      "basis_digest": "sha256-v1:3c182f7087c40e6f86be8c31f0af19febd0d6923c972f7ac9e201dbf42979e55"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMjEiXQ": {
+      "artifact_path": "storyboards/scene_E30S21.png",
+      "basis_digest": "sha256-v1:b54a11489cf143f4c9c4d2d969e03763f7ad59ab65b57e8c5c0ea969b32485ef"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMjIiXQ": {
+      "artifact_path": "storyboards/scene_E30S22.png",
+      "basis_digest": "sha256-v1:4d68bf4c059292e2228a49a05c6805b71b2ab14db856988753fc23622acf2beb"
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDMwLCJFMzBTMjMiXQ": {
+      "artifact_path": "storyboards/scene_E30S23.png",
+      "basis_digest": "sha256-v1:b2de3ae8cd12f2e6950abc4683ce77234cc937ebd182fc0a84b546ce2ba474a1"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzA0Il0": {
       "artifact_path": "storyboards/scene_E4S04.png",
-      "basis_digest": "sha256-v1:5aee4b5182e3b37217478f083b74ad8be271908d51c9799ebb9d0edd1a636fd1"
+      "basis_digest": "sha256-v1:d09dc0d32e074892d6a5e54b0d0acdd55d171c093b19729f5379a8743a24b85b"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzA1Il0": {
       "artifact_path": "storyboards/scene_E4S05.png",
-      "basis_digest": "sha256-v1:cfc94ef66b2c614c707edffb54d885dbe987abfd5ad5675210914bb31b6d743e"
+      "basis_digest": "sha256-v1:30e54ff2496875671dd3d8e3d7cb0107abce2391781d172476ac2ead729fee47"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzA2Il0": {
       "artifact_path": "storyboards/scene_E4S06.png",
-      "basis_digest": "sha256-v1:b04eafe828eba1d292bf13fb5050016e1bd6f1df1076b93b777f6a22035dc6dc"
+      "basis_digest": "sha256-v1:3df336fdf0906c911305d9d77fe6a3887589c7817e75b88579abfbfb9a060c5b"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzA3Il0": {
       "artifact_path": "storyboards/scene_E4S07.png",
-      "basis_digest": "sha256-v1:328be29b749eed1052ee15d6077f6e48efe115598fdcd074af44328122276740"
+      "basis_digest": "sha256-v1:8837b7bc8a1d7492382ea6da9350a7c087bcdcf5a1851e63eaf7e8f739f0775c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzA4Il0": {
       "artifact_path": "storyboards/scene_E4S08.png",
-      "basis_digest": "sha256-v1:df53a4e62198049b6db94c6d81a25a80126abcd1b66e56d69b1f33bf6e111794"
+      "basis_digest": "sha256-v1:f543740b95e4b4ef15364d2adcf4ae45e0adcd8cbc462c418a498aca7b778ad1"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzA5Il0": {
       "artifact_path": "storyboards/scene_E4S09.png",
-      "basis_digest": "sha256-v1:c930eab41a460518631ea84a200be699a976ec7a1ec4c5f883c55f7748d9a313"
+      "basis_digest": "sha256-v1:c3a68d55adf25d0eaf84b535a9f0877b79c971b44423e6df25a454dd780fbeab"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzAxIl0": {
       "artifact_path": "storyboards/scene_E4S01.png",
-      "basis_digest": "sha256-v1:b46f7f9bd10ab40e33c95ff3622f03a783bb57af081d576669f1c2af3c04628c"
+      "basis_digest": "sha256-v1:db7f4b35c7e4e47d193e0727a20b3c343f7ea1aa3063ff77334043b5b7c8600b"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzAyIl0": {
       "artifact_path": "storyboards/scene_E4S02.png",
-      "basis_digest": "sha256-v1:f97fed95e9a2e353c7a7d0bb52ef8130bb88851466095daed98c5377bf9553da"
+      "basis_digest": "sha256-v1:d847cc90ba944a18e303ba250a2871625c5ff4e91ad8b596af3e821963b40f5e"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzAzIl0": {
       "artifact_path": "storyboards/scene_E4S03.png",
-      "basis_digest": "sha256-v1:40c2f70e646c6f15170402c8748b83c291bfb42077974939d7204114868592ab"
+      "basis_digest": "sha256-v1:7674a3593be8962a715495d3ed73629a97b46b63b66ba0c6f893eb3183073bc0"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzE0Il0": {
       "artifact_path": "storyboards/scene_E4S14.png",
-      "basis_digest": "sha256-v1:c88b2ce4131adf9c9ec0e4188b8028ab27ef6d79236c3295a996ca0ea508ec5c"
+      "basis_digest": "sha256-v1:dcf8e639b6c5dce0d4b312a8b9f1fff40c6077275643b3477529bbefa201f921"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzE1Il0": {
       "artifact_path": "storyboards/scene_E4S15.png",
-      "basis_digest": "sha256-v1:1548e406b38243c5f056ec1de9e78ad5cf6ff270f45a40a94270cde9f1d9fbdf"
+      "basis_digest": "sha256-v1:301b362eb1d95c40fd299f5ff5c0b4a5cfa11978978c4b72ccfd58578ab2a843"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzE2Il0": {
       "artifact_path": "storyboards/scene_E4S16.png",
-      "basis_digest": "sha256-v1:e89e5d08204944ff0a78784aa4f705d02e8e24a22333ca4f732ccfd502a16a7d"
+      "basis_digest": "sha256-v1:50c48d0ea606aea951ac0dbaa0b072561a527082762975fbfb067cebb4a834fb"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzE3Il0": {
       "artifact_path": "storyboards/scene_E4S17.png",
-      "basis_digest": "sha256-v1:5992e8ebfa2485cdc5b37f5857e4c51c682b8226f5c4d117a60ccc1ad3a2e034"
+      "basis_digest": "sha256-v1:7d7b91b957b07d5f824f7938c656732d65e3209b660f8d98bfa82f1d71653649"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzE4Il0": {
       "artifact_path": "storyboards/scene_E4S18.png",
-      "basis_digest": "sha256-v1:c115e8bdc3273ccb47a0586bc5c1a0923747cce4a8fb53ce74e6ade9b2e6c314"
+      "basis_digest": "sha256-v1:a240c8a70c4ebbde9f97f3e952c33775ee85399c53b2a5616450943ec884e06c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzE5Il0": {
       "artifact_path": "storyboards/scene_E4S19.png",
-      "basis_digest": "sha256-v1:a1bb59116801307f5b5e08629b8854fe4c170f6d1136ad065b7a230cc760f7ef"
+      "basis_digest": "sha256-v1:521dde5097d1edcfe773987c7fa77281d76a5b23c886c17e51c09a70a2bb5559"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzEwIl0": {
       "artifact_path": "storyboards/scene_E4S10.png",
-      "basis_digest": "sha256-v1:093f579daa66c8c7127ab5d5442de65c6325da0dccc668b991a6a0bccc1e43e7"
+      "basis_digest": "sha256-v1:ba8060df7ec77efcb5afd53afc7034d44f4b661bcb55760d73d6885faf0d1114"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzExIl0": {
       "artifact_path": "storyboards/scene_E4S11.png",
@@ -518,239 +2562,239 @@
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDQsIkU0UzEzIl0": {
       "artifact_path": "storyboards/scene_E4S13.png",
-      "basis_digest": "sha256-v1:496e2474fc8fcc2aa34e8648072a7dfa9e8c34eeef472ced6da82fcabc02a2d5"
+      "basis_digest": "sha256-v1:8a82eab5601720dd1c6960ee2ae1bf5236568100a05a3c3467675e349b34c575"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzA0Il0": {
       "artifact_path": "storyboards/scene_E5S04.png",
-      "basis_digest": "sha256-v1:6805fb9324beeec504212b365cabae28c8ecbecd9ce4dd67bfaaed5ac4f5d9b6"
+      "basis_digest": "sha256-v1:ba34caec7a90e37269fd7e81db57d634363795c2b08b886ec32fe43f32c3e7d7"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzA1Il0": {
       "artifact_path": "storyboards/scene_E5S05.png",
-      "basis_digest": "sha256-v1:c9d981b2c730cde67522afe4d5b776ff5933440d5c8aeafd7b7b2bdc70032808"
+      "basis_digest": "sha256-v1:c12d9ccc48a9c96dc39e55a6a1a09fdaebdd84797ef2c026502466672118166d"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzA2Il0": {
       "artifact_path": "storyboards/scene_E5S06.png",
-      "basis_digest": "sha256-v1:e949fb33aac85d64f401473dfd8b080e9898e6fa8ae30fc5e8654dfea8d70add"
+      "basis_digest": "sha256-v1:f1f2e6111b23f55d1141b03cac603a301196814c2827c0824df772eedf4bffbf"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzA3Il0": {
       "artifact_path": "storyboards/scene_E5S07.png",
-      "basis_digest": "sha256-v1:5831908078ccc5249d9f92a5ca9e01bed9174184d8c6f0c47a75f54560fc2d93"
+      "basis_digest": "sha256-v1:b1a3490673df2fd53f224f3814a3bd91e41dcbf6b15f37c37317dc4b3ed161df"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzA4Il0": {
       "artifact_path": "storyboards/scene_E5S08.png",
-      "basis_digest": "sha256-v1:adc0dd6dc07da9521063e5fdca3db22d0b77c460f9cbb73767318b34ca31a41d"
+      "basis_digest": "sha256-v1:e35c7519229ab8937bc68b22ee11f61cdb668bf1e9176b0feed01404362cba38"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzA5Il0": {
       "artifact_path": "storyboards/scene_E5S09.png",
-      "basis_digest": "sha256-v1:724166eef67b069ac260141fb2a4694dc88b100b25b20a35cc51d877b0fb60d2"
+      "basis_digest": "sha256-v1:1a64c8f5b306db2c01a3ed27e68044a17be66e41c88525213c34a6496fa3bbae"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzAxIl0": {
       "artifact_path": "storyboards/scene_E5S01.png",
-      "basis_digest": "sha256-v1:f115b2b51663fc4c83c0004a300b41edbf889d00a66240c43dfa56fbb31a0981"
+      "basis_digest": "sha256-v1:b5f114f34cd6982717836171e327b33b5ef775a69914c93f64d019a5bf0c987d"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzAyIl0": {
       "artifact_path": "storyboards/scene_E5S02.png",
-      "basis_digest": "sha256-v1:0247cbf43f3358732addaac36913ad89e1255e97ad458534d35094e05cf4972d"
+      "basis_digest": "sha256-v1:890b267600513588ae3ad21c78754f0f74e2fa4a039905f5fd7a721f60a8f115"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzAzIl0": {
       "artifact_path": "storyboards/scene_E5S03.png",
-      "basis_digest": "sha256-v1:04e099368d65af3641022318152c3e3584d4530e2ef5ebd45cdce259980050a3"
+      "basis_digest": "sha256-v1:29c1585e9b4a5dd83e9d13648c790630f50d035f98c39821528e193342807266"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzE0Il0": {
       "artifact_path": "storyboards/scene_E5S14.png",
-      "basis_digest": "sha256-v1:61b0a2d18a7a4d9e9992ee22029a9885f92a6833a714ce294fac108caef51b0e"
+      "basis_digest": "sha256-v1:6e2d1cff21d6dbe5e2658fb330279a9a69f702118dc29753ac38eec6085bbc41"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzE1Il0": {
       "artifact_path": "storyboards/scene_E5S15.png",
-      "basis_digest": "sha256-v1:22eb7bd398703048837db2a7d9e0e0a5ca41adcb1476c99e2fd0391c87831a36"
+      "basis_digest": "sha256-v1:bfa149263a2d4cff2cc6a53ee6a2f6e38ef21f815037b39dd4dfd530e4df7ec0"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzE2Il0": {
       "artifact_path": "storyboards/scene_E5S16.png",
-      "basis_digest": "sha256-v1:4a4fe1fe6d3e2b57e6931827014d31a0c9d24d59e05f18d74338ca1538b03a8e"
+      "basis_digest": "sha256-v1:8502eb57468102e72e421ec4bcac01e464cdb34804437a8f9f0a16e5e2abf1d1"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzE3Il0": {
       "artifact_path": "storyboards/scene_E5S17.png",
-      "basis_digest": "sha256-v1:5a7a73351b37c166db5643c5e2585fcb2d3342e2f6450ef08dcf973b94e47e35"
+      "basis_digest": "sha256-v1:f2f839fc15e2dd9ea03a47182356f2a91f9729885de0911355e61f8e475ac6ef"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzE4Il0": {
       "artifact_path": "storyboards/scene_E5S18.png",
-      "basis_digest": "sha256-v1:398bdd1d0a7bb3b1dc3d0ef9edd292e27ee299f061e88162c1d5e87f3c539b14"
+      "basis_digest": "sha256-v1:72ebc7dce45373a1bec5c8ece8ac3ec5250891cf6f331f566a22a48783c81758"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzE5Il0": {
       "artifact_path": "storyboards/scene_E5S19.png",
-      "basis_digest": "sha256-v1:55c75229d9bbca74064dd565c0b5b5eaabbac43b57c7a0a53de89f0384560822"
+      "basis_digest": "sha256-v1:3c7d86443326d54ad1cf883eceefd9d82b8b3e378d255068d7cb06a9febbd493"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzEwIl0": {
       "artifact_path": "storyboards/scene_E5S10.png",
-      "basis_digest": "sha256-v1:9a07f6e8417b69600d57db01b30eeec13b158711205ee4d879927b6c440b0a74"
+      "basis_digest": "sha256-v1:eccbe6b6fb3368df17a7f6cb9aa339380a63f9f6b0b92c92bcfe3b5dfbbcebfd"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzExIl0": {
       "artifact_path": "storyboards/scene_E5S11.png",
-      "basis_digest": "sha256-v1:3df5d0782f7311ca7786f162e42182e0c169e4a3813197f60a3b7522755a17dc"
+      "basis_digest": "sha256-v1:bf8d9c7f2cdd1e839a702bc8a6a06a53e1c2a268a615a6784fd02a021bdf50dd"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzEyIl0": {
       "artifact_path": "storyboards/scene_E5S12.png",
-      "basis_digest": "sha256-v1:b8b1284073f9227b3ae73f1c3b77242903ba26f73572b754207c4e157b726f0f"
+      "basis_digest": "sha256-v1:c5e4e0b4cfdf019bd6ac233d5f620ed46922888807c6fd22f5e8188792f1298a"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzEzIl0": {
       "artifact_path": "storyboards/scene_E5S13.png",
-      "basis_digest": "sha256-v1:48c87b745e20a4b10999635c4cd858c7963972139de386b043009ba9926bc101"
+      "basis_digest": "sha256-v1:17f081b0312797f64ccc67c440268c31de74649ffaf8c7af0c22113d48bb24ea"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzI0Il0": {
       "artifact_path": "storyboards/scene_E5S24.png",
-      "basis_digest": "sha256-v1:2dfeffd4b6c477906d101efd9225c637f0df7b5e1e36e69c6068d1d271bdeee8"
+      "basis_digest": "sha256-v1:b5fd9dddd7603c3d2b7503d69aa9f9385354480de8615dfe91a790d404b1fb83"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzIwIl0": {
       "artifact_path": "storyboards/scene_E5S20.png",
-      "basis_digest": "sha256-v1:68aa91746b945f5d3c370f03cb77e9f7c939952b1918f72d3d991c67f9687b55"
+      "basis_digest": "sha256-v1:d26b98c24ce9b6daa8bcdd354d72f0921ebb487c6e9f16a7cd2af3276b5ade09"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzIxIl0": {
       "artifact_path": "storyboards/scene_E5S21.png",
-      "basis_digest": "sha256-v1:58af9f2ca0c0cc934a303c26e5d7f3dd52a7f186c4b474162e09cd9eb9f8a728"
+      "basis_digest": "sha256-v1:18dc6bf172c8c34f59b250108d54b5b86a560d9942ddd8ad7f10dbec04367718"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzIyIl0": {
       "artifact_path": "storyboards/scene_E5S22.png",
-      "basis_digest": "sha256-v1:ef824769bd2129331886f21c25a605da4e4dd0bf77cfa406db0f25b5d17df8aa"
+      "basis_digest": "sha256-v1:0d3b28043c49a48cfcbd42168f97dae0a8e077c0f9422ee33d3b6f70336c4d73"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDUsIkU1UzIzIl0": {
       "artifact_path": "storyboards/scene_E5S23.png",
-      "basis_digest": "sha256-v1:3cbcc6fcc62b264099847c7587b12122f34ea7d9a730e12f88ca148b13f5c223"
+      "basis_digest": "sha256-v1:d18ba10d0b537a92772a8742205f7a57cdf490b8a915e186110c37065268e4c5"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzA0Il0": {
       "artifact_path": "storyboards/scene_E6S04.png",
-      "basis_digest": "sha256-v1:07be3baf23b1813acf53892ef5ffdea4a97ec0eb0be9d512b591e6faac7f70fc"
+      "basis_digest": "sha256-v1:e722ae505d490d11babe52dcd9c9f8487985c59ea8fc541919c8c63fd1bfd868"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzA1Il0": {
       "artifact_path": "storyboards/scene_E6S05.png",
-      "basis_digest": "sha256-v1:aab15d84d7cb72e2a03301aba2ca076d1b27084d9424f12895087f7281f84556"
+      "basis_digest": "sha256-v1:7455f1a593f606b2ee2bc997d3c70e64d830d5a2fcd8ce582c9463d3a3fb040c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzA2Il0": {
       "artifact_path": "storyboards/scene_E6S06.png",
-      "basis_digest": "sha256-v1:4f65f4055fe4fccb01dd9f073719c419a0044c581df4070866eed0025dd5fe33"
+      "basis_digest": "sha256-v1:d7d06e635a62db770b6832e22a313f3f380f5273e97e0cea69616a16ee223cac"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzA3Il0": {
       "artifact_path": "storyboards/scene_E6S07.png",
-      "basis_digest": "sha256-v1:da9b6dc78532766cca414dd314782d16d7dfea49d0ef28ba159d0d707a70d0ed"
+      "basis_digest": "sha256-v1:4d22f2d9b74637146ddd84240454b2fbb279d06f4d9f4b32fa9aef618c30c62a"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzA4Il0": {
       "artifact_path": "storyboards/scene_E6S08.png",
-      "basis_digest": "sha256-v1:633989e2f12d9ade8ccbb669bf658254c434a65009363d18bc24dc0fee1dc143"
+      "basis_digest": "sha256-v1:44a0ca28c30ed64558e14f1ce2314722e9d1b459421fd2b04e4b367c4d722156"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzA5Il0": {
       "artifact_path": "storyboards/scene_E6S09.png",
-      "basis_digest": "sha256-v1:0808c50f8446d2e0b89d7ad8e0e9ca325cda27b6eed33d8e727d3d64789746c0"
+      "basis_digest": "sha256-v1:a6abb7e64d218595b39b65c361597319a0eeb69eb7cac36ee38473b71f4c8c0e"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzAxIl0": {
       "artifact_path": "storyboards/scene_E6S01.png",
-      "basis_digest": "sha256-v1:4a6b8c10b3c5076d2cba0664c2d79c4e8c60cdd38875557ab3c7a1e6a1e59d4a"
+      "basis_digest": "sha256-v1:47c7297e6d820850c01b17833748d86be0ad989d1368cdbdd353347a89b58449"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzAyIl0": {
       "artifact_path": "storyboards/scene_E6S02.png",
-      "basis_digest": "sha256-v1:e36f96bbaa8ea44f597753bbd3f674602bc4924e251b52ba43e47e712521c44e"
+      "basis_digest": "sha256-v1:0e9a34427936ff8ba8c01de01ad1111216480518cb5d170361c169cb119924e7"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzAzIl0": {
       "artifact_path": "storyboards/scene_E6S03.png",
-      "basis_digest": "sha256-v1:94d144395333cc29fcf843de27e85ac4dfb7f4425e39c587d5ead045ba120b6a"
+      "basis_digest": "sha256-v1:3ac1406381f44c9cb558fafdb2b5c1d43e6d55dfcbd7a3924cadc4d72c893209"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzE0Il0": {
       "artifact_path": "storyboards/scene_E6S14.png",
-      "basis_digest": "sha256-v1:bdd5c410e4777ffc796190661e206541df7ab0bfccc6af2cc9aff0fabbf56e32"
+      "basis_digest": "sha256-v1:4105398cbe7e0a3ba1ce9593858af5ca82eb672be769f40a6f881e25bdb84fa3"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzE1Il0": {
       "artifact_path": "storyboards/scene_E6S15.png",
-      "basis_digest": "sha256-v1:df406b7aac3122e4c556780a282bc0a0058d383a34a8482eeb0d686057b76a86"
+      "basis_digest": "sha256-v1:55f43ba6dc84c5487055820824e6de2bca47b0f398c7f89bc3febbc35c19ecce"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzE2Il0": {
       "artifact_path": "storyboards/scene_E6S16.png",
-      "basis_digest": "sha256-v1:2d68b74894932d477c700475f8f04cbd59bc9ea6173686ffe747bf61864bd4b7"
+      "basis_digest": "sha256-v1:b4eab0dd88a70b9661f92e6108746c199960323f2e5f37367209d07032d92fb8"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzE3Il0": {
       "artifact_path": "storyboards/scene_E6S17.png",
-      "basis_digest": "sha256-v1:e2004ca107533d8940f5b4bbbde9b89ef66636ad4efa2d0bd7924e028892e01e"
+      "basis_digest": "sha256-v1:95a9f99fa226cc2c66424e8580098e59109323e68a0e52f4013d189325824b9e"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzE4Il0": {
       "artifact_path": "storyboards/scene_E6S18.png",
-      "basis_digest": "sha256-v1:0eee545aaf4b8496966564bd3698a5c751cb89329d6a88af6acd921621863756"
+      "basis_digest": "sha256-v1:f03543fa908063700b7eafe1be5d76c68718366523d45c10968c836dd0e449d3"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzE5Il0": {
       "artifact_path": "storyboards/scene_E6S19.png",
-      "basis_digest": "sha256-v1:88a5eaeb3dd9bbbb0f55802d1292a42d0159267ae1398c7b87ed55c56b6b8721"
+      "basis_digest": "sha256-v1:423140e8cf1ab2a8e71fa4dbfb27a2238871bcfa4fa93a23532fcb3d4df88a6c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzEwIl0": {
       "artifact_path": "storyboards/scene_E6S10.png",
-      "basis_digest": "sha256-v1:313dc6772528d76032ce81e958b3001eb2984a9088517d63e5975e6eddfa37f4"
+      "basis_digest": "sha256-v1:035caeb52eb831c52686fc2f6babf18f443b9b944fdb067f5375ef69528a1b23"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzExIl0": {
       "artifact_path": "storyboards/scene_E6S11.png",
-      "basis_digest": "sha256-v1:7fc3282903008ae1aca50cc426077b94410c7103ee55291495401a8fc4be39a6"
+      "basis_digest": "sha256-v1:0e862e7e864e903354a04274f02f8965bbabc6a09cbd23f5c273008b14ebdce7"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzEyIl0": {
       "artifact_path": "storyboards/scene_E6S12.png",
-      "basis_digest": "sha256-v1:25dc1c4e02802ec6685d04e5b7b5beef197a0584c22b1c868ae0a33f457c95bd"
+      "basis_digest": "sha256-v1:6229613d88a0c67af449f9bbdf3827669b45698128d78398e5c3314a46ffd7da"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzEzIl0": {
       "artifact_path": "storyboards/scene_E6S13.png",
-      "basis_digest": "sha256-v1:906ade0c894c53e5d279508161328fb6b5b318a69585f17e93d287f20538f8d6"
+      "basis_digest": "sha256-v1:2eb82ba902403c6bb1cd965817aecbe1b9051d8ba531682112437b9bfa62b07d"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzI0Il0": {
       "artifact_path": "storyboards/scene_E6S24.png",
-      "basis_digest": "sha256-v1:8312753dcbcd1df8e1bef16a90b33094ba54c50f3d6cf8d374d823827d108540"
+      "basis_digest": "sha256-v1:167d2d99fdd2aaa59c5e6197e4bc773431acd81095ec6f30540cd7e084bffb7f"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzIwIl0": {
       "artifact_path": "storyboards/scene_E6S20.png",
-      "basis_digest": "sha256-v1:d2aede464ea6a0702f7b41d7cb8dea99cb8ef4dda117fc74ddbb5fa3c9be5cdf"
+      "basis_digest": "sha256-v1:038623bfb1fc289e082a873a789f44179e544046e6869aee1f635503e8ee9401"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzIxIl0": {
       "artifact_path": "storyboards/scene_E6S21.png",
-      "basis_digest": "sha256-v1:befd15507879cd8d99004ef55d260a2e8586127445d6ee28d59b4af16b8b5304"
+      "basis_digest": "sha256-v1:5df44e474b807b60aac112e68a4927bb7eefcc99cf6ef3f253386728772d520d"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzIyIl0": {
       "artifact_path": "storyboards/scene_E6S22.png",
-      "basis_digest": "sha256-v1:d62491872dba7c16993d3de4a361de25f838a595214138d024654c82b9ed72ed"
+      "basis_digest": "sha256-v1:803682043e5ab81da82791823ee227b9f6d3a50ce86249e4a0b4204a44fd5842"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDYsIkU2UzIzIl0": {
       "artifact_path": "storyboards/scene_E6S23.png",
-      "basis_digest": "sha256-v1:945c20aca16da93ebbc66b2a15757941aa1506ec2d9e3f8ae444d43193b853a5"
+      "basis_digest": "sha256-v1:114cd23be3570fcc3cf6860fc628c82cee0b19cef78eb86be15338c3a5a02725"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzA0Il0": {
       "artifact_path": "storyboards/scene_E7S04.png",
-      "basis_digest": "sha256-v1:97b1aafc2841dfbee92d063cdc268ee20ac85c6d50e8cd32953e8238ce5e6805"
+      "basis_digest": "sha256-v1:5d0543f7f6f1c0a50b58b843ff0cfa46168bc38f1b8cdfe4f619dd7db4181418"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzA1Il0": {
       "artifact_path": "storyboards/scene_E7S05.png",
-      "basis_digest": "sha256-v1:1edf99a4be32847be3c305650b66de4890db1332636077b6a8e15ed0475a11ff"
+      "basis_digest": "sha256-v1:c50b1739b172717ab2c13c06af8894f429ab264cd06b4ef5582a973e4f03dbf4"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzA2Il0": {
       "artifact_path": "storyboards/scene_E7S06.png",
-      "basis_digest": "sha256-v1:82ada811662e3ee997589d54e24dfd81c2cb73802ea9e1f2d9900521d33eaf0b"
+      "basis_digest": "sha256-v1:e05e341c105d72be49510b88717dbfb488ad96c6b726e8fa9a979c345ec65017"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzA3Il0": {
       "artifact_path": "storyboards/scene_E7S07.png",
-      "basis_digest": "sha256-v1:48c28bc6c57e02a8e43d00d170949faae3441d7db988e76930d7d28e6af7152a"
+      "basis_digest": "sha256-v1:10f6a3eaa3c4312a8fb6cb69b3bc17da2daa9f568b9f303153470171e1def63d"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzA4Il0": {
       "artifact_path": "storyboards/scene_E7S08.png",
-      "basis_digest": "sha256-v1:cde3724a6bcaa544e28de1e39a2fc6b9ac5a4d45c72872d37dfb9c201ae62beb"
+      "basis_digest": "sha256-v1:8d1622062c2ec79613d7859d5d39cfb19cdb9053a30fb92ae7b0278256947400"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzA5Il0": {
       "artifact_path": "storyboards/scene_E7S09.png",
-      "basis_digest": "sha256-v1:c8afea401154b1a70cd16df12cc825579e30151ccf3660f378b631ab5d4c543c"
+      "basis_digest": "sha256-v1:b948221a2202c021d722e2e36c776d1dd4d52bb3434ab45136648c960a926e0a"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzAxIl0": {
       "artifact_path": "storyboards/scene_E7S01.png",
-      "basis_digest": "sha256-v1:250f82c4754747be51fa1e36c36f6de31b9fcfc4b3988b5292676f42d8ecab2c"
+      "basis_digest": "sha256-v1:3c09f2193511b87785837a68be42714487829118e00ef37e834adf3cccf98813"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzAyIl0": {
       "artifact_path": "storyboards/scene_E7S02.png",
-      "basis_digest": "sha256-v1:8b082f8f5150855321a7700c4f8711613f79e33dc36a713e2e3992fd135e7445"
+      "basis_digest": "sha256-v1:bb1271eb00d4d9551165df378d1a25208afc0b7c82e83a3f4545f87c6ff6b44b"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzAzIl0": {
       "artifact_path": "storyboards/scene_E7S03.png",
-      "basis_digest": "sha256-v1:216693c6883e6b1f97af173a57d39270f4ec590e19379e1379c3d9b6a32070b6"
+      "basis_digest": "sha256-v1:c7047f66cc80ebc57a322dcf70970f604d6c91333ed37d0aa0534825b3c9b1db"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzE0Il0": {
       "artifact_path": "storyboards/scene_E7S14.png",
-      "basis_digest": "sha256-v1:356010a14306a6982e2d8155ba7344f30c36ca760e2aa52a5ba54fac71005e50"
+      "basis_digest": "sha256-v1:93402999f91d37521fb4f3fa26a54015ec5b5c0692a2e260185c4a8ab6c45f1f"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzE1Il0": {
       "artifact_path": "storyboards/scene_E7S15.png",
@@ -774,19 +2818,19 @@
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzEwIl0": {
       "artifact_path": "storyboards/scene_E7S10.png",
-      "basis_digest": "sha256-v1:29a2433860c2c3962e6a38047e446843f12ed2640cccdebeb936988a03b2c859"
+      "basis_digest": "sha256-v1:14f02413f45c4abd12b9d57f5889849043f322c6c0e1e5e8eeebc06bf5ac03b8"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzExIl0": {
       "artifact_path": "storyboards/scene_E7S11.png",
-      "basis_digest": "sha256-v1:81d31126848f10d9bdefc48956b0e6f55c6f94d3a793d01998b87f8c97f9b0a6"
+      "basis_digest": "sha256-v1:e03e3861193090a6032b58e25b95d6c165a5a5225523c7db37ef26a036860d94"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzEyIl0": {
       "artifact_path": "storyboards/scene_E7S12.png",
-      "basis_digest": "sha256-v1:d8eef30da66c4ab5eed0920f930c877f1b94681747440f3c3dc5d368864751ee"
+      "basis_digest": "sha256-v1:380ac2e9e91b30266cf24ec151781b53307039d953effb76f3b5fe44025396f6"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzEzIl0": {
       "artifact_path": "storyboards/scene_E7S13.png",
-      "basis_digest": "sha256-v1:2ef54f566432203ccac3dd4a26182473b270c701529c3d5b2cd6cd1d0e4f5dda"
+      "basis_digest": "sha256-v1:0c545b02abbabe41fb084c02373083c94b637491a8d4d7d183ca1cc80bc8e7ae"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzI0Il0": {
       "artifact_path": "storyboards/scene_E7S24.png",
@@ -798,131 +2842,131 @@
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzIwIl0": {
       "artifact_path": "storyboards/scene_E7S20.png",
-      "basis_digest": "sha256-v1:79b24975a8aa8f45cc10215fc03433464a3450d4683fb0cee803e005847390d2"
+      "basis_digest": "sha256-v1:45aec66ff22dd1095bba9900e6fe962a130459095c2cb3547155a2c6aca25566"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzIxIl0": {
       "artifact_path": "storyboards/scene_E7S21.png",
-      "basis_digest": "sha256-v1:7eb982ecf58a98f5fcc69e053994b4ad0a9a99c586b3b7a0100b3168deacae9c"
+      "basis_digest": "sha256-v1:5fadf17c92afcc12523ef5718abbb992c31c9ae253012e7321b835a51cb99cda"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzIyIl0": {
       "artifact_path": "storyboards/scene_E7S22.png",
-      "basis_digest": "sha256-v1:0ae80d26d03f000f8a6f8b0b6bb4e5cf7356b29f6b3ab1e2744167ddaed93c7f"
+      "basis_digest": "sha256-v1:ac667f99ea39b07ff8edc302f35bd1cdc7224ff75b09bea1cfcad8b657c19bc1"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDcsIkU3UzIzIl0": {
       "artifact_path": "storyboards/scene_E7S23.png",
-      "basis_digest": "sha256-v1:7d6af570ec0ed235c7b4b1c13f72abc795fa794ff52e63c585e39dec7d9310d1"
+      "basis_digest": "sha256-v1:c7f52d87c68aece7ec58736b8133ea7b2b5fe3af2bdf0aaac659bb26bf393c7a"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzA0Il0": {
       "artifact_path": "storyboards/scene_E8S04.png",
-      "basis_digest": "sha256-v1:1b05e6436748ad089f09eed64658b985fc20f96e1d4963c92932ee04b6ab040d"
+      "basis_digest": "sha256-v1:4adbbd7fdee5de283b2c142c1a118db7df80faa4c0842efdcac0002c040b851b"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzA1Il0": {
       "artifact_path": "storyboards/scene_E8S05.png",
-      "basis_digest": "sha256-v1:134d70351c7309f013870fb95924d6468d216b0c2f4945dec21390314305bf80"
+      "basis_digest": "sha256-v1:37545d5b99f28ca97192cf4a4b4d2bc74a08275c48b4ad22bb7712f3c2129d65"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzA2Il0": {
       "artifact_path": "storyboards/scene_E8S06.png",
-      "basis_digest": "sha256-v1:d95a8cecbeb8f0a9f5dea60f09206ce396d3be9e57cdafcc714a6c7f860f57e3"
+      "basis_digest": "sha256-v1:1069d70f6bcec8b589d2b8b3c48a3276e109c39a7661d4bf6272037ab9d27c7c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzA3Il0": {
       "artifact_path": "storyboards/scene_E8S07.png",
-      "basis_digest": "sha256-v1:3d80c9ad1356734d048121326e68e8b365f18ce0ab60cc7491d79d613d2951ce"
+      "basis_digest": "sha256-v1:ccf89d05e01155987a5363f0485b10b8881572503e082c19aac5ae580eff517a"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzA4Il0": {
       "artifact_path": "storyboards/scene_E8S08.png",
-      "basis_digest": "sha256-v1:7b738032dddd676a918a67c8e33df3f97e5934d13857704b84c6179b9bce1ab7"
+      "basis_digest": "sha256-v1:13ac49da2effe3c7f3665b074119887b8106c6fe3d815722b57792b52e3a6cde"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzA5Il0": {
       "artifact_path": "storyboards/scene_E8S09.png",
-      "basis_digest": "sha256-v1:e7562ef5dfb72011a2f9c6a8e5a6a4231d5c73334502d6350a7d42de049a51db"
+      "basis_digest": "sha256-v1:8fc9c030335b4b4c85783794300397146a4a0e2b82065644ace95892e67e7ca8"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzAxIl0": {
       "artifact_path": "storyboards/scene_E8S01.png",
-      "basis_digest": "sha256-v1:a84f04c74121b2acf80e656a865cc29d8f7951f79db3d3cd6b1c289030e92348"
+      "basis_digest": "sha256-v1:0eff59be38a09fd4001a279cd3e07e4223894b315f312111d3f0ce08a7f852bd"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzAyIl0": {
       "artifact_path": "storyboards/scene_E8S02.png",
-      "basis_digest": "sha256-v1:c7de5a2357f99be7c8a72a6f5960c156290eeaa7167749905ffcdf78a9b9fb25"
+      "basis_digest": "sha256-v1:b2cfbe9905fb4aaa7333717929b917973a49cdf3bdfe98cc0662d1609ca35999"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzAzIl0": {
       "artifact_path": "storyboards/scene_E8S03.png",
-      "basis_digest": "sha256-v1:9fb679b3228e0a7f3cd2e185ae335ad24cb0cee34701929dc0ab5b4158af0fc2"
+      "basis_digest": "sha256-v1:d9998e400621d04dd7a7aeafa7ed402e3817c04bc792611496994441b475e2f8"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzE0Il0": {
       "artifact_path": "storyboards/scene_E8S14.png",
-      "basis_digest": "sha256-v1:e1ac76de08a025b28cd19e59608061d575efee937416e1eaea42c10327b60104"
+      "basis_digest": "sha256-v1:046d5fe7544be9a45dec2774f421a9755ac25d6dbcd403d08e71042c4466e307"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzE1Il0": {
       "artifact_path": "storyboards/scene_E8S15.png",
-      "basis_digest": "sha256-v1:2c957ae4ce44c2bc2310fa96c78832c4069f04541cdfbabc3a2f18eac6660337"
+      "basis_digest": "sha256-v1:4dc5221a9e6c1b7e92341a1a9ae4a5a7496a1e89836ef9533f6102dba50a7a4d"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzE2Il0": {
       "artifact_path": "storyboards/scene_E8S16.png",
-      "basis_digest": "sha256-v1:b5e7536dce44fb89db8bbb664deeee23080915bdf5c489745ae2b6a0c5166c07"
+      "basis_digest": "sha256-v1:1a256b7c533573727973388625d8a972a104434e32d1be16f3abde49c7b13af4"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzE3Il0": {
       "artifact_path": "storyboards/scene_E8S17.png",
-      "basis_digest": "sha256-v1:05f7523c00ecc4f6ec1eaba6bb31aa8e97bdf936869453f1a3c410f952f9d950"
+      "basis_digest": "sha256-v1:62d53d2ce3e46712120a1534d40d23f11921dd44ea47ac200149ef591de41ba5"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzE4Il0": {
       "artifact_path": "storyboards/scene_E8S18.png",
-      "basis_digest": "sha256-v1:ff7f560e84e0767fb56bb3f696c302f81b64d75a52f302e419322fd7d9aa7432"
+      "basis_digest": "sha256-v1:a33ed0631df37368963c0ea78b7c3d4a37b02889b953352e34ab6905b484d7e9"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzE5Il0": {
       "artifact_path": "storyboards/scene_E8S19.png",
-      "basis_digest": "sha256-v1:efbf8c801ff8d75a0d994fa2177d70b03287fca07052cc81d8d920caafb31b34"
+      "basis_digest": "sha256-v1:6026740c345e7ca1df339812aaee25989a6b651a2d6271960dffa3f813c8d07c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzEwIl0": {
       "artifact_path": "storyboards/scene_E8S10.png",
-      "basis_digest": "sha256-v1:dfae6d697f3b89f492b52a23beca02c40fa1e7a05ffbcbbaece0893efb535114"
+      "basis_digest": "sha256-v1:ed9101fa3c7089f5d1d82b7bfe3cb97e4f5f7fbdcd6a1372a65f97dc77d689d2"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzExIl0": {
       "artifact_path": "storyboards/scene_E8S11.png",
-      "basis_digest": "sha256-v1:d1d4dbd3da923e674252697dc95bf96e28466369800640349b8fe04cc9fbd0df"
+      "basis_digest": "sha256-v1:de27faec77d1645bdaf0ae2787351efc61272aedb01517f62a4f5e4323e55d18"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzEyIl0": {
       "artifact_path": "storyboards/scene_E8S12.png",
-      "basis_digest": "sha256-v1:a5e3c349f08f411652937adef6918d30fdf87376aeaac6383da5dace9d482189"
+      "basis_digest": "sha256-v1:6dbbfb3b9e1be351857e8741686ddd16552f9775858dade0f98e83af88c5ba54"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzEzIl0": {
       "artifact_path": "storyboards/scene_E8S13.png",
-      "basis_digest": "sha256-v1:0ac1497bcf6f19df1bcf874b8b86796b01de632ee13581b282a7aecd6435def8"
+      "basis_digest": "sha256-v1:248c7c007d2b4ba96f0e57fcf38032ac98ad39f1bb3edc01ff67010edfcfe3cc"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzI0Il0": {
       "artifact_path": "storyboards/scene_E8S24.png",
-      "basis_digest": "sha256-v1:b5507ac0d77395db4e30f37cea479f3877a08535edd117ad08359488e633be83"
+      "basis_digest": "sha256-v1:8ee114bee217f6f1d8d3cc95a9c0977786b06bf1d59f9a4d474a2a99cf41106e"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzI1Il0": {
       "artifact_path": "storyboards/scene_E8S25.png",
-      "basis_digest": "sha256-v1:73223edd3a7220cb2cd18fea0064975caaff036730cca4b81f3f9e7d09abb8f4"
+      "basis_digest": "sha256-v1:123767fb20b11da83c08467f8793308943232af875c7278f368fa27bb852f9ad"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzI2Il0": {
       "artifact_path": "storyboards/scene_E8S26.png",
-      "basis_digest": "sha256-v1:4eb7bceaaa80df7279ba69561e6953919c6b92424d2ba9a1f8d1f766e94b1ed9"
+      "basis_digest": "sha256-v1:cd3ccc07d77ce9f0905d807c614f0bb50b22c35a2a92288988cab9941df2b41c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzIwIl0": {
       "artifact_path": "storyboards/scene_E8S20.png",
-      "basis_digest": "sha256-v1:471c09dc4f5cfc41111c35a446ab2459bd4471f8e26161ad54beda3f9b1b1eff"
+      "basis_digest": "sha256-v1:24bbc109092dee27f22bf63558dfb6055310fd21bcd44047aa1f67b7a403fc8c"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzIxIl0": {
       "artifact_path": "storyboards/scene_E8S21.png",
-      "basis_digest": "sha256-v1:a22ed84a9f365c8047f4fd1d46535e0dadf0948379a4d66fddd54f0d3a56be11"
+      "basis_digest": "sha256-v1:4f4ccbb5a223e1319bc6e71235438a9c13bf039ee8a104c6daf94a5f89215d25"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzIyIl0": {
       "artifact_path": "storyboards/scene_E8S22.png",
-      "basis_digest": "sha256-v1:a11a45c317bc61b67796045000c8d37ab07f13d40163d0ff147a16a4517a3ec1"
+      "basis_digest": "sha256-v1:8112e1abcbe5d0831bc0225c6300e5391f8f658b7a826adf09644d7939e4fed2"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDgsIkU4UzIzIl0": {
       "artifact_path": "storyboards/scene_E8S23.png",
-      "basis_digest": "sha256-v1:ea56a1feac855f313a59150fd05f8c8446bcaec4ddde28210753a72cdc4804a8"
+      "basis_digest": "sha256-v1:7ee2ec7bf421f34e2ffef76d527d06ae9fc03cebb3697e4a81509f9447977494"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzA0Il0": {
       "artifact_path": "storyboards/scene_E9S04.png",
-      "basis_digest": "sha256-v1:3c958bdec951425b4d82607c8d0c829c2c06843a0c1df988e302c014a2c08800"
+      "basis_digest": "sha256-v1:1ad6f3be7fc24161e2ea12da97a78ae09be9de10dbf73bc56ba7696598b8b147"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzA1Il0": {
       "artifact_path": "storyboards/scene_E9S05.png",
-      "basis_digest": "sha256-v1:45edb187f3ea393327a7c5c6121af990dc82828486d3dbc9dfb8be844a754d1d"
+      "basis_digest": "sha256-v1:df7af084bd5fd4af1ebbcfa1959529773d3f5491e0eabb544202d9fa01690a78"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzA2Il0": {
       "artifact_path": "storyboards/scene_E9S06.png",
@@ -942,39 +2986,39 @@
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzAxIl0": {
       "artifact_path": "storyboards/scene_E9S01.png",
-      "basis_digest": "sha256-v1:eee2f75cdadbabd4747ebea35ffbb9cdb8577a10cee7cd76825598c69174ad3a"
+      "basis_digest": "sha256-v1:1d819a0270629a413b9b0a4a4de0133187e5c6bafd1e77542a6074a50e9b3ef9"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzAyIl0": {
       "artifact_path": "storyboards/scene_E9S02.png",
-      "basis_digest": "sha256-v1:1b1c4ace761be4530b27a5f4dd426d59701fce2446e1a9689ca09189c364d9b3"
+      "basis_digest": "sha256-v1:d84776e6fca0d2a067213a4de5fab225396db581af925b6b03f89fc544fe5814"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzAzIl0": {
       "artifact_path": "storyboards/scene_E9S03.png",
-      "basis_digest": "sha256-v1:8ece6849c3adee67c998aa6ea93e72c0f27688e5a88128d1f85107987dda5795"
+      "basis_digest": "sha256-v1:6e6ec111cc37c9eb98851fc130d5f1612c978e370d2b4da57e688e402c8b6961"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzE0Il0": {
       "artifact_path": "storyboards/scene_E9S14.png",
-      "basis_digest": "sha256-v1:e075aaf22ad47648c1b85e80d4652dad45f59f97d477d3d8c4482adab9b86a34"
+      "basis_digest": "sha256-v1:d21c93b4f3b575e5e887d74bb24009672aee3c297cc99f51c597a52857f71c02"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzE1Il0": {
       "artifact_path": "storyboards/scene_E9S15.png",
-      "basis_digest": "sha256-v1:06e2dd1561cddd8d5de82bc47d57eb74343be614f277ee46381a76d7a36272b4"
+      "basis_digest": "sha256-v1:13205d54b8b87e0fdd09ea1f6ab4394ad0cc16c0d67ec514738969e7443dbbce"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzE2Il0": {
       "artifact_path": "storyboards/scene_E9S16.png",
-      "basis_digest": "sha256-v1:f1e6a1544f2839b87c0f4d281c285a03b9aaae8c6cc4e5c42ce91dd83fc65bc9"
+      "basis_digest": "sha256-v1:3650b5573eb92114659457b10f1a9c04b8e5b3bd1a651cd5a5fcc8c0a028cba0"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzE3Il0": {
       "artifact_path": "storyboards/scene_E9S17.png",
-      "basis_digest": "sha256-v1:91753af87c3a12fe29746e74ff80cba4cfa3abec8d7e1f3cfefe2ea44633f958"
+      "basis_digest": "sha256-v1:5164c314c5e261caf6dec2bf7b8a1e31319659af33f9d7b0b9d819ceae9e19d6"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzE4Il0": {
       "artifact_path": "storyboards/scene_E9S18.png",
-      "basis_digest": "sha256-v1:b2bde682f601b3d261fd5b79c2834e1de7f9bdf8ad6657e0dbdfe8f98358acd8"
+      "basis_digest": "sha256-v1:71accf11d1326634cf1cec830fbc98f065f880edf4bc0e6b1bd465b282cc7818"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzE5Il0": {
       "artifact_path": "storyboards/scene_E9S19.png",
-      "basis_digest": "sha256-v1:9d44c9f26ca32598cc68d3af879a488931d0c3384b0eddf0adebf629ac5ef3bc"
+      "basis_digest": "sha256-v1:c860d121818460f6b6d3e4d1a8637154dc85e629184d3a777df2e38a2f9655e6"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzEwIl0": {
       "artifact_path": "storyboards/scene_E9S10.png",
@@ -990,35 +3034,35 @@
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzEzIl0": {
       "artifact_path": "storyboards/scene_E9S13.png",
-      "basis_digest": "sha256-v1:e54e49225e925be23167466718f6ac62d633310cedafcbc92067972666c10418"
+      "basis_digest": "sha256-v1:7f9247e01803a54459074e98e0c3f09f24b64de21ccfa625a286315ac6fb8892"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzI0Il0": {
       "artifact_path": "storyboards/scene_E9S24.png",
-      "basis_digest": "sha256-v1:29121a9e92461557106172e3f442037724156283997944c01fa786248ceaed00"
+      "basis_digest": "sha256-v1:3dcad66374f02523cdc38a6d009c0c98c8bba8952af96d731858b8d17deef189"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzI1Il0": {
       "artifact_path": "storyboards/scene_E9S25.png",
-      "basis_digest": "sha256-v1:74616a808d075bdcc091f11ae6fab85d48cee9a173bb4b45a314b9c6e1a9bf19"
+      "basis_digest": "sha256-v1:f0177f33578c8b618cc1bb00bdd2d3fd5b2cf8d74476f8821ae5d4831d06185d"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzI2Il0": {
       "artifact_path": "storyboards/scene_E9S26.png",
-      "basis_digest": "sha256-v1:779e3618633ffaf20e10ef56db98de65828d6851a14ba1e7de9cebfff6cc2119"
+      "basis_digest": "sha256-v1:f1e21033d94fab9ab2eb99e5f8671b581f5149a8de3259afb0a39c5225614c14"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzIwIl0": {
       "artifact_path": "storyboards/scene_E9S20.png",
-      "basis_digest": "sha256-v1:47882c3d8121176a8085cf193f017f1e5cc44d9d3b38dbe211e7c2db673c73f9"
+      "basis_digest": "sha256-v1:64883967060a9e30bdad8dbf6150b5203cec35e829b810a14b9d890fb170cb74"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzIxIl0": {
       "artifact_path": "storyboards/scene_E9S21.png",
-      "basis_digest": "sha256-v1:9c7862ab183c740a74ac2a25f002e69ee90c6c7e0f3f83adb1fe4e1cbc43f5a9"
+      "basis_digest": "sha256-v1:7ab9daf54349d4cdb499741d6ed97372cd4d05e7293b9caf508818923d65655f"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzIyIl0": {
       "artifact_path": "storyboards/scene_E9S22.png",
-      "basis_digest": "sha256-v1:c8fa73fc487f784ad2d7d78dfa6f17cf188285ab39db1f6cfb326b4f8fa7bc8d"
+      "basis_digest": "sha256-v1:9de69c45a5c1eee634a9013fab559bab214341cf72cb1400ffef06885457327d"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDksIkU5UzIzIl0": {
       "artifact_path": "storyboards/scene_E9S23.png",
-      "basis_digest": "sha256-v1:705498b9b809432f25ce7da725c89574d6cc39e8d4ea825df491a93b61106227"
+      "basis_digest": "sha256-v1:2d6df036084c180acb403669d27c07c128434cdaca00997de112538524c7433f"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXNjcmlwdCIsM10": {
       "artifact_path": "scripts/episode_3.json",

@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:37.802845+00:00",
-    "updated_at": "2026-12-28T03:39:37.802845+00:00",
+    "updated_at": "2026-12-29T09:28:50.254210+00:00",
     "revision_source_digest": "5a467af0dd04887f989ee59e5419bc232dd7c5cfc4bbc5c7f272fffdbaa6813d",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -35,6 +35,9 @@
       "source_anchor": {
         "start": 67,
         "end": 109
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S01.png"
       }
     },
     {
@@ -63,6 +66,9 @@
       "source_anchor": {
         "start": 110,
         "end": 134
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S02.png"
       }
     },
     {
@@ -85,6 +91,9 @@
       "source_anchor": {
         "start": 155,
         "end": 180
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S03.png"
       }
     },
     {
@@ -113,6 +122,9 @@
       "source_anchor": {
         "start": 181,
         "end": 196
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S04.png"
       }
     },
     {
@@ -142,6 +154,9 @@
       "source_anchor": {
         "start": 197,
         "end": 221
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S05.png"
       }
     },
     {
@@ -170,6 +185,9 @@
       "source_anchor": {
         "start": 222,
         "end": 252
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S06.png"
       }
     },
     {
@@ -192,6 +210,9 @@
       "source_anchor": {
         "start": 253,
         "end": 277
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S07.png"
       }
     },
     {
@@ -214,6 +235,9 @@
       "source_anchor": {
         "start": 253,
         "end": 277
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S08.png"
       }
     },
     {
@@ -234,6 +258,9 @@
       "source_anchor": {
         "start": 296,
         "end": 331
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S09.png"
       }
     },
     {
@@ -254,6 +281,9 @@
       "source_anchor": {
         "start": 296,
         "end": 331
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S10.png"
       }
     },
     {
@@ -274,6 +304,9 @@
       "source_anchor": {
         "start": 296,
         "end": 331
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S11.png"
       }
     },
     {
@@ -296,6 +329,9 @@
       "source_anchor": {
         "start": 296,
         "end": 331
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S12.png"
       }
     },
     {
@@ -316,6 +352,9 @@
       "source_anchor": {
         "start": 332,
         "end": 368
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S13.png"
       }
     },
     {
@@ -336,6 +375,9 @@
       "source_anchor": {
         "start": 369,
         "end": 376
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S14.png"
       }
     },
     {
@@ -364,6 +406,9 @@
       "source_anchor": {
         "start": 377,
         "end": 398
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S15.png"
       }
     },
     {
@@ -392,6 +437,9 @@
       "source_anchor": {
         "start": 399,
         "end": 410
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S16.png"
       }
     },
     {
@@ -412,6 +460,9 @@
       "source_anchor": {
         "start": 429,
         "end": 463
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S17.png"
       }
     },
     {
@@ -432,6 +483,9 @@
       "source_anchor": {
         "start": 429,
         "end": 463
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S18.png"
       }
     },
     {
@@ -452,6 +506,9 @@
       "source_anchor": {
         "start": 464,
         "end": 486
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S19.png"
       }
     },
     {
@@ -468,7 +525,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中近景，深夜@[老家房间]的书桌前，@[林小满]坐直身体，双手放在键盘与鼠标上，眼睛盯着笔记本电脑屏幕，嘴唇抿着，眉心微微聚起又松开；齐肩黑直发别在耳后，浅灰针织开衫的领口松着，屏幕的冷白光把她的脸映得发白，眼下有一点倦色。桌面上摊着日历与一本笔记本，台灯的暖光只照亮桌角一小块。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 电脑屏幕冷白光（约 6000K）从正面照亮她的脸，轮廓边缘被台灯的暖光勾出极细的一道暖边，背景深暗，浅景深\n  ambiance: 深夜的房间像被屏幕的光切成两半，空气安静",
-      "video_prompt": "Action: 她坐直身体，右手滚动鼠标把简历从头翻到尾，眉头轻轻动了一下，伸手把一行字删掉又重打了一遍；最后停下来盯着屏幕看了几秒，轻轻点了下头。\nCamera_Motion: Static\nAmbiance_Audio: 鼠标滚轮的细响，键盘零星敲击声，窗外深夜的虫鸣"
+      "video_prompt": "Action: 她坐直身体，右手滚动鼠标把简历从头翻到尾，眉头轻轻动了一下，伸手把一行字删掉又重打了一遍；最后停下来盯着屏幕看了几秒，轻轻点了下头。\nCamera_Motion: Static\nAmbiance_Audio: 鼠标滚轮的细响，键盘零星敲击声，窗外深夜的虫鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S20.png"
+      }
     },
     {
       "scene_id": "E19S21",
@@ -488,6 +548,9 @@
       "source_anchor": {
         "start": 487,
         "end": 511
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S21.png"
       }
     },
     {
@@ -508,6 +571,9 @@
       "source_anchor": {
         "start": 487,
         "end": 511
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S22.png"
       }
     },
     {
@@ -524,7 +590,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 特写，深夜@[老家房间]的旧书桌上，合着的笔记本电脑铁灰一片，旁边的@[手机]突然亮起屏幕、在木桌上嗡嗡震动，锁屏界面的时间显示“00:17”，一封来电弹窗跳出来，来电号码是一串陌生数字，接听与挂断键并排亮着；屏幕的冷白光是画面里唯一明亮的部分，桌角摊开的日历与笔记本沉在暗处，窗外夜色浓黑。\nComposition:\n  shot_type: Close-up\n  lighting: 手机屏幕自发光（约 6000K）在几乎全黑的房间里切出一小块冷白亮区，照亮手机边缘与桌面纹理，其余部分沉入深暗，高对比\n  ambiance: 深夜的静被震动打破，屏幕光随着震动轻微地抖",
-      "video_prompt": "Action: 黑暗里手机屏幕骤然亮起，机身贴着桌面嗡嗡震动、微微打转，来电弹窗弹出并随震动轻抖；旁边摊着的日历纸角被震得掀起又落下，光晕在木桌上一晃一晃。\nCamera_Motion: Shake\nAmbiance_Audio: 手机在木桌上震动的低频嗡嗡声，连续响起的来电铃声，深夜房间里格外刺耳"
+      "video_prompt": "Action: 黑暗里手机屏幕骤然亮起，机身贴着桌面嗡嗡震动、微微打转，来电弹窗弹出并随震动轻抖；旁边摊着的日历纸角被震得掀起又落下，光晕在木桌上一晃一晃。\nCamera_Motion: Shake\nAmbiance_Audio: 手机在木桌上震动的低频嗡嗡声，连续响起的来电铃声，深夜房间里格外刺耳",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S23.png"
+      }
     },
     {
       "scene_id": "E19S24",
@@ -552,6 +621,9 @@
       "source_anchor": {
         "start": 512,
         "end": 545
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E19S24.png"
       }
     }
   ]

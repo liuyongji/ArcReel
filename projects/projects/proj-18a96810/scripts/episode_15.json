@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:33.452618+00:00",
-    "updated_at": "2026-12-28T03:39:33.452618+00:00",
+    "updated_at": "2026-12-29T09:27:42.567181+00:00",
     "revision_source_digest": "f22cd6a270316f37c06a89df5e22bb724fae47f83bbe643fb1ac8562e17f9703",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -36,6 +36,9 @@
       "source_anchor": {
         "start": 64,
         "end": 91
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S01.png"
       }
     },
     {
@@ -63,6 +66,9 @@
       "source_anchor": {
         "start": 92,
         "end": 106
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S02.png"
       }
     },
     {
@@ -89,6 +95,9 @@
       "source_anchor": {
         "start": 107,
         "end": 124
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S03.png"
       }
     },
     {
@@ -109,6 +118,9 @@
       "source_anchor": {
         "start": 143,
         "end": 158
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S04.png"
       }
     },
     {
@@ -135,6 +147,9 @@
       "source_anchor": {
         "start": 159,
         "end": 202
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S05.png"
       }
     },
     {
@@ -162,6 +177,9 @@
       "source_anchor": {
         "start": 203,
         "end": 238
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S06.png"
       }
     },
     {
@@ -182,6 +200,9 @@
       "source_anchor": {
         "start": 239,
         "end": 257
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S07.png"
       }
     },
     {
@@ -208,6 +229,9 @@
       "source_anchor": {
         "start": 258,
         "end": 282
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S08.png"
       }
     },
     {
@@ -229,6 +253,9 @@
       "source_anchor": {
         "start": 301,
         "end": 319
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S09.png"
       }
     },
     {
@@ -256,6 +283,9 @@
       "source_anchor": {
         "start": 320,
         "end": 352
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S10.png"
       }
     },
     {
@@ -282,6 +312,9 @@
       "source_anchor": {
         "start": 353,
         "end": 381
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S11.png"
       }
     },
     {
@@ -309,6 +342,9 @@
       "source_anchor": {
         "start": 382,
         "end": 412
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S12.png"
       }
     },
     {
@@ -325,7 +361,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 特写，@[林小满]的脸占满画面，齐肩黑直发别在耳后，眼睛睁着，眼眶通红，泪水在眼眶里积满，睫毛根根湿着，下唇被轻轻咬住；浅灰针织开衫的领口露在画面下缘。背景是虚化的@[心理咨询室]浅米色墙面与一点暖色灯光。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 左侧窗外的柔白自然光（约 5000K）斜照在脸颊，泪水在皮肤上泛出细亮的反光，瞳孔里有柔和的亮点，浅景深\n  ambiance: 空气凝住，泪光在睫毛上晃，房间里能听见挂钟",
-      "video_prompt": "Action: 她的睫毛颤了两下，眼眶里的水光越积越满，第一滴泪越过下眼睑顺着脸颊滑下来，她咽了一下，肩膀跟着轻轻抽动。\nCamera_Motion: Push In\nAmbiance_Audio: 挂钟的滴答声，一声很轻的哽咽，鼻息声"
+      "video_prompt": "Action: 她的睫毛颤了两下，眼眶里的水光越积越满，第一滴泪越过下眼睑顺着脸颊滑下来，她咽了一下，肩膀跟着轻轻抽动。\nCamera_Motion: Push In\nAmbiance_Audio: 挂钟的滴答声，一声很轻的哽咽，鼻息声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S13.png"
+      }
     },
     {
       "scene_id": "E15S14",
@@ -345,6 +384,9 @@
       "source_anchor": {
         "start": 413,
         "end": 433
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S14.png"
       }
     },
     {
@@ -359,7 +401,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 特写，@[心理咨询室]浅米色墙面上挂着一只圆形挂钟，白色表盘配细金色指针，秒针正走过一个刻度，表壳边缘泛着哑光的金属色；钟面玻璃映出窗外的树影，钟面下方的墙面被树叶切出斑驳的光斑；画面下缘露出一点沙发靠背的浅米色。\nComposition:\n  shot_type: Close-up\n  lighting: 左侧窗外的柔白自然光（约 5000K）斜照在钟面上，指针在玻璃上投出细影，暖灯在墙面留下浅黄，浅景深\n  ambiance: 树影在钟面边缘轻轻晃动，空气安静",
-      "video_prompt": "Action: 秒针一格一格地往前走，指针每次跳动都轻轻一顿；钟面玻璃上的树影跟着窗外的风慢慢晃，墙面的光斑也随之移动。\nCamera_Motion: Static\nAmbiance_Audio: 挂钟秒针清晰的滴答声，窗外风吹树叶的沙沙声"
+      "video_prompt": "Action: 秒针一格一格地往前走，指针每次跳动都轻轻一顿；钟面玻璃上的树影跟着窗外的风慢慢晃，墙面的光斑也随之移动。\nCamera_Motion: Static\nAmbiance_Audio: 挂钟秒针清晰的滴答声，窗外风吹树叶的沙沙声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S15.png"
+      }
     },
     {
       "scene_id": "E15S16",
@@ -381,6 +426,9 @@
       "source_anchor": {
         "start": 454,
         "end": 475
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S16.png"
       }
     },
     {
@@ -410,6 +458,9 @@
       "source_anchor": {
         "start": 476,
         "end": 502
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S17.png"
       }
     },
     {
@@ -436,6 +487,9 @@
       "source_anchor": {
         "start": 503,
         "end": 518
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S18.png"
       }
     },
     {
@@ -465,6 +519,9 @@
       "source_anchor": {
         "start": 519,
         "end": 537
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S19.png"
       }
     },
     {
@@ -484,7 +541,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 特写，@[心理咨询室]的两人之间，@[林小满]伸出双手接过@[周医生]递来的那张@[预约卡]，她的指尖捏住卡片两侧，卡面朝上，印着日期与一行手写的时间清晰可见；周医生的手在画面上方松开；浅灰针织开衫的袖口与米色针织开衫的袖口在画面两侧相对。\nComposition:\n  shot_type: Close-up\n  lighting: 左侧窗外的柔白自然光（约 5000K）落在卡片与两只手上，卡面的纸色泛着暖白，浅景深虚化背景的沙发\n  ambiance: 纸卡在指间轻轻一沉，空气安静",
-      "video_prompt": "Action: 小满的双手接住卡片，指尖捏稳两侧往回收，周医生的手在画面上方慢慢松开收回；小满把卡片举到眼前看了一眼上面写的日期，拇指在纸边上轻轻按住。\nCamera_Motion: Push In\nAmbiance_Audio: 卡片轻响，衣袖摩擦的窸窣声，挂钟的滴答"
+      "video_prompt": "Action: 小满的双手接住卡片，指尖捏稳两侧往回收，周医生的手在画面上方慢慢松开收回；小满把卡片举到眼前看了一眼上面写的日期，拇指在纸边上轻轻按住。\nCamera_Motion: Push In\nAmbiance_Audio: 卡片轻响，衣袖摩擦的窸窣声，挂钟的滴答",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S20.png"
+      }
     },
     {
       "scene_id": "E15S21",
@@ -506,6 +566,9 @@
       "source_anchor": {
         "start": 538,
         "end": 570
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S21.png"
       }
     },
     {
@@ -522,7 +585,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏 9:16 特写，@[出租屋]里白色小冰箱的冷藏门，一枚浅色磁贴压着一张@[预约卡]的上角，卡面印着日期与一行手写的时间；旁边贴着一张裁得不太齐的便签纸，手写着“先照顾自己”四个字，字迹歪斜，纸角微微翘起；冰箱门表面泛着哑光的白，倒映着一点台灯的暖光。\nComposition:\n  shot_type: Close-up\n  lighting: 侧面台灯的暖黄光（约 3000K）斜照在纸面上，卡片的纸纹与便签的折痕清晰，浅景深虚化冰箱边缘\n  ambiance: 冰箱压缩机轻微的嗡鸣，画面静得温柔",
-      "video_prompt": "Action: 磁贴把卡片压得服帖，便签的纸角被冰箱门缝透出的气流轻轻掀了一下又落下；卡片面上的手写时间在暖光里清晰稳定。\nCamera_Motion: Static\nAmbiance_Audio: 冰箱压缩机的低鸣，偶尔一声磁贴轻微的吸附声，窗外远处的夜声"
+      "video_prompt": "Action: 磁贴把卡片压得服帖，便签的纸角被冰箱门缝透出的气流轻轻掀了一下又落下；卡片面上的手写时间在暖光里清晰稳定。\nCamera_Motion: Static\nAmbiance_Audio: 冰箱压缩机的低鸣，偶尔一声磁贴轻微的吸附声，窗外远处的夜声",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S22.png"
+      }
     },
     {
       "scene_id": "E15S23",
@@ -545,6 +611,9 @@
       "source_anchor": {
         "start": 571,
         "end": 594
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E15S23.png"
       }
     }
   ]

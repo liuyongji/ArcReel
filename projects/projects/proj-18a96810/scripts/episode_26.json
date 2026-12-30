@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:45.177905+00:00",
-    "updated_at": "2026-12-28T03:39:45.177905+00:00",
+    "updated_at": "2026-12-29T09:30:40.039225+00:00",
     "revision_source_digest": "006eac6b129294cefd8444550a577879a9d69644449275b1942bacd84807479a",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -43,6 +43,9 @@
       "source_anchor": {
         "start": 65,
         "end": 124
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S01.png"
       }
     },
     {
@@ -59,7 +62,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[出租屋]进门一侧的窄洗手台前，@[林小满]弯着腰，齐肩黑直发用一只手拢到耳后，浅灰针织开衫搭在身上，白衬衫的领口还没扣好；她双手接住一捧冷水贴向脸颊，水珠顺着手腕和下巴往下滴，台面上放着一支挤扁的牙膏与一只搪瓷杯。墙上那面小镜子里映出她半张脸，镜面凝着一层淡淡水汽，旁边窗缝透进清晨灰蓝的光。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 窗缝透入的清晨冷蓝光（约 6500K）从侧上方照亮水花与侧脸，镜面反光在下巴上又补一层柔白的亮边，墙面保持偏暗的灰调\n  ambiance: 水汽在镜面与空气里浮着，水珠落入瓷盆时溅起细小的水雾，晨光里的尘埃缓慢浮动",
-      "video_prompt": "Action: 她拧开龙头，双手并拢接住一捧冷水，低头把水泼在脸上，水花溅到台面和镜面；她抹了一把脸，直起腰来，手指把贴在额角的湿发往后拨开，对着镜子里的自己轻轻眨了两下眼。\nCamera_Motion: Static\nAmbiance_Audio: 水龙头哗哗的水声、水珠滴落瓷盆的清脆声，窗外远处一声鸟叫"
+      "video_prompt": "Action: 她拧开龙头，双手并拢接住一捧冷水，低头把水泼在脸上，水花溅到台面和镜面；她抹了一把脸，直起腰来，手指把贴在额角的湿发往后拨开，对着镜子里的自己轻轻眨了两下眼。\nCamera_Motion: Static\nAmbiance_Audio: 水龙头哗哗的水声、水珠滴落瓷盆的清脆声，窗外远处一声鸟叫",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S02.png"
+      }
     },
     {
       "scene_id": "E26S03",
@@ -77,7 +83,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中近景，@[出租屋]角落的简易厨房，小灶上的一只小锅里水面翻滚，白色蒸汽从锅口升起来，@[林小满]侧身站在灶前，齐肩黑直发别在耳后，浅灰针织开衫的袖子挽到小臂；她一手掀着锅盖，另一手用筷子夹起一枚煮鸡蛋，放进灶边一只盛着凉水的碗里。碗旁搁着挂绳@[工牌]，卡套朝上，卡面朝外；身后小冰箱上贴着几张小票，窗外的晨光斜斜照在操作台上。\nComposition:\n  shot_type: Medium Shot\n  lighting: 窗户透进来的清晨暖白光（约 5000K）斜照在蒸汽上，蒸汽被照得发亮，灶台边缘与她的侧脸被镀上一层柔亮的边，房间里其余地方仍是淡青的晨影\n  ambiance: 蒸汽在光柱里缓缓翻卷上升，锅里细细的咕噜声填满安静的小厨房",
-      "video_prompt": "Action: 她掀开锅盖，一股白汽腾起，筷子夹起一枚煮得圆润的鸡蛋，小心地放进灶边的凉水碗里，水面晃了一下；她关掉火，顺手拿起搭在碗旁的工牌挂上脖子，挂绳在颈后滑下，扯了一下让卡套落到胸前。\nCamera_Motion: Pan Right\nAmbiance_Audio: 锅里水翻滚的咕噜声，锅盖轻磕在台面的响动，筷子碰碗的清脆声，窗外清晨的车流"
+      "video_prompt": "Action: 她掀开锅盖，一股白汽腾起，筷子夹起一枚煮得圆润的鸡蛋，小心地放进灶边的凉水碗里，水面晃了一下；她关掉火，顺手拿起搭在碗旁的工牌挂上脖子，挂绳在颈后滑下，扯了一下让卡套落到胸前。\nCamera_Motion: Pan Right\nAmbiance_Audio: 锅里水翻滚的咕噜声，锅盖轻磕在台面的响动，筷子碰碗的清脆声，窗外清晨的车流",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S03.png"
+      }
     },
     {
       "scene_id": "E26S04",
@@ -99,6 +108,9 @@
       "source_anchor": {
         "start": 144,
         "end": 176
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S04.png"
       }
     },
     {
@@ -124,6 +136,9 @@
       "source_anchor": {
         "start": 144,
         "end": 176
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S05.png"
       }
     },
     {
@@ -144,7 +159,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[社区教室]的一张课桌旁，@[小宇]坐在椅子上，圆脸、短发，蓝白校服的袖口挽着，一只手托着腮，另一只手捏着铅笔悬在作业本上，眉头皱成一团；@[林小满]半蹲在他桌侧，齐肩黑直发垂在颊边，浅灰针织开衫的袖口堆在小臂上，胸前的@[工牌]轻轻晃着，右手食指的指节轻点在作业本的一道题旁，摊开的@[教案]搁在桌角，露出夹着的便签。午后的阳光从窗户斜照进来，把两人交叠的影子落在木纹桌面上。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 窗外斜入的午后日光（约 4500K）照亮作业本与两人的手，小满的侧脸落在暖光里，小宇的脸半明半暗，桌面反光把字迹照得清楚\n  ambiance: 教室里其他孩子翻书的细响，光束里浮尘缓缓打转，桌上橡皮屑被光照得发亮",
-      "video_prompt": "Action: 小宇咬着笔杆发愁，视线在题目和小满之间来回；小满用指节点了点纸上那一行，把作业本往他那边转正，抬起眼对他说话，用手指在纸上比出两步；小宇的眉慢慢松开，接过铅笔在草稿处写下第一行。\nCamera_Motion: Static\nAmbiance_Audio: 铅笔划过纸面的沙沙声，教室里低声的读书声，窗外风吹树叶的轻响"
+      "video_prompt": "Action: 小宇咬着笔杆发愁，视线在题目和小满之间来回；小满用指节点了点纸上那一行，把作业本往他那边转正，抬起眼对他说话，用手指在纸上比出两步；小宇的眉慢慢松开，接过铅笔在草稿处写下第一行。\nCamera_Motion: Static\nAmbiance_Audio: 铅笔划过纸面的沙沙声，教室里低声的读书声，窗外风吹树叶的轻响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S06.png"
+      }
     },
     {
       "scene_id": "E26S07",
@@ -167,6 +185,9 @@
       "source_anchor": {
         "start": 144,
         "end": 176
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S07.png"
       }
     },
     {
@@ -190,6 +211,9 @@
       "source_anchor": {
         "start": 177,
         "end": 204
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S08.png"
       }
     },
     {
@@ -221,6 +245,9 @@
       "source_anchor": {
         "start": 205,
         "end": 228
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S09.png"
       }
     },
     {
@@ -250,6 +277,9 @@
       "source_anchor": {
         "start": 229,
         "end": 261
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S10.png"
       }
     },
     {
@@ -272,6 +302,9 @@
       "source_anchor": {
         "start": 281,
         "end": 312
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S11.png"
       }
     },
     {
@@ -288,7 +321,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[出租屋]小阳台的@[林小满]靠着藤椅背，齐肩黑直发散在肩上，浅灰针织开衫的领口被风掀起一角；她仰着头，眼睛睁开，目光沿着天空缓缓移动，下颌到脖颈被阳光照出一线亮边。她头顶上方是敞开的窗与一小片蓝天，一大片边缘发亮的白云正从画面右上角缓缓掠过；窗框与窗帘的虚影在画面前景轻轻晃动。\nComposition:\n  shot_type: Close-up\n  lighting: 上午的天光从画面上方直落（约 5200K），把她的额头与睫毛照得透亮，云影掠过时整张脸的光线跟着一明一暗，浅景深把窗外的云虚成柔软的白\n  ambiance: 云影在墙与脸上缓慢滑过，风把一缕发丝吹到她的脸颊上又掀开",
-      "video_prompt": "Action: 她慢慢睁开眼，仰起脸追着天上那片云，视线从左往右缓缓移动，头也轻轻跟着转；云影掠过，她脸上的光暗了一瞬随即又亮起来；一缕头发被风吹到脸上，她没有抬手，只是嘴角慢慢弯了一下。\nCamera_Motion: Tilt Up\nAmbiance_Audio: 风声很轻，窗帘布料轻轻摆动，远处一声模糊的蝉鸣"
+      "video_prompt": "Action: 她慢慢睁开眼，仰起脸追着天上那片云，视线从左往右缓缓移动，头也轻轻跟着转；云影掠过，她脸上的光暗了一瞬随即又亮起来；一缕头发被风吹到脸上，她没有抬手，只是嘴角慢慢弯了一下。\nCamera_Motion: Tilt Up\nAmbiance_Audio: 风声很轻，窗帘布料轻轻摆动，远处一声模糊的蝉鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S12.png"
+      }
     },
     {
       "scene_id": "E26S13",
@@ -310,6 +346,9 @@
       "source_anchor": {
         "start": 313,
         "end": 333
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S13.png"
       }
     },
     {
@@ -338,6 +377,9 @@
       "source_anchor": {
         "start": 313,
         "end": 360
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S14.png"
       }
     },
     {
@@ -360,6 +402,9 @@
       "source_anchor": {
         "start": 361,
         "end": 391
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S15.png"
       }
     },
     {
@@ -388,6 +433,9 @@
       "source_anchor": {
         "start": 392,
         "end": 403
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S16.png"
       }
     },
     {
@@ -416,6 +464,9 @@
       "source_anchor": {
         "start": 404,
         "end": 415
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S17.png"
       }
     },
     {
@@ -439,6 +490,9 @@
       "source_anchor": {
         "start": 432,
         "end": 466
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S18.png"
       }
     },
     {
@@ -467,6 +521,9 @@
       "source_anchor": {
         "start": 467,
         "end": 489
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S19.png"
       }
     },
     {
@@ -485,7 +542,10 @@
       "utterances": [],
       "source_text": "下集钩子：她收到一封邀请函——“青年生活分享会，希望邀请她谈一谈运气与选择”。",
       "image_prompt": "Scene: 竖屏近景，@[出租屋]小书桌前，@[林小满]刚放下笔，桌上的@[手机]震动着亮起，屏幕浮着一封新邮件的通知条；她伸手把手机拿起来，另一只手的手指在屏幕上轻轻一滑，手机屏幕的冷白光映在她的指尖与半张脸上，眉头还没皱起。桌上立着翻到五月的日历，纸页上“小满”旁那个小红圆还留在光里，窗外是上午明亮的白光。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 窗外上午的白光（约 5200K）从右侧铺进来照亮桌面与她的侧脸，手机屏幕的冷白光从下方补在她的下颌与指节，形成明暗两层\n  ambiance: 房间里很静，屏幕亮起的一下让空气变了，光尘在窗光里缓慢浮动",
-      "video_prompt": "Action: 手机在桌面上震了两下，屏幕亮起一封新邮件的通知；她伸手拿起手机，拇指在屏幕上轻轻一滑，邮件展开，页面占满屏幕；她的目光在屏幕上方停住，原本松着的肩膀一点点收了回来。\nCamera_Motion: Push In\nAmbiance_Audio: 手机震动与一声邮件提示音，指尖划过屏幕的轻响，窗外远处一声车鸣"
+      "video_prompt": "Action: 手机在桌面上震了两下，屏幕亮起一封新邮件的通知；她伸手拿起手机，拇指在屏幕上轻轻一滑，邮件展开，页面占满屏幕；她的目光在屏幕上方停住，原本松着的肩膀一点点收了回来。\nCamera_Motion: Push In\nAmbiance_Audio: 手机震动与一声邮件提示音，指尖划过屏幕的轻响，窗外远处一声车鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S20.png"
+      }
     },
     {
       "scene_id": "E26S21",
@@ -509,7 +569,10 @@
       ],
       "source_text": "下集钩子：她收到一封邀请函——“青年生活分享会，希望邀请她谈一谈运气与选择”。",
       "image_prompt": "Scene: 竖屏极近特写，@[手机]屏幕上展开一封邀请函，页面素净，页首一行大字写着“青年生活分享会”，下面一行小字写着“希望邀请你谈一谈运气与选择”，再往下是几行虚化的落款；@[林小满]的拇指压在屏幕下缘，指腹被屏幕光照得发白，指甲边缘勾出一道细亮。屏幕玻璃上映出窗格的一小块反光，手机边角的磨损与贴纸残边清晰，@[出租屋]小书桌的旧木纹在屏幕边缘虚成一层暖色。\nComposition:\n  shot_type: Extreme Close-up\n  lighting: 屏幕自发光是主光源，白亮的光从下方照亮指腹，素白页面把光溢到四周的暗部，屏幕边缘与指缝之间留出一圈冷白的光晕\n  ambiance: 屏面极亮，字迹清晰得几乎刺眼，画面其余部分沉在安静的暗里",
-      "video_prompt": "Action: 页面在指尖轻轻上滑后停住，标题与那行小字定格在屏幕中央，落款处闪了一下；她的拇指停在屏幕边缘不动，指节微微收紧，屏幕的亮度随着一次呼吸般的自动调光轻轻起伏。\nCamera_Motion: Push In\nAmbiance_Audio: 指尖轻触屏幕的一声轻响，房间里安静的底噪，她极轻的一次吸气"
+      "video_prompt": "Action: 页面在指尖轻轻上滑后停住，标题与那行小字定格在屏幕中央，落款处闪了一下；她的拇指停在屏幕边缘不动，指节微微收紧，屏幕的亮度随着一次呼吸般的自动调光轻轻起伏。\nCamera_Motion: Push In\nAmbiance_Audio: 指尖轻触屏幕的一声轻响，房间里安静的底噪，她极轻的一次吸气",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S21.png"
+      }
     },
     {
       "scene_id": "E26S22",
@@ -528,7 +591,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[出租屋]小书桌前的@[林小满]，齐肩黑直发别在耳后，双手把@[手机]举在眼前，屏幕的冷白光从下方照着她的脸；她的目光刚从屏幕上抬起，望向画面右侧的窗外，笑意收住，眉心轻轻拧起，嘴唇抿着。桌上摊着翻到五月的@[日历]，纸页上“小满”旁那个小小的红圈在窗光里清晰可见；身后的浅色窗帘被风吹起一角。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 窗外上午的白光（约 5200K）从右侧铺进房间，在侧脸与日历上切出明亮的一块，手机屏幕的冷白光从下方补在眼窝与下颌，脸部一半明亮一半沉在思虑的阴影里\n  ambiance: 空气安静下来，窗帘的投影在桌沿轻晃，纸页的边角微微颤动",
-      "video_prompt": "Action: 她把手机举在眼前又看了一遍，视线慢慢从屏幕上抬起，落到画面右侧窗外的光里，笑意一点点收干净，眉心拧出一道浅纹；她无声地吸了一口气，按在手机边缘的指尖收紧，屏幕的光在她眼里晃了一下。\nCamera_Motion: Push In\nAmbiance_Audio: 房间里安静的底噪，窗外很轻的风声，她指腹与手机壳摩擦的一丝细响"
+      "video_prompt": "Action: 她把手机举在眼前又看了一遍，视线慢慢从屏幕上抬起，落到画面右侧窗外的光里，笑意一点点收干净，眉心拧出一道浅纹；她无声地吸了一口气，按在手机边缘的指尖收紧，屏幕的光在她眼里晃了一下。\nCamera_Motion: Push In\nAmbiance_Audio: 房间里安静的底噪，窗外很轻的风声，她指腹与手机壳摩擦的一丝细响",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S22.png"
+      }
     },
     {
       "scene_id": "E26S23",
@@ -547,7 +613,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中近景，@[出租屋]靠窗的小书桌前，@[林小满]坐着，齐肩黑直发别在耳后，浅灰针织开衫的领口有些松，白衬衫的袖口挽到小臂；她把@[手机]放回摊开的@[日历]旁，手掌还压在机身边缘没有松开，另一只手撑着桌沿；她侧过脸望向窗外，眼神从最初的怔怔慢慢沉下来，下颌微微收起，背脊一寸寸挺直。窗光从右侧斜照进来，落在五月的日历与那只小小的红圆上，手机屏幕慢慢暗下去，浅色窗帘在背景里被风掀动。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 窗外上午的暖白日光（约 5000K）从右侧铺亮她的半张脸与桌面，屏幕光随着熄灭一点点退去，脸上由暖白渐过渡到柔和的暗部，形成安静的明暗层次\n  ambiance: 风把窗帘吹起又落下，房间重新安静，光尘在光柱里缓缓浮动，空气里悬着没说完的话",
-      "video_prompt": "Action: 她把手机轻轻放回日历旁，手掌在机身边缘停了很久，拇指无意识地压紧又松开；侧过脸看向窗外，吸了一口气，喉头动了动，背脊一点点挺直，眼神从发怔沉定下来，最后低头瞥了眼日历上那个小小的红圆，嘴角收成一条平静的线。\nCamera_Motion: Pull Out\nAmbiance_Audio: 手机磕在木桌上的轻响，窗帘起伏的细声，窗外远远的风声，最后落在一片静里"
+      "video_prompt": "Action: 她把手机轻轻放回日历旁，手掌在机身边缘停了很久，拇指无意识地压紧又松开；侧过脸看向窗外，吸了一口气，喉头动了动，背脊一点点挺直，眼神从发怔沉定下来，最后低头瞥了眼日历上那个小小的红圆，嘴角收成一条平静的线。\nCamera_Motion: Pull Out\nAmbiance_Audio: 手机磕在木桌上的轻响，窗帘起伏的细声，窗外远远的风声，最后落在一片静里",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E26S23.png"
+      }
     }
   ]
 }

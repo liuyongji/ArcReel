@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:49.278056+00:00",
-    "updated_at": "2026-12-28T03:39:49.278056+00:00",
+    "updated_at": "2026-12-29T09:31:38.625163+00:00",
     "revision_source_digest": "c0712374f10238bca8a9033e380eee77189ed88217cd0471e0ca922269e8b21c",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -37,6 +37,9 @@
       "source_anchor": {
         "start": 65,
         "end": 101
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S01.png"
       }
     },
     {
@@ -60,6 +63,9 @@
       "source_anchor": {
         "start": 102,
         "end": 131
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S02.png"
       }
     },
     {
@@ -88,6 +94,9 @@
       "source_anchor": {
         "start": 169,
         "end": 203
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S03.png"
       }
     },
     {
@@ -116,6 +125,9 @@
       "source_anchor": {
         "start": 204,
         "end": 239
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S04.png"
       }
     },
     {
@@ -142,6 +154,9 @@
       "source_anchor": {
         "start": 240,
         "end": 280
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S05.png"
       }
     },
     {
@@ -170,6 +185,9 @@
       "source_anchor": {
         "start": 281,
         "end": 304
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S06.png"
       }
     },
     {
@@ -192,6 +210,9 @@
       "source_anchor": {
         "start": 325,
         "end": 340
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S07.png"
       }
     },
     {
@@ -220,6 +241,9 @@
       "source_anchor": {
         "start": 341,
         "end": 367
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S08.png"
       }
     },
     {
@@ -248,6 +272,9 @@
       "source_anchor": {
         "start": 368,
         "end": 409
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S09.png"
       }
     },
     {
@@ -268,6 +295,9 @@
       "source_anchor": {
         "start": 410,
         "end": 422
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S10.png"
       }
     },
     {
@@ -290,7 +320,10 @@
       ],
       "source_text": "小宇：“老师，那怎样才算好运气？”",
       "image_prompt": "Scene: 竖屏近景，真人电视剧质感，@[社区教室]观众席，@[小宇]坐在椅子上，圆脸短发，蓝白校服的领口有点歪，右手还高高举着没有放下，左手按在膝盖上；他仰着脸看向画外前方，眼睛亮晶晶的，嘴唇微张，神情认真。身后是虚化的课桌椅与听众的侧脸，旁边大人的肩膀入画，窗光从画面左侧照来，把他的脸颊与举起的手照得透亮。\nComposition:\n  shot_type: Medium Close-up\n  lighting: 左侧窗光（约 4300K）照亮小宇的半张脸，眼睛里映出窗的光点，头顶冷白柔光补亮耳廓，背景虚化偏暖\n  ambiance: 教室安静下来，小宇举起的手在光里显得格外认真，旁边的大人含笑",
-      "video_prompt": "Action: 小宇举着手先深吸一口气，嘴巴张开，声音清亮地问出来；问完手还举着，直到小满的目光落过来，他才慢慢把手放下，眼睛一眨不眨地等着回答。\nCamera_Motion: Static\nAmbiance_Audio: 他清亮的童声在安静的教室里格外清楚，旁边大人没忍住的一声轻笑，窗外鸟鸣"
+      "video_prompt": "Action: 小宇举着手先深吸一口气，嘴巴张开，声音清亮地问出来；问完手还举着，直到小满的目光落过来，他才慢慢把手放下，眼睛一眨不眨地等着回答。\nCamera_Motion: Static\nAmbiance_Audio: 他清亮的童声在安静的教室里格外清楚，旁边大人没忍住的一声轻笑，窗外鸟鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S11.png"
+      }
     },
     {
       "scene_id": "E30S12",
@@ -318,6 +351,9 @@
       "source_anchor": {
         "start": 438,
         "end": 456
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S12.png"
       }
     },
     {
@@ -341,7 +377,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，真人电视剧质感，@[社区教室]观众席：@[林母]坐在前排，烟灰色针织开衫，眼角带笑轻轻点头；@[阿乔]坐在她旁边，浅棕短卷发，穿宽松卫衣，抿着嘴用力颔首；@[陈姐]坐在侧排，素色衬衫胸前别着工作牌，膝上摊着一本@[笔记本]，手里握着笔刚写完最后一行，抬起头来；@[许舟]坐在靠窗位置，卡其色外套，@[相机]搁在膝上，手掌搭着机身，嘴角有一点克制的笑；@[小宇]把刚才举起的手放回膝上，咧嘴笑着。周围听众也在轻轻点头，没有人欢呼，也没有人举灯牌，午后窗光落在他们肩头。\nComposition:\n  shot_type: Medium Shot\n  lighting: 午后暖白窗光（约 4300K）从画面一侧斜照，在五个人脸上依次留下暖色亮边，教室顶灯补柔和冷白，背景稍暗，浅景深\n  ambiance: 观众席安静而温暖，几个人先后笑起来，空气像被轻轻松开",
-      "video_prompt": "Action: 林母眼角挤出细纹，轻轻点头；阿乔抿着嘴用力颔首，肩膀跟着一动；陈姐合上笔记本抬头，眼里带笑；许舟的拇指在相机快门上摩挲了一下，没有举起，只是安静地笑；小宇放下手，咧嘴露出牙齿。镜头缓缓横移，把这些人一个个收进画面。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 观众席里低低的善意笑声，笔记本合上的轻响，椅子轻挪，窗外树叶沙沙"
+      "video_prompt": "Action: 林母眼角挤出细纹，轻轻点头；阿乔抿着嘴用力颔首，肩膀跟着一动；陈姐合上笔记本抬头，眼里带笑；许舟的拇指在相机快门上摩挲了一下，没有举起，只是安静地笑；小宇放下手，咧嘴露出牙齿。镜头缓缓横移，把这些人一个个收进画面。\nCamera_Motion: Tracking Shot\nAmbiance_Audio: 观众席里低低的善意笑声，笔记本合上的轻响，椅子轻挪，窗外树叶沙沙",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S13.png"
+      }
     },
     {
       "scene_id": "E30S14",
@@ -364,6 +403,9 @@
       "source_anchor": {
         "start": 475,
         "end": 505
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S14.png"
       }
     },
     {
@@ -386,6 +428,9 @@
       "source_anchor": {
         "start": 498,
         "end": 505
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S15.png"
       }
     },
     {
@@ -406,6 +451,9 @@
       "source_anchor": {
         "start": 514,
         "end": 541
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S16.png"
       }
     },
     {
@@ -427,6 +475,9 @@
       "source_anchor": {
         "start": 523,
         "end": 541
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S17.png"
       }
     },
     {
@@ -449,6 +500,9 @@
       "source_anchor": {
         "start": 550,
         "end": 565
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S18.png"
       }
     },
     {
@@ -471,6 +525,9 @@
       "source_anchor": {
         "start": 565,
         "end": 574
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S19.png"
       }
     },
     {
@@ -499,6 +556,9 @@
       "source_anchor": {
         "start": 575,
         "end": 599
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S20.png"
       }
     },
     {
@@ -523,6 +583,9 @@
       "source_anchor": {
         "start": 600,
         "end": 617
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S21.png"
       }
     },
     {
@@ -547,6 +610,9 @@
       "source_anchor": {
         "start": 618,
         "end": 641
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S22.png"
       }
     },
     {
@@ -571,6 +637,9 @@
       "source_anchor": {
         "start": 665,
         "end": 703
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E30S23.png"
       }
     }
   ]

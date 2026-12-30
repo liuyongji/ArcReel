@@ -12,9 +12,9 @@
     "generator": "deepseek-flash",
     "status": "draft",
     "created_at": "2026-12-28T03:39:36.704490+00:00",
-    "updated_at": "2026-12-28T03:39:36.704490+00:00",
+    "updated_at": "2026-12-29T09:28:34.570834+00:00",
     "revision_source_digest": "6796dde45267452346d503f7d44d397a42024b8269dc4bc4147b210bf8f673ab",
-    "revision": 1
+    "revision": 2
   },
   "scenes": [
     {
@@ -35,6 +35,9 @@
       "source_anchor": {
         "start": 63,
         "end": 93
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S01.png"
       }
     },
     {
@@ -61,6 +64,9 @@
       "source_anchor": {
         "start": 94,
         "end": 102
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S02.png"
       }
     },
     {
@@ -83,6 +89,9 @@
       "source_anchor": {
         "start": 103,
         "end": 124
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S03.png"
       }
     },
     {
@@ -106,6 +115,9 @@
       "source_anchor": {
         "start": 143,
         "end": 168
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S04.png"
       }
     },
     {
@@ -132,6 +144,9 @@
       "source_anchor": {
         "start": 169,
         "end": 184
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S05.png"
       }
     },
     {
@@ -158,6 +173,9 @@
       "source_anchor": {
         "start": 185,
         "end": 212
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S06.png"
       }
     },
     {
@@ -184,6 +202,9 @@
       "source_anchor": {
         "start": 213,
         "end": 231
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S07.png"
       }
     },
     {
@@ -207,6 +228,9 @@
       "source_anchor": {
         "start": 232,
         "end": 270
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S08.png"
       }
     },
     {
@@ -229,6 +253,9 @@
       "source_anchor": {
         "start": 288,
         "end": 314
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S09.png"
       }
     },
     {
@@ -249,6 +276,9 @@
       "source_anchor": {
         "start": 315,
         "end": 354
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S10.png"
       }
     },
     {
@@ -269,6 +299,9 @@
       "source_anchor": {
         "start": 315,
         "end": 354
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S11.png"
       }
     },
     {
@@ -295,6 +328,9 @@
       "source_anchor": {
         "start": 355,
         "end": 378
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S12.png"
       }
     },
     {
@@ -316,6 +352,9 @@
       "source_anchor": {
         "start": 379,
         "end": 400
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S13.png"
       }
     },
     {
@@ -342,6 +381,9 @@
       "source_anchor": {
         "start": 401,
         "end": 419
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S14.png"
       }
     },
     {
@@ -358,7 +400,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏近景，@[老家房间]的旧书桌前，@[林小满]低头捧着一只白瓷大碗，筷子挑起一束热面条送到嘴边，白汽直往她脸上扑，把睫毛和额前的碎发熏得发潮；齐肩黑直发别在耳后，浅灰针织开衫的袖子卷起，脸颊上挂着一道新落的泪痕，嘴唇抿着。桌上摊着翻开的旧画本，台灯的暖光从侧面照过来，碗里卧着荷包蛋与葱花。\nComposition:\n  shot_type: Close-up\n  lighting: 台灯暖光（约 3000K）从画面右侧照在面碗与她的脸上，热汽被光打成半透明亮雾，泪痕反着细亮的光，背景虚化成暖色\n  ambiance: 白汽不断升腾又被灯照透，旧房间里静得只剩细微的吸鼻声",
-      "video_prompt": "Action: 她挑起一筷子面送进嘴里，慢慢嚼着，热气把她的睫毛熏得发湿；眼泪顺着脸颊滑下来落进碗里，她吸了一下鼻子，用袖子抹了把眼角，又低头吃了一口。\nCamera_Motion: Push In\nAmbiance_Audio: 吸溜吃面的细响，她压着的吸鼻声，窗外远处的虫鸣"
+      "video_prompt": "Action: 她挑起一筷子面送进嘴里，慢慢嚼着，热气把她的睫毛熏得发湿；眼泪顺着脸颊滑下来落进碗里，她吸了一下鼻子，用袖子抹了把眼角，又低头吃了一口。\nCamera_Motion: Push In\nAmbiance_Audio: 吸溜吃面的细响，她压着的吸鼻声，窗外远处的虫鸣",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S15.png"
+      }
     },
     {
       "scene_id": "E18S16",
@@ -380,6 +425,9 @@
       "source_anchor": {
         "start": 441,
         "end": 464
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S16.png"
       }
     },
     {
@@ -406,6 +454,9 @@
       "source_anchor": {
         "start": 465,
         "end": 489
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S17.png"
       }
     },
     {
@@ -432,6 +483,9 @@
       "source_anchor": {
         "start": 490,
         "end": 503
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S18.png"
       }
     },
     {
@@ -458,6 +512,9 @@
       "source_anchor": {
         "start": 504,
         "end": 513
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S19.png"
       }
     },
     {
@@ -484,6 +541,9 @@
       "source_anchor": {
         "start": 514,
         "end": 533
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S20.png"
       }
     },
     {
@@ -501,7 +561,10 @@
       "utterances": [],
       "source_text": "",
       "image_prompt": "Scene: 竖屏中景，@[老家房间]的旧卧室里，@[林母]端着空碗往门口走，背影被台灯的光拉出柔和的轮廓；@[林小满]坐在旧书桌前，双手搭在帆布包上，侧过头看着母亲的背影，齐肩黑直发垂在肩头，嘴角微微上扬，眉眼终于松开。窗棂外夜色已深，窗玻璃映出屋内暖黄的灯光，旧床的浅色床单在暗部里泛着柔光。\nComposition:\n  shot_type: Medium Shot\n  lighting: 台灯暖光（约 3000K）从书桌一侧照出两个人的轮廓，母亲走向的门口光线渐暗，形成前亮后暗的层次，浅景深\n  ambiance: 老房间被灯光烘得温暖，夜色在窗外静静落下",
-      "video_prompt": "Action: 林母端着碗往门口走，走到门边时回头看了一眼；小满坐在桌边看着她的背影，嘴角一点点松开，轻轻笑了一下，把怀里的包往怀里又抱了抱，肩膀放松地靠回椅背。\nCamera_Motion: Pan Left\nAmbiance_Audio: 母亲拖鞋踩在旧地板上的轻响，碗筷偶尔的轻碰声，窗外夜虫低声叫着"
+      "video_prompt": "Action: 林母端着碗往门口走，走到门边时回头看了一眼；小满坐在桌边看着她的背影，嘴角一点点松开，轻轻笑了一下，把怀里的包往怀里又抱了抱，肩膀放松地靠回椅背。\nCamera_Motion: Pan Left\nAmbiance_Audio: 母亲拖鞋踩在旧地板上的轻响，碗筷偶尔的轻碰声，窗外夜虫低声叫着",
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S21.png"
+      }
     },
     {
       "scene_id": "E18S22",
@@ -519,6 +582,9 @@
       "source_anchor": {
         "start": 534,
         "end": 555
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S22.png"
       }
     },
     {
@@ -547,6 +613,9 @@
       "source_anchor": {
         "start": 556,
         "end": 586
+      },
+      "generated_assets": {
+        "storyboard_image": "storyboards/scene_E18S23.png"
       }
     }
   ]
