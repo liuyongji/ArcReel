@@ -635,13 +635,13 @@
     "小宇": {
       "description": "10 岁左右的小学男生，圆脸，短发，穿蓝白校服或浅色卫衣，眼睛亮，爱举手，书包上挂着卡通挂件。",
       "character_sheet": "characters/小宇.png",
-      "voice_style": "标准普通话、不带方言，十岁左右的小学男生童声，清亮活泼、语速轻快，举手发言般元气十足",
+      "voice_style": "标准普通话、不带方言，十岁左右小学男生自然说话的童声，音高偏高、清亮稚气，语气活泼带点孩子气，无播报腔",
       "reference_image": "",
       "reference_audio": "characters/refs_audio/小宇.wav",
       "voice_notice_dismissed_at": "",
       "aliases": [],
       "derivatives": {},
-      "voice_updated_at": "2026-12-30T04:08:16.831068Z"
+      "voice_updated_at": "2026-12-30T04:55:48.418507Z"
     }
   },
   "scenes": {
