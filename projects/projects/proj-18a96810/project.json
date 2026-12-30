@@ -591,53 +591,57 @@
     "许舟": {
       "description": "28 岁左右的自由摄影师，深色短发，穿卡其色多功能外套与深色长裤，脖子上挂着相机背带，手指常搭在快门上；看人时目光专注，嘴角带一点克制的笑意，说话简洁。",
       "character_sheet": "characters/许舟.png",
-      "voice_style": "",
+      "voice_style": "沉稳克制、略低音区的标准普通话青年男声，不带方言口音，吐字简洁清晰，语气专注平和",
       "reference_image": "",
-      "reference_audio": "",
+      "reference_audio": "characters/refs_audio/许舟.wav",
       "voice_notice_dismissed_at": "",
       "aliases": [],
-      "derivatives": {}
+      "derivatives": {},
+      "voice_updated_at": "2026-12-30T04:04:43.311179Z"
     },
     "林母": {
       "description": "55 岁左右的母亲，圆脸，短发别在耳后，穿柔软的烟灰色针织开衫与家居裤，眼角有细纹，笑起来温和，手上常带着做饭的水汽。",
       "character_sheet": "characters/林母.png",
-      "voice_style": "温和慈祥、略带烟火气的五十五岁母亲音，语速舒缓，尾音柔和，带家常叮嘱的亲切感",
+      "voice_style": "温和慈祥的标准普通话母亲音，不带方言口音，语速舒缓，尾音柔和，带家常叮嘱的亲切感",
       "reference_image": "",
       "reference_audio": "characters/refs_audio/林母.wav",
       "voice_notice_dismissed_at": "",
       "aliases": [],
       "derivatives": {},
-      "voice_updated_at": "2026-12-30T03:45:46.887234Z"
+      "voice_updated_at": "2026-12-30T04:04:43.311179Z"
     },
     "周医生": {
       "description": "40 岁左右的心理咨询师，及肩黑发，穿米色针织开衫与浅色衬衫，坐姿平稳，神情平静温和，说话时注视对方的眼睛。",
       "character_sheet": "characters/周医生.png",
-      "voice_style": "",
+      "voice_style": "平静温和、专业舒缓的标准普通话成年女声，不带方言口音，语速从容，语调安稳有耐心",
       "reference_image": "",
-      "reference_audio": "",
+      "reference_audio": "characters/refs_audio/周医生.wav",
       "voice_notice_dismissed_at": "",
       "aliases": [],
-      "derivatives": {}
+      "derivatives": {},
+      "voice_updated_at": "2026-12-30T04:04:43.311179Z"
     },
     "陈姐": {
       "description": "40 岁左右的社区教育中心负责人，利落短发，穿素色衬衫与卡其长裤，胸前别着工作牌，说话干脆，笑容务实亲切。",
       "character_sheet": "characters/陈姐.png",
-      "voice_style": "",
+      "voice_style": "标准普通话、不带方言，四十岁左右的成年女声，说话干脆，笑容务实亲切，办事不绕弯子",
       "reference_image": "",
-      "reference_audio": "",
+      "reference_audio": "characters/refs_audio/陈姐.wav",
       "voice_notice_dismissed_at": "",
       "aliases": [],
-      "derivatives": {}
+      "derivatives": {},
+      "voice_updated_at": "2026-12-30T04:08:16.831068Z"
     },
     "小宇": {
       "description": "10 岁左右的小学男生，圆脸，短发，穿蓝白校服或浅色卫衣，眼睛亮，爱举手，书包上挂着卡通挂件。",
       "character_sheet": "characters/小宇.png",
-      "voice_style": "",
+      "voice_style": "标准普通话、不带方言，十岁左右的小学男生童声，清亮活泼、语速轻快，举手发言般元气十足",
       "reference_image": "",
-      "reference_audio": "",
+      "reference_audio": "characters/refs_audio/小宇.wav",
       "voice_notice_dismissed_at": "",
       "aliases": [],
-      "derivatives": {}
+      "derivatives": {},
+      "voice_updated_at": "2026-12-30T04:08:16.831068Z"
     }
   },
   "scenes": {
