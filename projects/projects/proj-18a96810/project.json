@@ -556,34 +556,37 @@
     "林小满": {
       "description": "25 岁都市女性，齐肩黑直发常别在耳后，鹅蛋脸、眼睛圆亮；穿浅灰针织开衫内搭白衬衫，深色工装裤，胸前挂着公司工牌，手边常年放着盒饭和手机。",
       "character_sheet": "characters/林小满.png",
-      "voice_style": "",
+      "voice_style": "清亮自然的二十五岁都市女性音，语速适中，语气真诚笃定，带一点松弛的笑意",
       "reference_image": "",
-      "reference_audio": "",
+      "reference_audio": "characters/refs_audio/林小满.wav",
       "voice_notice_dismissed_at": "",
       "aliases": [
         "小满"
       ],
-      "derivatives": {}
+      "derivatives": {},
+      "voice_updated_at": "2026-12-30T03:45:46.887234Z"
     },
     "阿乔": {
       "description": "小满的室友兼好友，浅棕短卷发，穿宽松卫衣，神情鲜活，说话时习惯把脸凑近镜头。",
       "character_sheet": "characters/阿乔.png",
-      "voice_style": "",
+      "voice_style": "明快活泼的年轻女性音，语调上扬、节奏轻快，说话凑近镜头般亲切，带点俏皮吐槽感",
       "reference_image": "",
-      "reference_audio": "",
+      "reference_audio": "characters/refs_audio/阿乔.wav",
       "voice_notice_dismissed_at": "",
       "aliases": [],
-      "derivatives": {}
+      "derivatives": {},
+      "voice_updated_at": "2026-12-30T03:45:46.887234Z"
     },
     "HR": {
       "description": "写字楼人事专员，三十岁上下女性，深灰西装外套配白衬衫，低马尾，细框眼镜，神情公事公办。",
       "character_sheet": "characters/HR.png",
-      "voice_style": "",
+      "voice_style": "冷静克制、公事公办的三十岁女性职业音，吐字清晰，语速平稳，语气礼貌但疏离",
       "reference_image": "",
-      "reference_audio": "",
+      "reference_audio": "characters/refs_audio/HR.wav",
       "voice_notice_dismissed_at": "",
       "aliases": [],
-      "derivatives": {}
+      "derivatives": {},
+      "voice_updated_at": "2026-12-30T03:45:46.887234Z"
     },
     "许舟": {
       "description": "28 岁左右的自由摄影师，深色短发，穿卡其色多功能外套与深色长裤，脖子上挂着相机背带，手指常搭在快门上；看人时目光专注，嘴角带一点克制的笑意，说话简洁。",
@@ -598,12 +601,13 @@
     "林母": {
       "description": "55 岁左右的母亲，圆脸，短发别在耳后，穿柔软的烟灰色针织开衫与家居裤，眼角有细纹，笑起来温和，手上常带着做饭的水汽。",
       "character_sheet": "characters/林母.png",
-      "voice_style": "",
+      "voice_style": "温和慈祥、略带烟火气的五十五岁母亲音，语速舒缓，尾音柔和，带家常叮嘱的亲切感",
       "reference_image": "",
-      "reference_audio": "",
+      "reference_audio": "characters/refs_audio/林母.wav",
       "voice_notice_dismissed_at": "",
       "aliases": [],
-      "derivatives": {}
+      "derivatives": {},
+      "voice_updated_at": "2026-12-30T03:45:46.887234Z"
     },
     "周医生": {
       "description": "40 岁左右的心理咨询师，及肩黑发，穿米色针织开衫与浅色衬衫，坐姿平稳，神情平静温和，说话时注视对方的眼睛。",
@@ -886,5 +890,6 @@
       "resolution": null
     }
   },
-  "video_generate_audio": true
+  "video_generate_audio": true,
+  "character_voice_binding": "reference_audio"
 }
