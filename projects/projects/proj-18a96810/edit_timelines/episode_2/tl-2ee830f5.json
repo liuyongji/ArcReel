@@ -1,0 +1,770 @@
+{
+  "schema_version": 3,
+  "id": "tl-2ee830f5",
+  "episode": 2,
+  "name": "剪法 1",
+  "created_at": "2026-12-31T15:34:58.471992Z",
+  "next_clip_number": 21,
+  "next_audio_number": 32,
+  "latest": {
+    "number": 2,
+    "parent": 1,
+    "author": {
+      "kind": "external_agent",
+      "user_id": null
+    },
+    "summary": "Agent 重新生成 E2 全部音频：台词 11 条 + 环境音 20 条（依据 video_prompt 的 Ambiance_Audio）",
+    "created_at": "2026-12-31T15:34:58.474864Z",
+    "content": {
+      "clips": [
+        {
+          "id": "c1",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S01"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 10000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c2",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S02"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 10000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c3",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S03"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 11000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c4",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S04"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 11000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c5",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S05"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 9000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c6",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S06"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 6000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c7",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S07"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 10000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c8",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S08"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 8000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c9",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S09"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 9000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c10",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S10"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 13000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c11",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S11"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 6000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c12",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S12"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 9000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c13",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S13"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 10000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c14",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S14"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 7000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c15",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S15"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 8000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c16",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S16"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 6000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c17",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S17"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 9000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c18",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S18"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 5000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c19",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S19"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 10000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        },
+        {
+          "id": "c20",
+          "source": {
+            "kind": "shot",
+            "unit_id": "E2S20"
+          },
+          "trim": {
+            "in_us": 0,
+            "out_us": 13000000,
+            "basis_version": null
+          },
+          "source_volume": 1.0,
+          "hold_us": 0,
+          "carries_narration": true,
+          "reason": null,
+          "transition_to_next": null
+        }
+      ],
+      "audio_clips": [
+        {
+          "id": "a1",
+          "material_id": "mat_191c2532ddafa1a4",
+          "content_version_id": "8d591d939abc400e88c64469ca6885d3",
+          "role": "ambience",
+          "start_us": 0,
+          "in_us": 0,
+          "out_us": 6606077,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a2",
+          "material_id": "mat_a30acdbe00f8c733",
+          "content_version_id": "ae1f552ccc77430685c0286053439b04",
+          "role": "ambience",
+          "start_us": 10000000,
+          "in_us": 0,
+          "out_us": 8997732,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a3",
+          "material_id": "mat_67ff8e99c17b9ddb",
+          "content_version_id": "36f92778a34647d7a9b6e4e8fa3dea69",
+          "role": "voiceover",
+          "start_us": 10400000,
+          "in_us": 0,
+          "out_us": 1021678,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a4",
+          "material_id": "mat_821e0661b107993d",
+          "content_version_id": "ef4fa175eed34c9ab0bf5f45c6d15fd1",
+          "role": "ambience",
+          "start_us": 20000000,
+          "in_us": 0,
+          "out_us": 7627755,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a5",
+          "material_id": "mat_579872183baf3a83",
+          "content_version_id": "9e49bb920d8c426dbb1397dbbe87e83a",
+          "role": "voiceover",
+          "start_us": 20400000,
+          "in_us": 0,
+          "out_us": 3000000,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a6",
+          "material_id": "mat_3b2609157bbaa967",
+          "content_version_id": "e4373d22f55746d7b9a423bd955f980c",
+          "role": "ambience",
+          "start_us": 31000000,
+          "in_us": 0,
+          "out_us": 8231474,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a7",
+          "material_id": "mat_efce85d7347e304c",
+          "content_version_id": "d60da0da536b41c0906871dbbd5bbebc",
+          "role": "voiceover",
+          "start_us": 31400000,
+          "in_us": 0,
+          "out_us": 4600000,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a8",
+          "material_id": "mat_98f83c9bd5c482a4",
+          "content_version_id": "c99d12f534894e4fb8253f4b92db197d",
+          "role": "ambience",
+          "start_us": 42000000,
+          "in_us": 0,
+          "out_us": 7801905,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a9",
+          "material_id": "mat_822ee799dcf7f3ed",
+          "content_version_id": "75a178aa3a6b4d3385ce165fd131a824",
+          "role": "voiceover",
+          "start_us": 42400000,
+          "in_us": 0,
+          "out_us": 4000000,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a10",
+          "material_id": "mat_d52c168a6ecaa16d",
+          "content_version_id": "2b2608063a1a4fbc9883c381caa2bf51",
+          "role": "ambience",
+          "start_us": 51000000,
+          "in_us": 0,
+          "out_us": 6000000,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a11",
+          "material_id": "mat_2fa73c2db49f3700",
+          "content_version_id": "527fc242c7cc4b5592e1d63ac374a1dc",
+          "role": "ambience",
+          "start_us": 57000000,
+          "in_us": 0,
+          "out_us": 7100000,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a12",
+          "material_id": "mat_9df200e1512c767e",
+          "content_version_id": "fda786daf68c4783885ca82ae1bd6918",
+          "role": "voiceover",
+          "start_us": 57400000,
+          "in_us": 0,
+          "out_us": 5584399,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a13",
+          "material_id": "mat_f0eb054f28574d74",
+          "content_version_id": "d2c149ee20894befaf9470d030f1d590",
+          "role": "ambience",
+          "start_us": 67000000,
+          "in_us": 0,
+          "out_us": 8000000,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a14",
+          "material_id": "mat_006eee4e402c367d",
+          "content_version_id": "4bc2f356799d404cb7131953e22fb4c6",
+          "role": "voiceover",
+          "start_us": 67400000,
+          "in_us": 0,
+          "out_us": 2960000,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a15",
+          "material_id": "mat_e80a4b32efd071ee",
+          "content_version_id": "47c27fecdfe74008a2a85d236572eb0e",
+          "role": "ambience",
+          "start_us": 75000000,
+          "in_us": 0,
+          "out_us": 7035646,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a16",
+          "material_id": "mat_31db948081d30526",
+          "content_version_id": "bfe9d71646744c2bb52c55ec5c2d91a8",
+          "role": "voiceover",
+          "start_us": 75400000,
+          "in_us": 0,
+          "out_us": 2600635,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a17",
+          "material_id": "mat_2329f70cfeb9dd0a",
+          "content_version_id": "3b8dcbb75c9940189869f90cabf92249",
+          "role": "ambience",
+          "start_us": 84000000,
+          "in_us": 0,
+          "out_us": 8916463,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a18",
+          "material_id": "mat_f40b64b4a1d9a7ac",
+          "content_version_id": "b0d3890302074d60827783eec85a1aa4",
+          "role": "voiceover",
+          "start_us": 84400000,
+          "in_us": 0,
+          "out_us": 8200000,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a19",
+          "material_id": "mat_f9958a33ffffc085",
+          "content_version_id": "93909f9b998b446ca624e579255355e0",
+          "role": "ambience",
+          "start_us": 97000000,
+          "in_us": 0,
+          "out_us": 6000000,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a20",
+          "material_id": "mat_228b1439ff80447a",
+          "content_version_id": "9e4e4767a82a4393acc8e3f9543c86d9",
+          "role": "ambience",
+          "start_us": 103000000,
+          "in_us": 0,
+          "out_us": 7200000,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a21",
+          "material_id": "mat_19598c0e833bf159",
+          "content_version_id": "2443b4cae2ec44e4b7296bbdc9fb9648",
+          "role": "voiceover",
+          "start_us": 103400000,
+          "in_us": 0,
+          "out_us": 1800000,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a22",
+          "material_id": "mat_db6234bc1147248a",
+          "content_version_id": "db037b3f8b234e0c9d007b4c5db5d9d3",
+          "role": "ambience",
+          "start_us": 112000000,
+          "in_us": 0,
+          "out_us": 9810431,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a23",
+          "material_id": "mat_578127b7fa7c8b1c",
+          "content_version_id": "f533bdb851bd4cc493c58f90a79d3da6",
+          "role": "voiceover",
+          "start_us": 112400000,
+          "in_us": 0,
+          "out_us": 2760000,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a24",
+          "material_id": "mat_543a5e45f7a2d7a2",
+          "content_version_id": "d885abbd70914a1588eb1a731e09f575",
+          "role": "ambience",
+          "start_us": 122000000,
+          "in_us": 0,
+          "out_us": 7000000,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a25",
+          "material_id": "mat_d111d3c45f3a8be2",
+          "content_version_id": "1793ee9307834c03862fbee6598a78ea",
+          "role": "ambience",
+          "start_us": 129000000,
+          "in_us": 0,
+          "out_us": 7116916,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a26",
+          "material_id": "mat_c71eb66a11a26e06",
+          "content_version_id": "b888859c836c455b980cb13f5e3e772d",
+          "role": "ambience",
+          "start_us": 137000000,
+          "in_us": 0,
+          "out_us": 6000000,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a27",
+          "material_id": "mat_85450af0e7987c98",
+          "content_version_id": "01aea73b39ef4de4b8fced32a56043a3",
+          "role": "voiceover",
+          "start_us": 137400000,
+          "in_us": 0,
+          "out_us": 2920000,
+          "volume": 1.0,
+          "fade_in_us": 0,
+          "fade_out_us": 0
+        },
+        {
+          "id": "a28",
+          "material_id": "mat_3c20e78bc4c2e094",
+          "content_version_id": "1e154cdf8c6a4a5a8eeb51d6ee59115e",
+          "role": "ambience",
+          "start_us": 143000000,
+          "in_us": 0,
+          "out_us": 8823583,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a29",
+          "material_id": "mat_1288c1959a12743c",
+          "content_version_id": "2fe45e2432474aa58f3f61eeba0027e0",
+          "role": "ambience",
+          "start_us": 152000000,
+          "in_us": 0,
+          "out_us": 5000000,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a30",
+          "material_id": "mat_626137e6cdaf4bc2",
+          "content_version_id": "7e342bfc970b40aba5412f5bd21a1fde",
+          "role": "ambience",
+          "start_us": 157000000,
+          "in_us": 0,
+          "out_us": 10000000,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        },
+        {
+          "id": "a31",
+          "material_id": "mat_58da1c06ff5f13de",
+          "content_version_id": "a9f46721f62d4daebbe9f746e2622072",
+          "role": "ambience",
+          "start_us": 167000000,
+          "in_us": 0,
+          "out_us": 8997732,
+          "volume": 0.3,
+          "fade_in_us": 200000,
+          "fade_out_us": 200000
+        }
+      ]
+    },
+    "changed_clip_ids": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9",
+      "a10",
+      "a11",
+      "a12",
+      "a13",
+      "a14",
+      "a15",
+      "a16",
+      "a17",
+      "a18",
+      "a19",
+      "a20",
+      "a21",
+      "a22",
+      "a23",
+      "a24",
+      "a25",
+      "a26",
+      "a27",
+      "a28",
+      "a29",
+      "a30",
+      "a31"
+    ]
+  }
+}

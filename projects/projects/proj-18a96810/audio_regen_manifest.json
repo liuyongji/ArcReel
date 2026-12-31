@@ -1,0 +1,656 @@
+[
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S01",
+  "role": "ambience",
+  "text": "零星的键盘敲击声、日光灯管的持续电流嗡鸣，一声短促的手机震动",
+  "material_id": "mat_371f1e5e6b6fc23b",
+  "name": "环境音 E1S01"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S02",
+  "role": "ambience",
+  "text": "接连炸响的消息提示音，手机马达震动的低频嗡嗡声",
+  "material_id": "mat_05785070a84a3495",
+  "name": "环境音 E1S02"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S03",
+  "role": "ambience",
+  "text": "日光灯管的轻微嗡鸣，远处稀疏的键盘敲击声，吞咽的细微声响",
+  "material_id": "mat_ec1ac06015656683",
+  "name": "环境音 E1S03"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S04",
+  "role": "ambience",
+  "text": "邻座的键盘声、打印机运转的低响、中央空调的持续低鸣",
+  "material_id": "mat_32439e05d93a0db1",
+  "name": "环境音 E1S04"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 1,
+  "shot": "E1S04",
+  "index": 1,
+  "speaker": "林小满",
+  "role": "voiceover",
+  "text": "中奖？我连公司午休抽奖都只中过‘谢谢参与’。",
+  "voice_id": "voice-00",
+  "material_id": "mat_6eab1f3d774cd158",
+  "name": "台词 E1S04·1 林小满"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S05",
+  "role": "ambience",
+  "text": "消息提示音接连炸响像放鞭炮，手机与桌面摩擦的哒哒声",
+  "material_id": "mat_05da9725997714af",
+  "name": "环境音 E1S05"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S06",
+  "role": "ambience",
+  "text": "低频震动的持续嗡鸣，杯壁与桌面相碰的极轻响声，远处模糊的人声低语",
+  "material_id": "mat_40ba1b2bf241433a",
+  "name": "环境音 E1S06"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S07",
+  "role": "ambience",
+  "text": "通话连接的电流杂音，客厅里远处的电视声，手机被手掌蹭到的窸窣声",
+  "material_id": "mat_e843d448b8efa777",
+  "name": "环境音 E1S07"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 1,
+  "shot": "E1S07",
+  "index": 1,
+  "speaker": "阿乔",
+  "role": "voiceover",
+  "text": "林小满，你上热搜了！",
+  "voice_id": "voice-01",
+  "material_id": "mat_df01e90306105064",
+  "name": "台词 E1S07·1 阿乔"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S08",
+  "role": "ambience",
+  "text": "快门声连成一片，椅子滚轮摩擦地面，七嘴八舌的起哄人声",
+  "material_id": "mat_4dc13951604d5855",
+  "name": "环境音 E1S08"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S09",
+  "role": "ambience",
+  "text": "同事七嘴八舌的起哄声，闪光灯快门声零星响起，空调低鸣",
+  "material_id": "mat_3579f60a20afaebe",
+  "name": "环境音 E1S09"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 1,
+  "shot": "E1S09",
+  "index": 1,
+  "speaker": "同事",
+  "role": "voiceover",
+  "text": "一亿啊！还上什么班？",
+  "voice_id": "voice-04",
+  "material_id": "mat_be57973167c5b496",
+  "name": "台词 E1S09·1 同事"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 1,
+  "shot": "E1S09",
+  "index": 2,
+  "speaker": "林小满",
+  "role": "voiceover",
+  "text": "等等，我看看规则……",
+  "voice_id": "voice-00",
+  "material_id": "mat_6c30ca151def9b92",
+  "name": "台词 E1S09·2 林小满"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S10",
+  "role": "ambience",
+  "text": "衣袖布料摩擦的窸窣声，压在桌板外变得闷钝的人声，极力克制的浅浅呼吸",
+  "material_id": "mat_0ab6b1f642c43871",
+  "name": "环境音 E1S10"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S11",
+  "role": "ambience",
+  "text": "连续触屏滑动的刷刷声，零碎的消息提示音",
+  "material_id": "mat_00ab315e0d8b3fe9",
+  "name": "环境音 E1S11"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S12",
+  "role": "ambience",
+  "text": "滴答声由疏到密逐渐加快，纸张翻动般的细碎响动",
+  "material_id": "mat_974cc32c551b942a",
+  "name": "环境音 E1S12"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S13",
+  "role": "ambience",
+  "text": "纸页翻飞的哗啦声，空旷空间中带回来的轻微回响",
+  "material_id": "mat_61a760aba2a879f5",
+  "name": "环境音 E1S13"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S14",
+  "role": "ambience",
+  "text": "纸页翻动的清脆声，翅膀扇动的呼呼风声",
+  "material_id": "mat_7890239cd7d74f0d",
+  "name": "环境音 E1S14"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S15",
+  "role": "ambience",
+  "text": "滚轮划过地面的摩擦声，贴纸粘合的轻微黏响，水面荡开的细碎声响",
+  "material_id": "mat_c40f86cbf55279bb",
+  "name": "环境音 E1S15"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S16",
+  "role": "ambience",
+  "text": "办公区嘈杂人声与零星笑声，椅子滚轮的滑动声，通话中的轻微电流底噪",
+  "material_id": "mat_1179a11281cbb919",
+  "name": "环境音 E1S16"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 1,
+  "shot": "E1S16",
+  "index": 1,
+  "speaker": "林小满",
+  "role": "voiceover",
+  "text": "如果我有一亿，是不是就不用每天挤地铁了？",
+  "voice_id": "voice-00",
+  "material_id": "mat_15b65e9b81cc9c35",
+  "name": "台词 E1S16·1 林小满"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S17",
+  "role": "ambience",
+  "text": "地铁行驶的低频轰鸣，含糊的报站广播，人群衣料摩擦与脚步挤压声",
+  "material_id": "mat_59afaaae10cfdd9d",
+  "name": "环境音 E1S17"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S18",
+  "role": "ambience",
+  "text": "塑料餐盒被推开的摩擦声，通话的电流底噪，客厅远处风扇转动的低响",
+  "material_id": "mat_d6ce3ef41f31d6be",
+  "name": "环境音 E1S18"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 1,
+  "shot": "E1S18",
+  "index": 1,
+  "speaker": "阿乔",
+  "role": "voiceover",
+  "text": "先把活动细则看完。一亿，是奖品价值，还是现金？",
+  "voice_id": "voice-01",
+  "material_id": "mat_d0a177015656b8c2",
+  "name": "台词 E1S18·1 阿乔"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S19",
+  "role": "ambience",
+  "text": "触屏点击的清脆一声，指尖在玻璃上滑动的细微摩擦声",
+  "material_id": "mat_b5d6cbf31e43664c",
+  "name": "环境音 E1S19"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S20",
+  "role": "ambience",
+  "text": "中央空调出风口的呼呼风声骤然变得响亮，压在噪声下的零星键盘声",
+  "material_id": "mat_dabf4d1c906471af",
+  "name": "环境音 E1S20"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 1,
+  "shot": "E1S20",
+  "index": 1,
+  "speaker": "林小满",
+  "role": "voiceover",
+  "text": "有效期……365 天？",
+  "voice_id": "voice-00",
+  "material_id": "mat_acc9cd2714a36ab0",
+  "name": "台词 E1S20·1 林小满"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S21",
+  "role": "ambience",
+  "text": "一声短促的消息提示音，办公室背景里压低的人声与键盘声",
+  "material_id": "mat_ad3ff303029f2a05",
+  "name": "环境音 E1S21"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S22",
+  "role": "ambience",
+  "text": "走廊远处传来的脚步声，日光灯管的持续嗡鸣，稀疏的键盘声",
+  "material_id": "mat_39f66f49d39b5247",
+  "name": "环境音 E1S22"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S23",
+  "role": "ambience",
+  "text": "塑料袋摩擦的窸窣声，椅子滚轮轻响，背后压低的议论声",
+  "material_id": "mat_a9a95dd520fe5601",
+  "name": "环境音 E1S23"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S24",
+  "role": "ambience",
+  "text": "走廊里的空旷回响，远处空调出风口的低响，指尖碰触屏幕的极轻一声",
+  "material_id": "mat_bda51784725c45be",
+  "name": "环境音 E1S24"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 1,
+  "shot": "E1S24",
+  "index": 1,
+  "speaker": "林小满",
+  "role": "voiceover",
+  "text": "一年而已。够我环游世界了。",
+  "voice_id": "voice-00",
+  "material_id": "mat_b6512fbaa630d424",
+  "name": "台词 E1S24·1 林小满"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S25",
+  "role": "ambience",
+  "text": "一声清脆的鼠标点击，随后是极静的环境底噪",
+  "material_id": "mat_e36aee1e167ed42b",
+  "name": "环境音 E1S25"
+ },
+ {
+  "kind": "ambience",
+  "episode": 1,
+  "shot": "E1S26",
+  "role": "ambience",
+  "text": "纸张被指尖捏出的轻响，办公区异常的安静中零星的键盘声",
+  "material_id": "mat_0202207616d68e3c",
+  "name": "环境音 E1S26"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 1,
+  "shot": "E1S26",
+  "index": 1,
+  "speaker": "HR",
+  "role": "voiceover",
+  "text": "你确定？现在就业环境可不太好。",
+  "voice_id": "voice-02",
+  "material_id": "mat_a770baa8a591fdab",
+  "name": "台词 E1S26·1 HR"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S01",
+  "role": "ambience",
+  "text": "纸张划过木面的沙沙声，一声清脆的笔帽“啪”，会议室空调极轻的低鸣",
+  "material_id": "mat_191c2532ddafa1a4",
+  "name": "环境音 E2S01"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S02",
+  "role": "ambience",
+  "text": "会议室特有的安静底噪，空调出风口极轻的气流声，指尖点在纸上的闷响",
+  "material_id": "mat_a30acdbe00f8c733",
+  "name": "环境音 E2S02"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 2,
+  "shot": "E2S02",
+  "index": 1,
+  "speaker": "HR",
+  "role": "voiceover",
+  "text": "因为中奖？",
+  "voice_id": "voice-02",
+  "material_id": "mat_67ff8e99c17b9ddb",
+  "name": "台词 E2S02·1 HR"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S03",
+  "role": "ambience",
+  "text": "纸角被指尖捏出的细响，会议室安静底噪里空调的低鸣，她清浅的吸气声",
+  "material_id": "mat_821e0661b107993d",
+  "name": "环境音 E2S03"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 2,
+  "shot": "E2S03",
+  "index": 1,
+  "speaker": "林小满",
+  "role": "voiceover",
+  "text": "因为我想换一种活法。",
+  "voice_id": "voice-00",
+  "material_id": "mat_579872183baf3a83",
+  "name": "台词 E2S03·1 林小满"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S04",
+  "role": "ambience",
+  "text": "便利店自动门的开合提示音，街道车流与电动车铃，手机被抽走时掌心的一点摩擦声",
+  "material_id": "mat_3b2609157bbaa967",
+  "name": "环境音 E2S04"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 2,
+  "shot": "E2S04",
+  "index": 1,
+  "speaker": "阿乔",
+  "role": "voiceover",
+  "text": "200 多个商家，一年内用完，你当是捡钱？",
+  "voice_id": "voice-01",
+  "material_id": "mat_efce85d7347e304c",
+  "name": "台词 E2S04·1 阿乔"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S05",
+  "role": "ambience",
+  "text": "街边车流与风声，便利店门开合的叮咚声，她的脚步从踮起到落地的轻响",
+  "material_id": "mat_98f83c9bd5c482a4",
+  "name": "环境音 E2S05"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 2,
+  "shot": "E2S05",
+  "index": 1,
+  "speaker": "林小满",
+  "role": "voiceover",
+  "text": "锦鲤都游到我家门口了，我还能装没看见？",
+  "voice_id": "voice-00",
+  "material_id": "mat_822ee799dcf7f3ed",
+  "name": "台词 E2S05·1 林小满"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S06",
+  "role": "ambience",
+  "text": "便利店门铃的叮咚声，街边电动车驶过的马达声，两人压不住的笑骂与衣料摩擦声",
+  "material_id": "mat_d52c168a6ecaa16d",
+  "name": "环境音 E2S06"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S07",
+  "role": "ambience",
+  "text": "视频通话轻微电流底噪，厨房里抽油烟机的低响与锅盖轻碰的叮当声",
+  "material_id": "mat_2fa73c2db49f3700",
+  "name": "环境音 E2S07"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 2,
+  "shot": "E2S07",
+  "index": 1,
+  "speaker": "林母",
+  "role": "voiceover",
+  "text": "辞职啦？那也好，别太累。没钱了跟妈说。",
+  "voice_id": "voice-03",
+  "material_id": "mat_9df200e1512c767e",
+  "name": "台词 E2S07·1 林母"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S08",
+  "role": "ambience",
+  "text": "手机听筒里传出的轻微人声，窗外远处零星的虫鸣与车声，她笑出声的气音",
+  "material_id": "mat_f0eb054f28574d74",
+  "name": "环境音 E2S08"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 2,
+  "shot": "E2S08",
+  "index": 1,
+  "speaker": "林小满",
+  "role": "voiceover",
+  "text": "放心，我现在有一亿。",
+  "voice_id": "voice-00",
+  "material_id": "mat_006eee4e402c367d",
+  "name": "台词 E2S08·1 林小满"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S09",
+  "role": "ambience",
+  "text": "通话的电流底噪，厨房里锅盖被蒸汽顶得轻响，林母压不住的笑声",
+  "material_id": "mat_e80a4b32efd071ee",
+  "name": "环境音 E2S09"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 2,
+  "shot": "E2S09",
+  "index": 1,
+  "speaker": "林母",
+  "role": "voiceover",
+  "text": "一亿个高兴，也算。",
+  "voice_id": "voice-03",
+  "material_id": "mat_31db948081d30526",
+  "name": "台词 E2S09·1 林母"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S10",
+  "role": "ambience",
+  "text": "荧光笔划过纸面的沙沙声，纸页被夜风拂起的轻响，她压低的呼吸声，窗外极远的车声",
+  "material_id": "mat_2329f70cfeb9dd0a",
+  "name": "环境音 E2S10"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 2,
+  "shot": "E2S10",
+  "index": 1,
+  "speaker": "林小满",
+  "role": "voiceover",
+  "text": "部分奖品需预约……部分商家节假日不可用……最终解释权归主办方所有……",
+  "voice_id": "voice-00",
+  "material_id": "mat_f40b64b4a1d9a7ac",
+  "name": "台词 E2S10·1 林小满"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S11",
+  "role": "ambience",
+  "text": "笔尖在纸上反复摩擦的沙沙声，纸边被压弯的细响，夜晚房间的安静底噪",
+  "material_id": "mat_f9958a33ffffc085",
+  "name": "环境音 E2S11"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S12",
+  "role": "ambience",
+  "text": "纸张被抖开的脆响，沙发垫的轻微塌陷声，窗外夜风擦过玻璃的轻响",
+  "material_id": "mat_228b1439ff80447a",
+  "name": "环境音 E2S12"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 2,
+  "shot": "E2S12",
+  "index": 1,
+  "speaker": "阿乔",
+  "role": "voiceover",
+  "text": "翻译一下：别高兴太早。",
+  "voice_id": "voice-01",
+  "material_id": "mat_19598c0e833bf159",
+  "name": "台词 E2S12·1 阿乔"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S13",
+  "role": "ambience",
+  "text": "护照封面落在木地板上的轻响，手掌拍在硬壳箱面上的两下闷响，窗外清晨的鸟鸣",
+  "material_id": "mat_db6234bc1147248a",
+  "name": "环境音 E2S13"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 2,
+  "shot": "E2S13",
+  "index": 1,
+  "speaker": "林小满",
+  "role": "voiceover",
+  "text": "翻译一下：我的自由，开始了。",
+  "voice_id": "voice-00",
+  "material_id": "mat_578127b7fa7c8b1c",
+  "name": "台词 E2S13·1 林小满"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S14",
+  "role": "ambience",
+  "text": "空旷空间里的轻微回响，水波荡开的细碎声，光带流动的极轻嗡鸣",
+  "material_id": "mat_543a5e45f7a2d7a2",
+  "name": "环境音 E2S14"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S15",
+  "role": "ambience",
+  "text": "一声极清脆的电子“滴答”，屏幕触控的轻微摩擦声，夜晚房间的安静底噪",
+  "material_id": "mat_d111d3c45f3a8be2",
+  "name": "环境音 E2S15"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S16",
+  "role": "ambience",
+  "text": "她极轻的呼吸声，指腹摩挲手机边缘的细响，窗外偶有远处的车声",
+  "material_id": "mat_c71eb66a11a26e06",
+  "name": "环境音 E2S16"
+ },
+ {
+  "kind": "dialogue",
+  "episode": 2,
+  "shot": "E2S16",
+  "index": 1,
+  "speaker": "林小满",
+  "role": "voiceover",
+  "text": "一年，够了。",
+  "voice_id": "voice-00",
+  "material_id": "mat_85450af0e7987c98",
+  "name": "台词 E2S16·1 林小满"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S17",
+  "role": "ambience",
+  "text": "纸张从页边揭下的细微撕裂声，掌心按在硬壳箱面上的闷响，清晨窗外的鸟鸣",
+  "material_id": "mat_3c20e78bc4c2e094",
+  "name": "环境音 E2S17"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S18",
+  "role": "ambience",
+  "text": "胶带被撕开时“呲啦”一声长长的脆响，像一道门缓缓推开，随后是手指压平胶带的细碎声",
+  "material_id": "mat_1288c1959a12743c",
+  "name": "环境音 E2S18"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S19",
+  "role": "ambience",
+  "text": "机场广播在穹顶下荡开的回声，行李箱滚轮连续滚动的哗啦声，大厅里旅客交谈与行李碰撞的嘈杂底噪",
+  "material_id": "mat_626137e6cdaf4bc2",
+  "name": "环境音 E2S19"
+ },
+ {
+  "kind": "ambience",
+  "episode": 2,
+  "shot": "E2S20",
+  "role": "ambience",
+  "text": "机场广播连续播报着不同的登机口与目的地，重叠着大厅的人声与行李滚轮的哗啦声",
+  "material_id": "mat_58da1c06ff5f13de",
+  "name": "环境音 E2S20"
+ }
+]
