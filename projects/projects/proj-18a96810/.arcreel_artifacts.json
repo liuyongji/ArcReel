@@ -818,7 +818,7 @@
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEsIkUxUzE4Il0": {
       "artifact_path": "storyboards/scene_E1S18.png",
-      "basis_digest": "sha256-v1:d7e1fa6b85ac5bed1ae1f0047eef01738845dbd138a408897a46fea22c8a1daa"
+      "basis_digest": "sha256-v1:0be83b6959e2e82caf9e9ee7381c011baf764c07db0ecf126bab84e4b2d86fab"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEsIkUxUzE5Il0": {
       "artifact_path": "storyboards/scene_E1S19.png",
@@ -850,7 +850,7 @@
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEsIkUxUzI2Il0": {
       "artifact_path": "storyboards/scene_E1S26.png",
-      "basis_digest": "sha256-v1:9a7daac6650d95dc256ec6af22270fbe7b8239554899b6760d568aab2a01ca37"
+      "basis_digest": "sha256-v1:31227ccdd13eabdb4706d5bff36e655ea9c2707614d4fa95730ccd38203e42ee"
     },
     "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQiLDEsIkUxUzIwIl0": {
       "artifact_path": "storyboards/scene_E1S20.png",
@@ -3064,6 +3064,10 @@
       "artifact_path": "storyboards/scene_E9S23.png",
       "basis_digest": "sha256-v1:2d6df036084c180acb403669d27c07c128434cdaca00997de112538524c7433f"
     },
+    "artifact-key-v1:WyJlcGlzb2RlLXN0b3J5Ym9hcmQtZXhwb3J0IiwxLCJ0bC1hN2I3ZTBiMSIsImFuaW1hdGljIl0": {
+      "artifact_path": "renders/episode_1/tl-a7b7e0b1/animatic.mp4",
+      "basis_digest": "sha256-v1:362f5382e89241a0d352acb5af573382c1d2205b5e9df9534ef9206b3672bf72"
+    },
     "artifact-key-v1:WyJlcGlzb2RlLXNjcmlwdCIsM10": {
       "artifact_path": "scripts/episode_3.json",
       "basis_digest": "sha256-v1:e0c95e24bec9c82565dec9556d05faac4f667522f528807770a8fc9d5f494798"
@@ -3197,6 +3201,13 @@
       "content_digest": "b8088f8c4f260d9e491ac9df5f828c302402cfefab270927f2068e7060b9173a",
       "content_mtime_ns": 1798613671175109500,
       "content_size": 6449994
+    },
+    "artifact-key-v1:WyJlcGlzb2RlLXZpZGVvIiwxLCJFMVMyNiJd": {
+      "artifact_path": "videos/scene_E1S26.mp4",
+      "basis_digest": "sha256-v1:d147fb951ddaf1b536e5d4330485191969187e34b4ca60b2745ecd049cef4717",
+      "content_digest": "b09c680806224e38e3f2f11ea16eb5416287f8dd61dd39f439b9dfd769bb0817",
+      "content_mtime_ns": 1798700983450849400,
+      "content_size": 10660333
     }
   },
   "hash_algorithm": "sha256-v1",

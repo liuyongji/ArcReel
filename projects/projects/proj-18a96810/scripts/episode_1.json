@@ -155,8 +155,16 @@
         "end": 941
       },
       "generated_assets": {
-        "storyboard_image": "storyboards/scene_E1S05.png"
-      }
+        "storyboard_image": "storyboards/scene_E1S05.png",
+        "storyboard_last_image": null,
+        "video_clip": null,
+        "video_thumbnail": null,
+        "video_uri": null,
+        "narration_audio": null,
+        "status": "storyboard_ready",
+        "video_generated_at": null
+      },
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     {
       "duration_seconds": 6,
@@ -230,8 +238,16 @@
         "end": 1021
       },
       "generated_assets": {
-        "storyboard_image": "storyboards/scene_E1S08.png"
-      }
+        "storyboard_image": "storyboards/scene_E1S08.png",
+        "storyboard_last_image": null,
+        "video_clip": null,
+        "video_thumbnail": null,
+        "video_uri": null,
+        "narration_audio": null,
+        "status": "storyboard_ready",
+        "video_generated_at": null
+      },
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     {
       "duration_seconds": 12,
@@ -496,7 +512,8 @@
         "grid_cell_index": null,
         "status": "storyboard_ready",
         "video_generated_at": null
-      }
+      },
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     {
       "duration_seconds": 10,
@@ -504,9 +521,7 @@
         "林小满",
         "阿乔"
       ],
-      "scenes": [
-        "写字楼工位"
-      ],
+      "scenes": [],
       "props": [
         "手机"
       ],
@@ -537,7 +552,8 @@
       "source_anchor": {
         "start": 1228,
         "end": 1261
-      }
+      },
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     {
       "duration_seconds": 5,
@@ -571,7 +587,8 @@
       "source_anchor": {
         "start": 1262,
         "end": 1288
-      }
+      },
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     {
       "duration_seconds": 6,
@@ -645,7 +662,8 @@
       "source_anchor": {
         "start": 1339,
         "end": 1369
-      }
+      },
+      "image_model": "custom-1/MiniMax-H3-Image"
     },
     {
       "duration_seconds": 6,
@@ -798,8 +816,17 @@
         "end": 1497
       },
       "generated_assets": {
-        "storyboard_image": "storyboards/scene_E1S26.png"
-      }
+        "storyboard_image": "storyboards/scene_E1S26.png",
+        "storyboard_last_image": null,
+        "video_clip": "videos/scene_E1S26.mp4",
+        "video_thumbnail": "thumbnails/scene_E1S26.jpg",
+        "video_uri": "https://files.metaso.cn/api/minimax/v2/video_generation/2138532909154095104/content?expires=1799305796&signature=cdc4df0c59aebfef02c3aff07c117a8118163c4517ecf94b3b02bfc82820d7b7",
+        "narration_audio": null,
+        "status": "completed",
+        "video_generated_at": null
+      },
+      "video_model": "custom-1/MiniMax-H3",
+      "image_model": "custom-1/MiniMax-H3-Image"
     }
   ],
   "episode": 1,
@@ -812,10 +839,10 @@
   },
   "metadata": {
     "created_at": "2026-12-02T06:28:20.888702+00:00",
-    "updated_at": "2026-12-30T06:54:35.433053+00:00",
+    "updated_at": "2026-12-31T07:09:49.269470+00:00",
     "generator": "deepseek-flash",
     "status": "draft",
     "revision_source_digest": "f29f859ec120926a7764825450228021288723692e2c271c46491886c7ddd6f8",
-    "revision": 26
+    "revision": 45
   }
 }

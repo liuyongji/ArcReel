@@ -1,0 +1,58 @@
+{
+  "content_mode": "drama",
+  "entries": {
+    "AGENTS.md": {
+      "sha256": "1996bfaa38f36c3d277a4d4dbaf5704685c0e01098f92756a6a377e07543b66d",
+      "size": 2927,
+      "source": "profile"
+    }
+  },
+  "profile_id": "arcreel/builtin",
+  "projections": {
+    "adapt-custom-endpoint": {
+      "mode": "junction"
+    },
+    "edit-video": {
+      "mode": "junction"
+    },
+    "generate-assets": {
+      "mode": "junction"
+    },
+    "generate-script": {
+      "mode": "junction"
+    },
+    "generate-storyboard": {
+      "mode": "junction"
+    },
+    "skill-creator": {
+      "mode": "junction"
+    }
+  },
+  "schema_version": 2,
+  "skills": {
+    "adapt-custom-endpoint": {
+      "hash": "42f43d1dc8c01a9e27be93f4f607d1bab1bda651a3f74fc1022b4a116aa8da2b",
+      "scope": "builtin"
+    },
+    "edit-video": {
+      "hash": "4b6f549c1fa450aa8d0bd09e45bfa17717eda47c579b03d8d708e02df222ff1f",
+      "scope": "builtin"
+    },
+    "generate-assets": {
+      "hash": "87bd6f5a76cc39873831d8adcd5e52c87a64081428fc0d7cc483d7dd56dafc33",
+      "scope": "builtin"
+    },
+    "generate-script": {
+      "hash": "5d54089f5a1510a0506c6528c66a0009f2c43853940a4f5347f49d87dda45800",
+      "scope": "builtin"
+    },
+    "generate-storyboard": {
+      "hash": "91e357b8c4d6dc453e0e1ee6be4a83adcfa6c71ee2e79f96072ea763690741fd",
+      "scope": "builtin"
+    },
+    "skill-creator": {
+      "hash": "0ad5c00a1e0d216ca1a7c933622fe91b9f465c6835787f9073797ee34149d3a1",
+      "scope": "builtin"
+    }
+  }
+}
