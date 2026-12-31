@@ -67,6 +67,20 @@ _DEFAULT_PROBE_VOICE_BY_ENDPOINT: Mapping[str, str] = {
 }
 
 
+def _cosyvoice_probe_voice(model_id: str) -> str | None:
+    """cosyvoice 不在音色表里（音色 ID 由用户按官方音色列表自填），连接测试按代际选一个系统音色。
+
+    v3 系（flash / plus）共用标杆音色 ``longanyang``；v2 的音色表独立，取 ``longwanjun``；
+    v3.5 不支持系统音色，测试无从发起，返回 ``None`` 让上层报「无可用音色」。
+    """
+    lowered = model_id.lower()
+    if "v3.5" in lowered:
+        return None
+    if "v2" in lowered:
+        return "longwanjun"
+    return "longanyang"
+
+
 @dataclass(frozen=True)
 class ModelTestResult:
     """保存态单模型连接测试的结构化诊断结果。"""
@@ -158,6 +172,8 @@ def _select_audio_probe_voice(
         first_id = getattr(voices[0], "id", None)
         if isinstance(first_id, str) and first_id.strip():
             return first_id.strip()
+    if endpoint == "dashscope-speech-synthesizer" and "cosyvoice" in model_id.lower():
+        return _cosyvoice_probe_voice(model_id)
     fallback = _DEFAULT_PROBE_VOICE_BY_ENDPOINT.get(endpoint)
     if not fallback:
         return None

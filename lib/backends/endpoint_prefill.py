@@ -165,10 +165,20 @@ def gemini_video_endpoint_for_name(provider_id: str, name: str) -> str | None:
 
 
 def infer_builtin_endpoint(provider_id: str, media_type: str, model_id: str) -> str:
-    """内置供应商下添加模型时预填的端点：按名字推断（与自定义供应商同一套规则），不在可选端点里时取默认端点。"""
+    """内置供应商下添加模型时预填的端点：按名字推断（与自定义供应商同一套规则），不在可选端点里时取默认端点。
+
+    cosyvoice 与 qwen-audio TTS 共用 SpeechSynthesizer HTTP 端点，名字命中时直接选它，避免落到
+    qwen3-tts 专用的 multimodal 端点（cosyvoice 在该端点上不可用）。
+    """
     if media_type == "image" and provider_id in _PROVIDER_IMAGE_PREFILL:
         return image_endpoint_for_name(provider_id, model_id)
     declared = get_provider_endpoints(provider_id, media_type)
+    if (
+        media_type == "audio"
+        and "cosyvoice" in model_id.lower()
+        and ("dashscope-speech-synthesizer" in declared.endpoints)
+    ):
+        return "dashscope-speech-synthesizer"
     if media_type == "video" and provider_id == "grok":
         entry = catalog.find_entry(model_id, media_type="video")
         names = (entry.name, *entry.aliases) if entry is not None else (model_id,)

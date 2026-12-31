@@ -35,6 +35,7 @@ projects/projects/proj-18a96810/versions/
 **/.arcreel/trash/
 # 脚本与时间线的修订历史同为应用写入的派生数据，仅本地保留
 projects/projects/proj-18a96810/revisions/
+projects/projects/proj-18a96810/outputs/
 
 # Legacy runtime locations outside the data root; startup moves their contents into the data root
 logs/

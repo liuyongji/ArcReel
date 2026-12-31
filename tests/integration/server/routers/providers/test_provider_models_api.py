@@ -177,6 +177,17 @@ def test_add_unlisted_model_as_user_added_then_remove(models_client: TestClient)
     assert catalog.get_model("ark", "my-private-ep") is None
 
 
+def test_added_cosyvoice_model_prefills_speech_synthesizer(models_client: TestClient) -> None:
+    """cosyvoice 与 qwen-audio TTS 共用 SpeechSynthesizer 端点，按名字预填时不落 qwen3-tts 的 multimodal 端点。"""
+    resp = models_client.post("/api/v1/providers/dashscope/models", json={"model_id": "cosyvoice-v3-flash"})
+
+    assert resp.status_code == 201
+    model = resp.json()["model"]
+    assert (model["media_type"], model["official"]) == ("audio", False)
+    detail = models_client.get("/api/v1/providers/dashscope/models/cosyvoice-v3-flash").json()
+    assert detail["endpoint"] == "dashscope-speech-synthesizer"
+
+
 def test_official_model_cannot_be_removed_and_unsupported_media_type_is_rejected(models_client: TestClient) -> None:
     assert models_client.delete("/api/v1/providers/agnes/models/agnes-3.0-flash").status_code == 422
     assert models_client.delete("/api/v1/providers/agnes/models/nope").status_code == 404
